@@ -38,8 +38,6 @@ interface NavbarProps {
   supabaseStatus?: 'connecting' | 'connected' | 'unconfigured' | 'error';
   onSyncNow?: () => void;
   isSyncing?: boolean;
-  isAdminEditMode?: boolean;
-  onToggleAdminEditMode?: (enabled: boolean) => void;
 }
 
 export const Navbar: React.FC<NavbarProps> = ({
@@ -62,8 +60,6 @@ export const Navbar: React.FC<NavbarProps> = ({
   supabaseStatus = 'unconfigured',
   onSyncNow,
   isSyncing = false,
-  isAdminEditMode = false,
-  onToggleAdminEditMode,
 }) => {
   const tabs = [
     {
@@ -157,15 +153,15 @@ export const Navbar: React.FC<NavbarProps> = ({
                 />
               </button>
 
-              {/* Admin Button directly inside the top blue bar */}
+              {/* Admin Button directly inside the top blue bar without any separation */}
               <button
                 type="button"
                 onClick={onOpenAdminAuth}
                 className="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 active:bg-white/30 text-white hover:text-amber-300 px-3 py-1.5 rounded-xl text-xs font-black shadow-xs cursor-pointer transition-all border border-white/25 active:scale-95 shrink-0"
-                title="لوحة الأدمن / Admin Dashboard"
+                title="لوحة الأدمن / Admin Mode"
               >
                 <Shield className="w-3.5 h-3.5 text-amber-300" />
-                <span>لوحة الأدمن</span>
+                <span>أدمن</span>
               </button>
             </div>
           </div>
@@ -260,7 +256,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 className="appearance-none bg-purple-50 hover:bg-purple-100/80 border border-purple-200 text-purple-950 font-black text-xs rounded-xl pl-2.5 pr-6 py-1 cursor-pointer transition-colors shadow-2xs focus:outline-none focus:ring-2 focus:ring-purple-500"
                 title="Week"
               >
-                {(currentBlock === 1 ? [1, 2, 3, 4, 5] : [1, 2, 3, 4]).map((w) => {
+                {[1, 2, 3, 4].map((w) => {
                   const range = BLOCK_WEEK_DATES[currentBlock]?.[w];
                   return (
                     <option key={w} value={w}>

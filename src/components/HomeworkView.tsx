@@ -16,7 +16,6 @@ import { SubjectIcon } from './SubjectIcon';
 import { triggerDoneCelebration } from '../utils/celebrate';
 import { getSubjectTheme } from '../data/subjectThemes';
 import { AttachmentPdfCard } from './AttachmentPdfCard';
-import { isDetailsRedundant } from '../utils/textRedundancy';
 
 interface HomeworkViewProps {
   currentClass: ClassId;
@@ -298,7 +297,7 @@ export const HomeworkView: React.FC<HomeworkViewProps> = ({
                         </span>
                       )}
 
-                      {hw.pages && hw.pages !== hw.task && (
+                      {hw.pages && (
                         <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-lg text-xs font-black bg-slate-100 text-slate-800 border border-slate-300 shadow-2xs">
                           <BookOpen className="w-3.5 h-3.5 text-slate-500" />
                           <span>{hw.pages}</span>
@@ -310,29 +309,16 @@ export const HomeworkView: React.FC<HomeworkViewProps> = ({
                           <span>Dictation list 📝</span>
                         </span>
                       )}
-
-                      {checkText.includes('التحدث مع الطفل بالفصحى') && (
-                        <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-lg text-xs font-black bg-emerald-50 text-emerald-950 border border-emerald-300 shadow-2xs">
-                          <span>🗣️ التحدث بالفصحى دقيقة يومياً</span>
-                        </span>
-                      )}
                     </div>
 
                     {/* Task Description */}
                     <p
-                      className={`text-sm font-black leading-relaxed pt-0.5 whitespace-pre-line ${
+                      className={`text-sm font-black leading-snug pt-0.5 ${
                         hw.completed ? 'line-through text-slate-400' : 'text-slate-950'
                       }`}
                     >
                       {hw.task}
                     </p>
-
-                    {/* Additional Details only if distinct and not already repeated in the bold task */}
-                    {hw.details && !isDetailsRedundant(hw.task, hw.details) && (
-                      <p className="text-xs font-semibold text-slate-600 mt-1 leading-relaxed whitespace-pre-line">
-                        {hw.details}
-                      </p>
-                    )}
 
                     {/* Elegant Word Cards Grid for Dictation Lists */}
                     {(hw.task.toLowerCase().includes('dictation list') || hw.task.includes('كلمات الإملاء')) && (() => {

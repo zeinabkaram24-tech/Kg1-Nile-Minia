@@ -2,7 +2,6 @@ import React, { useState, useEffect, useRef } from 'react';
 import { X, Upload, Link2, FileText, Sparkles, BookOpen, ExternalLink, Calendar, HelpCircle, Mic, MicOff, Loader2 } from 'lucide-react';
 import { ClassId, SchoolDay, SubjectName, ClassworkEntry, HomeworkEntry, TomorrowSpecialNote } from '../types';
 import { NEXT_SCHOOL_DAY } from '../data/timetables';
-import { isDetailsRedundant } from '../utils/textRedundancy';
 
 interface InteractiveEditorModalProps {
   isOpen: boolean;
@@ -518,11 +517,10 @@ export const InteractiveEditorModal: React.FC<InteractiveEditorModalProps> = ({
         alert('يرجى إدخال عنوان الحصة الدراسية.');
         return;
       }
-      const cleanDetails = isDetailsRedundant(title.trim(), details.trim()) ? undefined : (details.trim() || undefined);
       onSave('classwork', {
         ...baseData,
         title: title.trim(),
-        details: cleanDetails,
+        details: details.trim() || undefined,
         pages: pages.trim() || undefined,
         day,
         period,
@@ -533,11 +531,10 @@ export const InteractiveEditorModal: React.FC<InteractiveEditorModalProps> = ({
         alert('يرجى إدخال تفاصيل الواجب المنزلي.');
         return;
       }
-      const cleanDetails = isDetailsRedundant(title.trim(), details.trim()) ? undefined : (details.trim() || undefined);
       onSave('homework', {
         ...baseData,
         task: title.trim(),
-        details: cleanDetails,
+        details: details.trim() || undefined,
         pages: pages.trim() || undefined,
         assignedDay,
         dueDay,
@@ -1072,44 +1069,27 @@ export const InteractiveEditorModal: React.FC<InteractiveEditorModalProps> = ({
             </h4>
 
             {/* Link inputs */}
-            <div className="space-y-2">
-              <div className="grid grid-cols-2 gap-2.5">
-                <div>
-                  <label className="block text-[10px] font-black text-slate-500 mb-1">رابط إلكتروني مرفق (URL):</label>
-                  <input
-                    type="url"
-                    placeholder="https://example.com/..."
-                    value={linkUrl}
-                    onChange={(e) => setLinkUrl(e.target.value)}
-                    className="w-full text-[11px] font-bold p-2 bg-white border border-slate-200 rounded-xl focus:border-indigo-400"
-                  />
-                </div>
-                <div>
-                  <label className="block text-[10px] font-black text-slate-500 mb-1">اسم الرابط المرفق:</label>
-                  <input
-                    type="text"
-                    placeholder="مثال: فيديو شرح الدرس 📺"
-                    value={linkTitle}
-                    onChange={(e) => setLinkTitle(e.target.value)}
-                    className="w-full text-[11px] font-bold p-2 bg-white border border-slate-200 rounded-xl focus:border-indigo-400"
-                  />
-                </div>
+            <div className="grid grid-cols-2 gap-2.5">
+              <div>
+                <label className="block text-[10px] font-black text-slate-500 mb-1">رابط إلكتروني مرفق (URL):</label>
+                <input
+                  type="url"
+                  placeholder="https://example.com/..."
+                  value={linkUrl}
+                  onChange={(e) => setLinkUrl(e.target.value)}
+                  className="w-full text-[11px] font-bold p-2 bg-white border border-slate-200 rounded-xl focus:border-indigo-400"
+                />
               </div>
-              {linkUrl && (
-                <div className="flex items-center justify-between p-2 bg-blue-50 text-blue-950 rounded-xl border border-blue-200 text-xs font-bold">
-                  <span className="truncate max-w-[320px]">🔗 {linkUrl}</span>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setLinkUrl('');
-                      setLinkTitle('');
-                    }}
-                    className="text-rose-600 hover:text-rose-800 font-black cursor-pointer text-[10px]"
-                  >
-                    حذف الرابط ❌
-                  </button>
-                </div>
-              )}
+              <div>
+                <label className="block text-[10px] font-black text-slate-500 mb-1">اسم الرابط المرفق:</label>
+                <input
+                  type="text"
+                  placeholder="مثال: فيديو شرح الدرس 📺"
+                  value={linkTitle}
+                  onChange={(e) => setLinkTitle(e.target.value)}
+                  className="w-full text-[11px] font-bold p-2 bg-white border border-slate-200 rounded-xl focus:border-indigo-400"
+                />
+              </div>
             </div>
 
             {/* File Upload Zone */}

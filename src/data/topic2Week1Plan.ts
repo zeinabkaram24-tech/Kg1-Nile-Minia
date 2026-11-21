@@ -5,31 +5,6 @@ export const TOPIC2_WEEK1_CLASSWORK: ClassworkEntry[] = [
   // --- SUNDAY (11-10-2026) ---
   // ==========================================
   {
-    id: 'cw-b2-w1-eng-sun',
-    classId: 'ALL',
-    day: 'Sunday',
-    period: 1,
-    subject: 'English',
-    title: "1- I am too absolutely small for school' story & 2- Show and tell talking activity & 3- Number /5/",
-    details: "1- I am too absolutely small for school' story. 2- Show and tell talking activity. 3- number /5/. (Pages: 2 to 9).",
-    pages: 'P : 2 to 9',
-    block: 2,
-    week: 1,
-    completed: false,
-    linkUrl: 'https://www.youtube.com/results?search_query=I+am+too+absolutely+small+for+school+story',
-    linkTitle: "I am too absolutely small for school' story 📖",
-    links: [
-      {
-        title: "I am too absolutely small for school' story 📖",
-        url: 'https://www.youtube.com/results?search_query=I+am+too+absolutely+small+for+school+story',
-      },
-      {
-        title: 'number 5 🔢',
-        url: 'https://www.youtube.com/watch?v=-6OM_nSyod0',
-      },
-    ],
-  },
-  {
     id: 'cw-b2-w1-ara-sun',
     classId: 'ALL',
     day: 'Sunday',
@@ -54,27 +29,6 @@ export const TOPIC2_WEEK1_CLASSWORK: ClassworkEntry[] = [
   // ==========================================
   // --- MONDAY (12-10-2026) ---
   // ==========================================
-  {
-    id: 'cw-b2-w1-eng-mon',
-    classId: 'ALL',
-    day: 'Monday',
-    period: 2,
-    subject: 'English',
-    title: '1- Number sheet & 2- Wavy line pattern & 3- Letter sounds starting with <t>',
-    details: '1- Number sheet. 2) Wavy line pattern. 3) Learn letter sounds in English words, starting with <t>. (Pages: 2-11).',
-    pages: 'Pages : 2-11',
-    block: 2,
-    week: 1,
-    completed: false,
-    linkUrl: 'https://www.youtube.com/watch?v=sx0vOpp_mfE',
-    linkTitle: 'Jolly phonics song 🎵',
-    links: [
-      {
-        title: 'Jolly phonics song 🎵',
-        url: 'https://www.youtube.com/watch?v=sx0vOpp_mfE',
-      },
-    ],
-  },
   {
     id: 'cw-b2-w1-ara-mon',
     classId: 'ALL',
@@ -101,31 +55,6 @@ export const TOPIC2_WEEK1_CLASSWORK: ClassworkEntry[] = [
   // --- TUESDAY (13-10-2026) ---
   // ==========================================
   {
-    id: 'cw-b2-w1-eng-tue',
-    classId: 'ALL',
-    day: 'Tuesday',
-    period: 3,
-    subject: 'English',
-    title: '1- Identify names and register & 2- Introduce brown color / triangle shape & 3- Worksheet',
-    details: '1- Identify their names and register. 2- Introduce brown color / triangle shape. 3- Worksheet. (Pages: 2-11).',
-    pages: 'Pages : 2-11',
-    block: 2,
-    week: 1,
-    completed: false,
-    linkUrl: 'https://www.youtube.com/watch?v=8Js2M6RE9VM',
-    linkTitle: 'Brown color 🎨',
-    links: [
-      {
-        title: 'Brown color 🎨',
-        url: 'https://www.youtube.com/watch?v=8Js2M6RE9VM',
-      },
-      {
-        title: 'Triangle shape 🔺',
-        url: 'https://www.youtube.com/watch?v=pCNk-pl8img&list=RDpCNk-pl8img&start_radio=1',
-      },
-    ],
-  },
-  {
     id: 'cw-b2-w1-ara-tue',
     classId: 'ALL',
     day: 'Tuesday',
@@ -150,31 +79,6 @@ export const TOPIC2_WEEK1_CLASSWORK: ClassworkEntry[] = [
   // ==========================================
   // --- WEDNESDAY (14-10-2026) ---
   // ==========================================
-  {
-    id: 'cw-b2-w1-eng-wed',
-    classId: 'ALL',
-    day: 'Wednesday',
-    period: 1,
-    subject: 'English',
-    title: '1- Writing table & 2- Revise pre-taught sounds & 3- Count family members',
-    details: '1- Writing table. 2- Revise pre-taught sounds. 3- Count family members. (Pages: 2-11).',
-    pages: 'Pages : 2-11',
-    block: 2,
-    week: 1,
-    completed: false,
-    linkUrl: 'https://www.youtube.com/watch?v=sx0vOpp_mfE',
-    linkTitle: 'Jolly phonics song 🎵',
-    links: [
-      {
-        title: 'Jolly phonics song 🎵',
-        url: 'https://www.youtube.com/watch?v=sx0vOpp_mfE',
-      },
-      {
-        title: 'Family members 👨‍👩‍👧‍👦',
-        url: 'https://www.youtube.com/watch?v=0FFCt88rwlc&list=RD0FFCt88rwlc&start_radio=1',
-      },
-    ],
-  },
   {
     id: 'cw-b2-w1-ara-wed',
     classId: 'ALL',
@@ -201,27 +105,6 @@ export const TOPIC2_WEEK1_CLASSWORK: ClassworkEntry[] = [
   // --- THURSDAY (15-10-2026) ---
   // ==========================================
   {
-    id: 'cw-b2-w1-eng-thu',
-    classId: 'ALL',
-    day: 'Thursday',
-    period: 3,
-    subject: 'English',
-    title: '1- Carpet time & 2- Count to ten with fingers & 3- Writing patterns',
-    details: '1- Carpet time. 2- Count to ten with fingers. 3- Writing patterns. (Pages: 2-11).',
-    pages: 'Pages : 2-11',
-    block: 2,
-    week: 1,
-    completed: false,
-    linkUrl: 'https://www.youtube.com/watch?v=xNw1SSz18Gg',
-    linkTitle: 'Count using fingers 🖐️',
-    links: [
-      {
-        title: 'Count using fingers 🖐️',
-        url: 'https://www.youtube.com/watch?v=xNw1SSz18Gg',
-      },
-    ],
-  },
-  {
     id: 'cw-b2-w1-ara-thu',
     classId: 'ALL',
     day: 'Thursday',
@@ -247,32 +130,6 @@ export const TOPIC2_WEEK1_HOMEWORK: HomeworkEntry[] = [
   // ==========================================
   // --- SUNDAY (11-10-2026) ---
   // ==========================================
-  {
-    id: 'hw-b2-w1-eng-sun',
-    classId: 'ALL',
-    assignedDay: 'Sunday',
-    dueDay: 'Monday',
-    subject: 'English',
-    task: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    details: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    pages: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    block: 2,
-    week: 1,
-    completed: false,
-    priority: 'normal',
-    linkUrl: 'https://www.youtube.com/results?search_query=I+am+too+absolutely+small+for+school+story',
-    linkTitle: "I am too absolutely small for school' story 📖",
-    links: [
-      {
-        title: "I am too absolutely small for school' story 📖",
-        url: 'https://www.youtube.com/results?search_query=I+am+too+absolutely+small+for+school+story',
-      },
-      {
-        title: 'number 5 🔢',
-        url: 'https://www.youtube.com/watch?v=-6OM_nSyod0',
-      },
-    ],
-  },
   {
     id: 'hw-b2-w1-ara-sun',
     classId: 'ALL',
@@ -304,28 +161,6 @@ export const TOPIC2_WEEK1_HOMEWORK: HomeworkEntry[] = [
   // --- MONDAY (12-10-2026) ---
   // ==========================================
   {
-    id: 'hw-b2-w1-eng-mon',
-    classId: 'ALL',
-    assignedDay: 'Monday',
-    dueDay: 'Tuesday',
-    subject: 'English',
-    task: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    details: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    pages: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    block: 2,
-    week: 1,
-    completed: false,
-    priority: 'normal',
-    linkUrl: 'https://www.youtube.com/watch?v=sx0vOpp_mfE',
-    linkTitle: 'Jolly phonics song 🎵',
-    links: [
-      {
-        title: 'Jolly phonics song 🎵',
-        url: 'https://www.youtube.com/watch?v=sx0vOpp_mfE',
-      },
-    ],
-  },
-  {
     id: 'hw-b2-w1-ara-mon',
     classId: 'ALL',
     assignedDay: 'Monday',
@@ -352,50 +187,24 @@ export const TOPIC2_WEEK1_HOMEWORK: HomeworkEntry[] = [
   // --- TUESDAY (13-10-2026) ---
   // ==========================================
   {
-    id: 'hw-b2-w1-eng-tue',
-    classId: 'ALL',
-    assignedDay: 'Tuesday',
-    dueDay: 'Wednesday',
-    subject: 'English',
-    task: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    details: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    pages: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    block: 2,
-    week: 1,
-    completed: false,
-    priority: 'normal',
-    linkUrl: 'https://www.youtube.com/watch?v=8Js2M6RE9VM',
-    linkTitle: 'Brown color 🎨',
-    links: [
-      {
-        title: 'Brown color 🎨',
-        url: 'https://www.youtube.com/watch?v=8Js2M6RE9VM',
-      },
-      {
-        title: 'Triangle shape 🔺',
-        url: 'https://www.youtube.com/watch?v=pCNk-pl8img&list=RDpCNk-pl8img&start_radio=1',
-      },
-    ],
-  },
-  {
     id: 'hw-b2-w1-ara-tue',
     classId: 'ALL',
     assignedDay: 'Tuesday',
     dueDay: 'Wednesday',
     subject: 'Arabic',
-    task: 'حل أوراق العمل ص 5 + مشاهدة فيديو حركات حرف التاء 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة',
-    details: '',
-    pages: 'ورقة العمل ص 5',
+    task: 'حل ورقة العمل صفحة 4 والاستماع لفيديو رقم 3 📝',
+    details: 'حل ورقة العمل صفحة 4 ومتابعة الاستماع لفيديو الرقم 3 لتنمية مهارة الاستماع.',
+    pages: 'ورقة العمل ص 4',
     block: 2,
     week: 1,
     completed: false,
     priority: 'normal',
-    linkUrl: 'https://youtu.be/BiwQsbDQ4uQ?si=BGnDnk0',
-    linkTitle: 'فيديو حركات حرف التاء 🎬',
+    linkUrl: 'https://www.youtube.com/watch?v=bJYnofzhXc9',
+    linkTitle: 'أغنية الرقم ثلاثة ومدلوله 🎵',
     links: [
       {
-        title: 'فيديو حركات حرف التاء 🎬',
-        url: 'https://youtu.be/BiwQsbDQ4uQ?si=BGnDnk0',
+        title: 'أغنية الرقم ثلاثة ومدلوله 🎵',
+        url: 'https://www.youtube.com/watch?v=bJYnofzhXc9',
       },
     ],
   },
@@ -403,32 +212,6 @@ export const TOPIC2_WEEK1_HOMEWORK: HomeworkEntry[] = [
   // ==========================================
   // --- WEDNESDAY (14-10-2026) ---
   // ==========================================
-  {
-    id: 'hw-b2-w1-eng-wed',
-    classId: 'ALL',
-    assignedDay: 'Wednesday',
-    dueDay: 'Thursday',
-    subject: 'English',
-    task: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    details: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    pages: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    block: 2,
-    week: 1,
-    completed: false,
-    priority: 'normal',
-    linkUrl: 'https://www.youtube.com/watch?v=0FFCt88rwlc&list=RD0FFCt88rwlc&start_radio=1',
-    linkTitle: 'Family members 👨‍👩‍👧‍👦',
-    links: [
-      {
-        title: 'Jolly phonics song 🎵',
-        url: 'https://www.youtube.com/watch?v=sx0vOpp_mfE',
-      },
-      {
-        title: 'Family members 👨‍👩‍👧‍👦',
-        url: 'https://www.youtube.com/watch?v=0FFCt88rwlc&list=RD0FFCt88rwlc&start_radio=1',
-      },
-    ],
-  },
   {
     id: 'hw-b2-w1-ara-wed',
     classId: 'ALL',
@@ -456,28 +239,6 @@ export const TOPIC2_WEEK1_HOMEWORK: HomeworkEntry[] = [
   // --- THURSDAY (15-10-2026) ---
   // ==========================================
   {
-    id: 'hw-b2-w1-eng-thu',
-    classId: 'ALL',
-    assignedDay: 'Thursday',
-    dueDay: 'Sunday',
-    subject: 'English',
-    task: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    details: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    pages: 'Homework page 2, 3, 7, 8, and 11. Activity book page 3, 7',
-    block: 2,
-    week: 1,
-    completed: false,
-    priority: 'normal',
-    linkUrl: 'https://www.youtube.com/watch?v=xNw1SSz18Gg',
-    linkTitle: 'Count using fingers 🖐️',
-    links: [
-      {
-        title: 'Count using fingers 🖐️',
-        url: 'https://www.youtube.com/watch?v=xNw1SSz18Gg',
-      },
-    ],
-  },
-  {
     id: 'hw-b2-w1-ara-thu',
     classId: 'ALL',
     assignedDay: 'Thursday',
@@ -500,19 +261,5 @@ export const TOPIC2_WEEK1_HOMEWORK: HomeworkEntry[] = [
   },
 ];
 
-export const TOPIC2_WEEK1_SPECIAL_NOTES: TomorrowSpecialNote[] = [
-  {
-    id: 'tn-b2-w1-eng-sun-toy',
-    classId: 'ALL',
-    targetDay: 'Sunday',
-    subject: 'English',
-    note: "Kindly send your child's favorite toy with him/her to school to talk about in the show and tell activity 🧸",
-    arabicNote: "برجاء إرسال اللعبة المفضلة لطفلك معه إلى المدرسة للتحدث عنها في نشاط (Show and tell) 🧸",
-    bagItem: "اللعبة المفضلة للطفل (Favorite Toy)",
-    icon: '🧸',
-    block: 2,
-    week: 1,
-    isQuiz: false,
-    categoryType: 'note',
-  },
-];
+export const TOPIC2_WEEK1_SPECIAL_NOTES: TomorrowSpecialNote[] = [];
+
