@@ -9,6 +9,7 @@ import {
 } from '../data/timetables';
 import { SPECIAL_TEACHER_NOTES } from '../data/defaultWeeklyPlan';
 import { WEEK2_SPECIAL_NOTES } from '../data/week2Plan';
+import { stripTeacherNamesFromText } from '../utils/taskSanitizer';
 
 interface PrintSheetProps {
   currentClass: ClassId;
@@ -97,9 +98,9 @@ export const PrintSheet: React.FC<PrintSheetProps> = ({
               const cw = dayClasswork.find((c) => c.period === slot.period);
               return (
                 <li key={slot.period} className="leading-tight">
-                  <strong>P{slot.period} ({slot.subject}):</strong> {cw ? cw.title : 'Standard Curriculum'}{' '}
+                  <strong>P{slot.period} ({slot.subject}):</strong> {cw ? stripTeacherNamesFromText(cw.title) : 'Standard Curriculum'}{' '}
                   {cw?.pages && <span className="italic font-normal">[{cw.pages}]</span>}
-                  <span className="text-slate-600 text-[10px]"> — {slot.teacher}</span>
+                  {slot.teacher && <span className="text-slate-600 text-[10px]"> — {slot.teacher}</span>}
                 </li>
               );
             })}
@@ -118,7 +119,7 @@ export const PrintSheet: React.FC<PrintSheetProps> = ({
               {dueTomorrowHomework.map((hw) => (
                 <li key={hw.id} className="leading-tight">
                   <span className="inline-block w-3 h-3 border border-black mr-1.5 align-middle"></span>
-                  <strong>{hw.subject}:</strong> {hw.task}{' '}
+                  <strong>{hw.subject}:</strong> {stripTeacherNamesFromText(hw.task)}{' '}
                   {hw.pages && <span>({hw.pages})</span>}
                   <div className="text-[10px] text-slate-600 pl-5 font-semibold">
                     Due: Tomorrow ({hw.dueDay})
@@ -185,7 +186,7 @@ export const PrintSheet: React.FC<PrintSheetProps> = ({
                 <li key={idx} className="flex items-start gap-1.5">
                   <span className="inline-block w-3 h-3 border border-black shrink-0 mt-0.5"></span>
                   <div>
-                    <strong>[{sn.subject}]</strong> {sn.note} <span className="text-slate-600">({sn.arabicNote})</span>
+                    <strong>[{sn.subject}]</strong> {stripTeacherNamesFromText(sn.note)} <span className="text-slate-600">({stripTeacherNamesFromText(sn.arabicNote)})</span>
                   </div>
                 </li>
               ))}

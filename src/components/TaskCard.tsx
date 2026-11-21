@@ -4,6 +4,7 @@ import { SubjectIcon } from './SubjectIcon';
 import { TaskTypeBadge } from './SubjectBadge';
 import { playChimeSound, triggerTaskDoneConfetti } from '../utils/celebration';
 import { extractFirstUrl, extractAllUrls, getLinkActionLabel, getFriendlyDomain, isVideoUrl } from '../utils/urlHelper';
+import { stripTeacherNamesFromText } from '../utils/taskSanitizer';
 import { Edit3, Trash2, BookOpen, Clock, Check, Circle, StickyNote, CheckCircle2, X, ExternalLink, PlayCircle, Headphones } from 'lucide-react';
 
 interface TaskCardProps {
@@ -155,16 +156,16 @@ export const TaskCard: React.FC<TaskCardProps> = ({
                 : 'text-slate-900'
             }`}
           >
-            {task.title}
+            {stripTeacherNamesFromText(task.title)}
           </h3>
 
-          {task.details && (
+          {task.details && stripTeacherNamesFromText(task.details) && (
             <p
               className={`text-xs sm:text-sm mt-1 leading-relaxed ${
                 task.isDone ? 'line-through text-slate-400' : 'text-slate-600'
               }`}
             >
-              {task.details}
+              {stripTeacherNamesFromText(task.details)}
             </p>
           )}
 

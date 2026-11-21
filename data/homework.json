@@ -5623,253 +5623,6 @@
     "created_at": "2026-11-14T12:08:19.440825+00:00"
   },
   {
-    "id": "hw-b2-w2-ara-sun",
-    "class_id": "ALL",
-    "assigned_day": "Sunday",
-    "due_day": "Monday",
-    "subject": "Arabic",
-    "task": "حل أوراق العمل ص 7 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
-    "details": "||LINK_TITLE:فيديو مشاهدة حرف الثاء 🎥 ||LINKS_JSON:[{\"title\":\"فيديو مشاهدة حرف الثاء 🎥\",\"url\":\"https://youtu.be/z5SfBx9EArE?si=GMZCIl8R6zzyBDmu\"}]",
-    "pages": "ورقة العمل ص 7",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 2,
-    "link_url": "https://youtu.be/z5SfBx9EArE?si=GMZCIl8R6zzyBDmu",
-    "link_title": "فيديو مشاهدة حرف الثاء 🎥",
-    "links": [
-      {
-        "url": "https://youtu.be/z5SfBx9EArE?si=GMZCIl8R6zzyBDmu",
-        "title": "فيديو مشاهدة حرف الثاء 🎥"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.360819+00:00"
-  },
-  {
-    "id": "hw-b2-w2-ara-mon",
-    "class_id": "ALL",
-    "assigned_day": "Monday",
-    "due_day": "Tuesday",
-    "subject": "Arabic",
-    "task": "حل أوراق العمل ص 8 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
-    "details": "||LINK_TITLE:فيديو حرف الثاء بالحركات 🎥 ||LINKS_JSON:[{\"title\":\"فيديو حرف الثاء بالحركات 🎥\",\"url\":\"https://youtu.be/N7J4NhaXWPE?si=wNR14wJ5IQfnS2G\"}]",
-    "pages": "ورقة العمل ص 8",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 2,
-    "link_url": "https://youtu.be/N7J4NhaXWPE?si=wNR14wJ5IQfnS2G",
-    "link_title": "فيديو حرف الثاء بالحركات 🎥",
-    "links": [
-      {
-        "url": "https://youtu.be/N7J4NhaXWPE?si=wNR14wJ5IQfnS2G",
-        "title": "فيديو حرف الثاء بالحركات 🎥"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.360819+00:00"
-  },
-  {
-    "id": "hw-b2-w2-ara-tue",
-    "class_id": "ALL",
-    "assigned_day": "Tuesday",
-    "due_day": "Wednesday",
-    "subject": "Arabic",
-    "task": "حل الكتاب المدرسي ص 16, 17 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
-    "details": "||LINK_TITLE:فيديو مراجعة الحروف 📚 ||LINKS_JSON:[{\"title\":\"فيديو مراجعة الحروف 📚\",\"url\":\"https://youtu.be/7iRTXkvDr5s?feature=shared\"}]",
-    "pages": "الكتاب ص 16, 17",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 2,
-    "link_url": "https://youtu.be/7iRTXkvDr5s?feature=shared",
-    "link_title": "فيديو مراجعة الحروف 📚",
-    "links": [
-      {
-        "url": "https://youtu.be/7iRTXkvDr5s?feature=shared",
-        "title": "فيديو مراجعة الحروف 📚"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.360819+00:00"
-  },
-  {
-    "id": "hw-b2-w2-ara-wed",
-    "class_id": "ALL",
-    "assigned_day": "Wednesday",
-    "due_day": "Thursday",
-    "subject": "Arabic",
-    "task": "حل أوراق العمل ص 9, 10 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
-    "details": "||LINK_TITLE:فيديو غرف ومحتويات المنزل 🏠 ||LINKS_JSON:[{\"title\":\"فيديو غرف ومحتويات المنزل 🏠\",\"url\":\"https://youtu.be/-_1wiM1uO74o?si=EN_bkLUnnSgn6jD\"}]",
-    "pages": "ورقة العمل ص 9, 10",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 2,
-    "link_url": "https://youtu.be/-_1wiM1uO74o?si=EN_bkLUnnSgn6jD",
-    "link_title": "فيديو غرف ومحتويات المنزل 🏠",
-    "links": [
-      {
-        "url": "https://youtu.be/-_1wiM1uO74o?si=EN_bkLUnnSgn6jD",
-        "title": "فيديو غرف ومحتويات المنزل 🏠"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.360819+00:00"
-  },
-  {
-    "id": "hw-b2-w2-ara-thu",
-    "class_id": "ALL",
-    "assigned_day": "Thursday",
-    "due_day": "Sunday",
-    "subject": "Arabic",
-    "task": "مراجعة آداب الاستئذان ومشاهدة الفيديو 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
-    "details": "||LINK_TITLE:فيديو آداب الاستئذان 🚪 ||LINKS_JSON:[{\"title\":\"فيديو آداب الاستئذان 🚪\",\"url\":\"https://youtu.be/U4bfczOvHNA?feature=shared\"}]",
-    "pages": null,
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 2,
-    "link_url": "https://youtu.be/U4bfczOvHNA?feature=shared",
-    "link_title": "فيديو آداب الاستئذان 🚪",
-    "links": [
-      {
-        "url": "https://youtu.be/U4bfczOvHNA?feature=shared",
-        "title": "فيديو آداب الاستئذان 🚪"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.360819+00:00"
-  },
-  {
-    "id": "hw-b2-w2-eng-sun",
-    "class_id": "ALL",
-    "assigned_day": "Sunday",
-    "due_day": "Monday",
-    "subject": "English",
-    "task": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
-    "details": "||LINK_TITLE:Mummy do you love me 📖 ||LINKS_JSON:[{\"title\":\"Mummy do you love me 📖\",\"url\":\"https://www.youtube.com/watch?v=HkkYaj0m6cg\"},{\"title\":\"Jolly phonics (/i/ sound) 🎵\",\"url\":\"https://www.youtube.com/watch?v=sx0vOpp_mfE\"},{\"title\":\"Count numbers from 1 to 10 🔢\",\"url\":\"https://www.youtube.com/watch?v=xjnlymFLSdM\"},{\"title\":\"Mummy Do You Love Me (Video Search) 🔍\",\"url\":\"https://www.google.com/search?sca_esv=4335b8c42c0b5a58&sxsrf=APpeQnt6n1gayADB_ScSXN6ICwRYVNzDyA:1791976336425&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cxpBkeIeqYwoCbfNVc4vKE7plZzta63Pe5DpJ3XFR9XzxI1gxDxLun-GtPKavu3kE6dTvtimD_9oi6BCfIFjRyQhv7Ie_bdchkQpA7AEMX4enLukMnWkWRSmbUED2_FiJqeWBVQN8GHvqPrnu4_iy2K3rkfbjobMY12RBVltjHQFaYBhh_9zInOYpQ2gB29vczCdpw&q=mummy+do+you+love+me&sa=X&sqi=2&ved=2ahUKEwiswemHsLmXAxW4hP0HHYOrImIQtKgLegQIHxAB&biw=1536&bih=695&dpr=1.25#fpstate=ive&vld=cid:ad99179b,vid:68YeoDe8rAg,st:0\"}]",
-    "pages": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 2,
-    "link_url": "https://www.youtube.com/watch?v=HkkYaj0m6cg",
-    "link_title": "Mummy do you love me 📖",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg",
-        "title": "Mummy do you love me 📖"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=sx0vOpp_mfE",
-        "title": "Jolly phonics (/i/ sound) 🎵"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=xjnlymFLSdM",
-        "title": "Count numbers from 1 to 10 🔢"
-      },
-      {
-        "url": "https://www.google.com/search?sca_esv=4335b8c42c0b5a58&sxsrf=APpeQnt6n1gayADB_ScSXN6ICwRYVNzDyA:1791976336425&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cxpBkeIeqYwoCbfNVc4vKE7plZzta63Pe5DpJ3XFR9XzxI1gxDxLun-GtPKavu3kE6dTvtimD_9oi6BCfIFjRyQhv7Ie_bdchkQpA7AEMX4enLukMnWkWRSmbUED2_FiJqeWBVQN8GHvqPrnu4_iy2K3rkfbjobMY12RBVltjHQFaYBhh_9zInOYpQ2gB29vczCdpw&q=mummy+do+you+love+me&sa=X&sqi=2&ved=2ahUKEwiswemHsLmXAxW4hP0HHYOrImIQtKgLegQIHxAB&biw=1536&bih=695&dpr=1.25#fpstate=ive&vld=cid:ad99179b,vid:68YeoDe8rAg,st:0",
-        "title": "Mummy Do You Love Me (Video Search) 🔍"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.360819+00:00"
-  },
-  {
-    "id": "hw-b2-w2-eng-mon",
-    "class_id": "ALL",
-    "assigned_day": "Monday",
-    "due_day": "Tuesday",
-    "subject": "English",
-    "task": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
-    "details": "||LINK_TITLE:Shapes' songs 🔺 ||LINKS_JSON:[{\"title\":\"Shapes' song 1 🔺\",\"url\":\"https://www.youtube.com/watch?v=pfRuLS-Vnjs\"},{\"title\":\"Shapes' song 2 🟡\",\"url\":\"https://www.youtube.com/watch?v=OEbRDtCAFdU\"},{\"title\":\"Shapes' song 3 🟩\",\"url\":\"https://www.youtube.com/watch?v=gzS78Wc0O5U\"},{\"title\":\"Zig Zag line 〰️\",\"url\":\"https://www.youtube.com/watch?v=s-Z_LTaXpW8&list=RDs-Z_LTaXpW8&start_radio=1\"},{\"title\":\"Number 6 6️⃣\",\"url\":\"https://www.youtube.com/watch?v=oi9tq0PTH7k\"}]",
-    "pages": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 2,
-    "link_url": "https://www.youtube.com/watch?v=pfRuLS-Vnjs",
-    "link_title": "Shapes' songs 🔺",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=pfRuLS-Vnjs",
-        "title": "Shapes' song 1 🔺"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=OEbRDtCAFdU",
-        "title": "Shapes' song 2 🟡"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=gzS78Wc0O5U",
-        "title": "Shapes' song 3 🟩"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=s-Z_LTaXpW8&list=RDs-Z_LTaXpW8&start_radio=1",
-        "title": "Zig Zag line 〰️"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=oi9tq0PTH7k",
-        "title": "Number 6 6️⃣"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.360819+00:00"
-  },
-  {
-    "id": "hw-b2-w2-eng-tue",
-    "class_id": "ALL",
-    "assigned_day": "Tuesday",
-    "due_day": "Wednesday",
-    "subject": "English",
-    "task": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
-    "details": "||LINK_TITLE:Purple color 💜 ||LINKS_JSON:[{\"title\":\"Purple color 💜\",\"url\":\"https://www.youtube.com/watch?v=lxDaZ_2VyG4\"},{\"title\":\"Blending sounds 🔤\",\"url\":\"https://www.youtube.com/watch?v=3ovJIxTQpsU\"},{\"title\":\"Heart shape ❤️\",\"url\":\"https://www.youtube.com/watch?v=gaYoLrvVhvM&list=RDgaYoLrvVhvM&start_radio=1\"}]",
-    "pages": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 2,
-    "link_url": "https://www.youtube.com/watch?v=lxDaZ_2VyG4",
-    "link_title": "Purple color 💜",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=lxDaZ_2VyG4",
-        "title": "Purple color 💜"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=3ovJIxTQpsU",
-        "title": "Blending sounds 🔤"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=gaYoLrvVhvM&list=RDgaYoLrvVhvM&start_radio=1",
-        "title": "Heart shape ❤️"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.360819+00:00"
-  },
-  {
-    "id": "hw-b2-w2-eng-wed",
-    "class_id": "ALL",
-    "assigned_day": "Wednesday",
-    "due_day": "Thursday",
-    "subject": "English",
-    "task": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
-    "details": "||LINK_TITLE:Jolly phonics song 🎵 ||LINKS_JSON:[{\"title\":\"Jolly phonics song 🎵\",\"url\":\"https://www.youtube.com/watch?v=sx0vOpp_mfE\"},{\"title\":\"Home rooms 🏠\",\"url\":\"https://www.youtube.com/watch?v=aOSJZbHoiY8\"}]",
-    "pages": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 2,
-    "link_url": "https://www.youtube.com/watch?v=sx0vOpp_mfE",
-    "link_title": "Jolly phonics song 🎵",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=sx0vOpp_mfE",
-        "title": "Jolly phonics song 🎵"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=aOSJZbHoiY8",
-        "title": "Home rooms 🏠"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.360819+00:00"
-  },
-  {
     "id": "hw-b2-w1-G2B-Thursday-math",
     "class_id": "G2B",
     "assigned_day": "Thursday",
@@ -5904,37 +5657,6 @@
     "link_title": null,
     "links": [],
     "created_at": "2026-11-14T12:08:19.594143+00:00"
-  },
-  {
-    "id": "hw-b2-w2-eng-thu",
-    "class_id": "ALL",
-    "assigned_day": "Thursday",
-    "due_day": "Sunday",
-    "subject": "English",
-    "task": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
-    "details": "||LINK_TITLE:Count using fingers 🖐️ ||LINKS_JSON:[{\"title\":\"Count using fingers 🖐️\",\"url\":\"https://www.youtube.com/watch?v=xNw1SSz18Gg\"},{\"title\":\"Count numbers from 1 to 10 🔢\",\"url\":\"https://www.youtube.com/watch?v=xjnlymFLSdM\"},{\"title\":\"Solve number problems with a story 📚\",\"url\":\"https://www.youtube.com/watch?v=HkkYaj0m6cg\"}]",
-    "pages": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 2,
-    "link_url": "https://www.youtube.com/watch?v=xNw1SSz18Gg",
-    "link_title": "Count using fingers 🖐️",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=xNw1SSz18Gg",
-        "title": "Count using fingers 🖐️"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=xjnlymFLSdM",
-        "title": "Count numbers from 1 to 10 🔢"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg",
-        "title": "Solve number problems with a story 📚"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.360819+00:00"
   },
   {
     "id": "hw-b2-w2-G2B-Thursday-math_b1",
@@ -8722,75 +8444,6 @@
     "created_at": "2026-11-14T12:08:19.594143+00:00"
   },
   {
-    "id": "hw-b2-w3-ara-sun",
-    "class_id": "ALL",
-    "assigned_day": "Sunday",
-    "due_day": "Monday",
-    "subject": "Arabic",
-    "task": "حل أوراق العمل ص 11 + مشاهدة الفيديو 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
-    "details": "||LINK_TITLE:فيديو حرف الجيم (ج - جـ) 🎥 ||LINKS_JSON:[{\"title\":\"فيديو حرف الجيم (ج - جـ) 🎥\",\"url\":\"https://youtu.be/yMUsppfRyZs?si=ih7mNn7sH9VLW1aL\"}]",
-    "pages": "ورقة العمل ص 11",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 3,
-    "link_url": "https://youtu.be/yMUsppfRyZs?si=ih7mNn7sH9VLW1aL",
-    "link_title": "فيديو حرف الجيم (ج - جـ) 🎥",
-    "links": [
-      {
-        "url": "https://youtu.be/yMUsppfRyZs?si=ih7mNn7sH9VLW1aL",
-        "title": "فيديو حرف الجيم (ج - جـ) 🎥"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.594143+00:00"
-  },
-  {
-    "id": "hw-b2-w3-ara-mon",
-    "class_id": "ALL",
-    "assigned_day": "Monday",
-    "due_day": "Tuesday",
-    "subject": "Arabic",
-    "task": "حل أوراق العمل ص 12 + متابعة حركات حرف الجيم 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
-    "details": "||LINK_TITLE:فيديو حركات حرف الجيم 🎥 ||LINKS_JSON:[{\"title\":\"فيديو حركات حرف الجيم (جَ - جِ - جُ) 🎥\",\"url\":\"https://youtu.be/LynI_ZrymKo?si=aEPt7ENIeeqFsL-E\"}]",
-    "pages": "ورقة العمل ص 12",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 3,
-    "link_url": "https://youtu.be/LynI_ZrymKo?si=aEPt7ENIeeqFsL-E",
-    "link_title": "فيديو حركات حرف الجيم 🎥",
-    "links": [
-      {
-        "url": "https://youtu.be/LynI_ZrymKo?si=aEPt7ENIeeqFsL-E",
-        "title": "فيديو حركات حرف الجيم (جَ - جِ - جُ) 🎥"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.594143+00:00"
-  },
-  {
-    "id": "hw-b2-w3-ara-tue",
-    "class_id": "ALL",
-    "assigned_day": "Tuesday",
-    "due_day": "Wednesday",
-    "subject": "Arabic",
-    "task": "إنجاز ورق العمل ص 13 + مراجعة رقم 4 ومدلوله 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
-    "details": "||LINK_TITLE:فيديو رقم 4 ومدلوله 🔢 ||LINKS_JSON:[{\"title\":\"فيديو رقم 4 ومدلوله 🔢\",\"url\":\"https://youtu.be/PaZHtfNHj1o?si=R8VYwvCSPDVer5NW\"}]",
-    "pages": "ورقة العمل ص 13",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 3,
-    "link_url": "https://youtu.be/PaZHtfNHj1o?si=R8VYwvCSPDVer5NW",
-    "link_title": "فيديو رقم 4 ومدلوله 🔢",
-    "links": [
-      {
-        "url": "https://youtu.be/PaZHtfNHj1o?si=R8VYwvCSPDVer5NW",
-        "title": "فيديو رقم 4 ومدلوله 🔢"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.594143+00:00"
-  },
-  {
     "id": "hw-b2-w3-ara-wed",
     "class_id": "ALL",
     "assigned_day": "Wednesday",
@@ -8809,27 +8462,31 @@
     "created_at": "2026-11-14T12:08:19.594143+00:00"
   },
   {
-    "id": "hw-b2-w3-ara-thu",
+    "id": "hw-b3-w2-ara-mon",
     "class_id": "ALL",
-    "assigned_day": "Thursday",
-    "due_day": "Sunday",
+    "assigned_day": "Monday",
+    "due_day": "Tuesday",
     "subject": "Arabic",
-    "task": "إنجاز ورق العمل ص 14 + مشاهدة الفيديو 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة\n(يرجى حل أوراق العمل المنزلية وإعادة إرسالها يوم الأحد 1/11)",
-    "details": "||LINK_TITLE:فيديو أدوات المدرسة 🎒 ||LINKS_JSON:[{\"title\":\"فيديو أدوات المدرسة 🎒\",\"url\":\"https://youtu.be/LSHI_yHjy2I?si=mU-nRQBewfTHBP_b\"}]",
-    "pages": "ورقة العمل ص 14",
+    "task": "حل أوراق العمل صـ 8 + متابعة كتابة حرف الدال 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
+    "details": "||LINK_TITLE:تعليم كتابة حرف الدال (تعلم مع سراج) ✍️ ||LINKS_JSON:[{\"title\":\"تعليم كتابة حرف الدال (تعلم مع سراج) ✍️\",\"url\":\"https://youtu.be/hKNiOzhJ1og?si=F3jPYsC-k-OSF0Xn\"},{\"title\":\"كتابة حرف الدال للأطفال ✍️\",\"url\":\"https://youtu.be/_ip5t9uuVvw?si=0blUGOJH5kZ8PS02\"}]",
+    "pages": "أوراق العمل صـ 8",
     "completed": false,
     "priority": "normal",
-    "block": 2,
-    "week": 3,
-    "link_url": "https://youtu.be/LSHI_yHjy2I?si=mU-nRQBewfTHBP_b",
-    "link_title": "فيديو أدوات المدرسة 🎒",
+    "block": 3,
+    "week": 2,
+    "link_url": "https://youtu.be/hKNiOzhJ1og?si=F3jPYsC-k-OSF0Xn",
+    "link_title": "تعليم كتابة حرف الدال (تعلم مع سراج) ✍️",
     "links": [
       {
-        "url": "https://youtu.be/LSHI_yHjy2I?si=mU-nRQBewfTHBP_b",
-        "title": "فيديو أدوات المدرسة 🎒"
+        "url": "https://youtu.be/hKNiOzhJ1og?si=F3jPYsC-k-OSF0Xn",
+        "title": "تعليم كتابة حرف الدال (تعلم مع سراج) ✍️"
+      },
+      {
+        "url": "https://youtu.be/_ip5t9uuVvw?si=0blUGOJH5kZ8PS02",
+        "title": "كتابة حرف الدال للأطفال ✍️"
       }
     ],
-    "created_at": "2026-11-14T12:08:19.594143+00:00"
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
   },
   {
     "id": "hw-b2-w6-g2b-tue-math",
@@ -10197,431 +9854,6 @@
     "created_at": "2026-11-14T12:08:19.724094+00:00"
   },
   {
-    "id": "hw-b3-w2-eng-sun",
-    "class_id": "ALL",
-    "assigned_day": "Sunday",
-    "due_day": "Monday",
-    "subject": "English",
-    "task": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
-    "details": "||LINK_TITLE:/e/ sound 🎵 ||LINKS_JSON:[{\"title\":\"/e/ sound 🎵\",\"url\":\"https://www.youtube.com/watch?v=V8LG1oiohd4&t=18s\"},{\"title\":\"Counting 🔢\",\"url\":\"https://www.youtube.com/watch?v=S84fcGdEULk&list=RDS84fcGdEULk&start_radio=1\"}]",
-    "pages": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
-    "completed": false,
-    "priority": "normal",
-    "block": 3,
-    "week": 2,
-    "link_url": "https://www.youtube.com/watch?v=V8LG1oiohd4&t=18s",
-    "link_title": "/e/ sound 🎵",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=V8LG1oiohd4&t=18s",
-        "title": "/e/ sound 🎵"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=S84fcGdEULk&list=RDS84fcGdEULk&start_radio=1",
-        "title": "Counting 🔢"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
-    "id": "hw-b3-w2-eng-mon",
-    "class_id": "ALL",
-    "assigned_day": "Monday",
-    "due_day": "Tuesday",
-    "subject": "English",
-    "task": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
-    "details": "||LINK_TITLE:Moon 🌙 ||LINKS_JSON:[{\"title\":\"Moon 🌙\",\"url\":\"https://www.youtube.com/watch?v=vaWbl4-XJ2k\"},{\"title\":\"Number 10 🔟\",\"url\":\"https://www.youtube.com/watch?v=b7hRdKP9HFM\"}]",
-    "pages": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
-    "completed": false,
-    "priority": "normal",
-    "block": 3,
-    "week": 2,
-    "link_url": "https://www.youtube.com/watch?v=vaWbl4-XJ2k",
-    "link_title": "Moon 🌙",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=vaWbl4-XJ2k",
-        "title": "Moon 🌙"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=b7hRdKP9HFM",
-        "title": "Number 10 🔟"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
-    "id": "hw-b3-w2-eng-tue",
-    "class_id": "ALL",
-    "assigned_day": "Tuesday",
-    "due_day": "Wednesday",
-    "subject": "English",
-    "task": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
-    "details": "||LINK_TITLE:Count down 🚀 ||LINKS_JSON:[{\"title\":\"Count down 🚀\",\"url\":\"https://www.youtube.com/watch?v=odRtorbC1Qc\"},{\"title\":\"Blend 🔤\",\"url\":\"https://www.youtube.com/watch?v=3ovJIxTQpsU\"}]",
-    "pages": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
-    "completed": false,
-    "priority": "normal",
-    "block": 3,
-    "week": 2,
-    "link_url": "https://www.youtube.com/watch?v=odRtorbC1Qc",
-    "link_title": "Count down 🚀",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=odRtorbC1Qc",
-        "title": "Count down 🚀"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=3ovJIxTQpsU",
-        "title": "Blend 🔤"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
-    "id": "hw-b3-w2-eng-wed",
-    "class_id": "ALL",
-    "assigned_day": "Wednesday",
-    "due_day": "Thursday",
-    "subject": "English",
-    "task": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
-    "details": "||LINK_TITLE:Days of the week 📅 ||LINKS_JSON:[{\"title\":\"Days of the week 📅\",\"url\":\"https://www.youtube.com/watch?v=mXMofxtDPUQ&list=RDmXMofxtDPUQ&start_radio=1\"},{\"title\":\"Gold colour 🟡\",\"url\":\"https://www.youtube.com/watch?v=fVqPt5Nk7DI&list=RDfVqPt5Nk7DI&start_radio=1\"}]",
-    "pages": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
-    "completed": false,
-    "priority": "normal",
-    "block": 3,
-    "week": 2,
-    "link_url": "https://www.youtube.com/watch?v=mXMofxtDPUQ&list=RDmXMofxtDPUQ&start_radio=1",
-    "link_title": "Days of the week 📅",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=mXMofxtDPUQ&list=RDmXMofxtDPUQ&start_radio=1",
-        "title": "Days of the week 📅"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=fVqPt5Nk7DI&list=RDfVqPt5Nk7DI&start_radio=1",
-        "title": "Gold colour 🟡"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
-    "id": "hw-b3-w2-eng-thu",
-    "class_id": "ALL",
-    "assigned_day": "Thursday",
-    "due_day": "Sunday",
-    "subject": "English",
-    "task": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
-    "details": "||LINK_TITLE:Count numbers on fingers 🖐️ ||LINKS_JSON:[{\"title\":\"Count numbers on fingers 🖐️\",\"url\":\"https://www.youtube.com/watch?v=xNw1SSz18Gg&list=RDxNw1SSz18Gg&start_radio=1\"}]",
-    "pages": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
-    "completed": false,
-    "priority": "normal",
-    "block": 3,
-    "week": 2,
-    "link_url": "https://www.youtube.com/watch?v=xNw1SSz18Gg&list=RDxNw1SSz18Gg&start_radio=1",
-    "link_title": "Count numbers on fingers 🖐️",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=xNw1SSz18Gg&list=RDxNw1SSz18Gg&start_radio=1",
-        "title": "Count numbers on fingers 🖐️"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
-    "id": "hw-b3-w2-ara-sun",
-    "class_id": "ALL",
-    "assigned_day": "Sunday",
-    "due_day": "Monday",
-    "subject": "Arabic",
-    "task": "حل أوراق العمل صـ 7 + الاستماع لفيديوهات حرف الدال 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
-    "details": "||LINK_TITLE:لعبة حرف الدال (تعلم مع نور) 🎮 ||LINKS_JSON:[{\"title\":\"لعبة حرف الدال (تعلم مع نور) 🎮\",\"url\":\"https://youtu.be/8BxYDNt6BG8?si=gkmefLEYKDKN7cvD\"},{\"title\":\"افتح يا سمسم: حرف الدال 🎥\",\"url\":\"https://youtu.be/FrSHjQzfxFM?si=gc98MWu-GgUARZsN\"}]",
-    "pages": "أوراق العمل صـ 7",
-    "completed": false,
-    "priority": "normal",
-    "block": 3,
-    "week": 2,
-    "link_url": "https://youtu.be/8BxYDNt6BG8?si=gkmefLEYKDKN7cvD",
-    "link_title": "لعبة حرف الدال (تعلم مع نور) 🎮",
-    "links": [
-      {
-        "url": "https://youtu.be/8BxYDNt6BG8?si=gkmefLEYKDKN7cvD",
-        "title": "لعبة حرف الدال (تعلم مع نور) 🎮"
-      },
-      {
-        "url": "https://youtu.be/FrSHjQzfxFM?si=gc98MWu-GgUARZsN",
-        "title": "افتح يا سمسم: حرف الدال 🎥"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
-    "id": "hw-b3-w2-ara-mon",
-    "class_id": "ALL",
-    "assigned_day": "Monday",
-    "due_day": "Tuesday",
-    "subject": "Arabic",
-    "task": "حل أوراق العمل صـ 8 + متابعة كتابة حرف الدال 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
-    "details": "||LINK_TITLE:تعليم كتابة حرف الدال (تعلم مع سراج) ✍️ ||LINKS_JSON:[{\"title\":\"تعليم كتابة حرف الدال (تعلم مع سراج) ✍️\",\"url\":\"https://youtu.be/hKNiOzhJ1og?si=F3jPYsC-k-OSF0Xn\"},{\"title\":\"كتابة حرف الدال للأطفال ✍️\",\"url\":\"https://youtu.be/_ip5t9uuVvw?si=0blUGOJH5kZ8PS02\"}]",
-    "pages": "أوراق العمل صـ 8",
-    "completed": false,
-    "priority": "normal",
-    "block": 3,
-    "week": 2,
-    "link_url": "https://youtu.be/hKNiOzhJ1og?si=F3jPYsC-k-OSF0Xn",
-    "link_title": "تعليم كتابة حرف الدال (تعلم مع سراج) ✍️",
-    "links": [
-      {
-        "url": "https://youtu.be/hKNiOzhJ1og?si=F3jPYsC-k-OSF0Xn",
-        "title": "تعليم كتابة حرف الدال (تعلم مع سراج) ✍️"
-      },
-      {
-        "url": "https://youtu.be/_ip5t9uuVvw?si=0blUGOJH5kZ8PS02",
-        "title": "كتابة حرف الدال للأطفال ✍️"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
-    "id": "hw-b3-w2-ara-tue",
-    "class_id": "ALL",
-    "assigned_day": "Tuesday",
-    "due_day": "Wednesday",
-    "subject": "Arabic",
-    "task": "حل أوراق العمل صـ 9 + متابعة حرف الذال 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
-    "details": "||LINK_TITLE:لعبة حرف الذال (تعلم مع نور) 🎮 ||LINKS_JSON:[{\"title\":\"لعبة حرف الذال (تعلم مع نور) 🎮\",\"url\":\"https://youtu.be/dpz-r2QBuyk?si=yn2EIk2rvfpWwE8T\"}]",
-    "pages": "أوراق العمل صـ 9",
-    "completed": false,
-    "priority": "normal",
-    "block": 3,
-    "week": 2,
-    "link_url": "https://youtu.be/dpz-r2QBuyk?si=yn2EIk2rvfpWwE8T",
-    "link_title": "لعبة حرف الذال (تعلم مع نور) 🎮",
-    "links": [
-      {
-        "url": "https://youtu.be/dpz-r2QBuyk?si=yn2EIk2rvfpWwE8T",
-        "title": "لعبة حرف الذال (تعلم مع نور) 🎮"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
-    "id": "hw-b3-w2-ara-wed",
-    "class_id": "ALL",
-    "assigned_day": "Wednesday",
-    "due_day": "Thursday",
-    "subject": "Arabic",
-    "task": "حل أوراق العمل صـ 10 + مراجعة حرفي الدال والذال 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
-    "details": "||LINK_TITLE:لعبة حرف الدال وحرف الذال (تعلم مع زكريا) 🎮 ||LINKS_JSON:[{\"title\":\"لعبة حرف الدال وحرف الذال (تعلم مع زكريا) 🎮\",\"url\":\"https://youtu.be/_FYQsjoZf2A?_si=pHM-_CQNiq4wL18\"},{\"title\":\"تعلم حروف الهجاء - حرف الذال (أبجد) 🎥\",\"url\":\"https://youtu.be/i_NOoIf5EIk?si=pKN4HPO_-XkptGem\"}]",
-    "pages": "أوراق العمل صـ 10",
-    "completed": false,
-    "priority": "normal",
-    "block": 3,
-    "week": 2,
-    "link_url": "https://youtu.be/_FYQsjoZf2A?_si=pHM-_CQNiq4wL18",
-    "link_title": "لعبة حرف الدال وحرف الذال (تعلم مع زكريا) 🎮",
-    "links": [
-      {
-        "url": "https://youtu.be/_FYQsjoZf2A?_si=pHM-_CQNiq4wL18",
-        "title": "لعبة حرف الدال وحرف الذال (تعلم مع زكريا) 🎮"
-      },
-      {
-        "url": "https://youtu.be/i_NOoIf5EIk?si=pKN4HPO_-XkptGem",
-        "title": "تعلم حروف الهجاء - حرف الذال (أبجد) 🎥"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
-    "id": "hw-b3-w2-ara-thu",
-    "class_id": "ALL",
-    "assigned_day": "Thursday",
-    "due_day": "Sunday",
-    "subject": "Arabic",
-    "task": "حل أوراق العمل صـ 11 + الاستماع لفيديوهات الشمس 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة\n(يرجى طباعة أوراق العمل المنزلية وعملها بالمنزل وإعادة إرسالها للمدرسة في موعد أقصاه الاثنين من الأسبوع التالي)",
-    "details": "||LINK_TITLE:قصة نمولة والشمس ☀️📖 ||LINKS_JSON:[{\"title\":\"قصة نمولة والشمس ☀️📖\",\"url\":\"https://youtu.be/Bjrod6_EtOc?si=qLmRvrRChR-Fjf0m\"},{\"title\":\"فيديو الشمس والقمر للأطفال (آدم ومشمش) ☀️🌙\",\"url\":\"https://youtu.be/LD_STBgFuPk?si=ZZoiltHEF_IVoHqa\"}]",
-    "pages": "أوراق العمل صـ 11",
-    "completed": false,
-    "priority": "normal",
-    "block": 3,
-    "week": 2,
-    "link_url": "https://youtu.be/Bjrod6_EtOc?si=qLmRvrRChR-Fjf0m",
-    "link_title": "قصة نمولة والشمس ☀️📖",
-    "links": [
-      {
-        "url": "https://youtu.be/Bjrod6_EtOc?si=qLmRvrRChR-Fjf0m",
-        "title": "قصة نمولة والشمس ☀️📖"
-      },
-      {
-        "url": "https://youtu.be/LD_STBgFuPk?si=ZZoiltHEF_IVoHqa",
-        "title": "فيديو الشمس والقمر للأطفال (آدم ومشمش) ☀️🌙"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
-    "id": "hw-b2-w3-eng-sun",
-    "class_id": "ALL",
-    "assigned_day": "Sunday",
-    "due_day": "Monday",
-    "subject": "English",
-    "task": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22)\nActivity book /i/ sound",
-    "details": "||LINK_TITLE:Jolly phonics song 🎵 ||LINKS_JSON:[{\"title\":\"Jolly phonics song 🎵\",\"url\":\"https://www.youtube.com/watch?v=Nv28ddzc9Oc\"},{\"title\":\"Count numbers from 1 to 10 🔢\",\"url\":\"https://www.youtube.com/watch?v=xjnlymFLSdM\"},{\"title\":\"Numbers and counting songs 🎶\",\"url\":\"https://www.youtube.com/watch?v=HkkYaj0m6cg\"},{\"title\":\"Pink colour 💗\",\"url\":\"https://www.youtube.com/watch?v=3VClmeOfE2k\"}]",
-    "pages": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22), Activity book /i/ sound",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 3,
-    "link_url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc",
-    "link_title": "Jolly phonics song 🎵",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc",
-        "title": "Jolly phonics song 🎵"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=xjnlymFLSdM",
-        "title": "Count numbers from 1 to 10 🔢"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg",
-        "title": "Numbers and counting songs 🎶"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=3VClmeOfE2k",
-        "title": "Pink colour 💗"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
-    "id": "hw-b2-w3-eng-mon",
-    "class_id": "ALL",
-    "assigned_day": "Monday",
-    "due_day": "Tuesday",
-    "subject": "English",
-    "task": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22)\nActivity book /i/ sound",
-    "details": "||LINK_TITLE:Rectangle shape song 🔲 ||LINKS_JSON:[{\"title\":\"Rectangle shape song 🔲\",\"url\":\"https://www.youtube.com/watch?v=cW5muVaoK4I\"},{\"title\":\"Shapes' song 1 🔺\",\"url\":\"https://www.youtube.com/watch?v=pfRuLS-Vnjs\"},{\"title\":\"Shapes' song 2 🟡\",\"url\":\"https://www.youtube.com/watch?v=OEbRDtCAFdU\"},{\"title\":\"Shapes' song 3 🟩\",\"url\":\"https://www.youtube.com/watch?v=gzS78Wc0O5U\"},{\"title\":\"Zigzag line song 〰️\",\"url\":\"https://www.youtube.com/watch?v=s-Z_LTaXpW8\"}]",
-    "pages": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22), Activity book /i/ sound",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 3,
-    "link_url": "https://www.youtube.com/watch?v=cW5muVaoK4I",
-    "link_title": "Rectangle shape song 🔲",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=cW5muVaoK4I",
-        "title": "Rectangle shape song 🔲"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=pfRuLS-Vnjs",
-        "title": "Shapes' song 1 🔺"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=OEbRDtCAFdU",
-        "title": "Shapes' song 2 🟡"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=gzS78Wc0O5U",
-        "title": "Shapes' song 3 🟩"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=s-Z_LTaXpW8",
-        "title": "Zigzag line song 〰️"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
-    "id": "hw-b2-w3-eng-tue",
-    "class_id": "ALL",
-    "assigned_day": "Tuesday",
-    "due_day": "Wednesday",
-    "subject": "English",
-    "task": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22)\nActivity book /i/ sound",
-    "details": "||LINK_TITLE:Come on, Daisy story 🦆 ||LINKS_JSON:[{\"title\":\"Pink colour 💗\",\"url\":\"https://www.youtube.com/watch?v=3VClmeOfE2k\"},{\"title\":\"Face features 😊\",\"url\":\"https://www.youtube.com/watch?v=ReDdaMOZ5YY\"},{\"title\":\"Come on, Daisy by Jane Simmons 🦆\",\"url\":\"https://www.youtube.com/watch?v=2MJEPBOvBkE\"}]",
-    "pages": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22), Activity book /i/ sound",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 3,
-    "link_url": "https://www.youtube.com/watch?v=2MJEPBOvBkE",
-    "link_title": "Come on, Daisy story 🦆",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=3VClmeOfE2k",
-        "title": "Pink colour 💗"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=ReDdaMOZ5YY",
-        "title": "Face features 😊"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=2MJEPBOvBkE",
-        "title": "Come on, Daisy by Jane Simmons 🦆"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
-    "id": "hw-b2-w3-eng-wed",
-    "class_id": "ALL",
-    "assigned_day": "Wednesday",
-    "due_day": "Thursday",
-    "subject": "English",
-    "task": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22)\nActivity book /i/ sound",
-    "details": "||LINK_TITLE:Jolly phonics song 🎵 ||LINKS_JSON:[{\"title\":\"Jolly phonics song 🎵\",\"url\":\"https://www.youtube.com/watch?v=Nv28ddzc9Oc\"},{\"title\":\"Full and empty 1 🪣\",\"url\":\"https://www.youtube.com/watch?v=V7Ds6-rnvi0\"},{\"title\":\"Full and empty 2 🫗\",\"url\":\"https://www.youtube.com/watch?v=lviVe6vqR_k\"}]",
-    "pages": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22), Activity book /i/ sound",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 3,
-    "link_url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc",
-    "link_title": "Jolly phonics song 🎵",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc",
-        "title": "Jolly phonics song 🎵"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=V7Ds6-rnvi0",
-        "title": "Full and empty 1 🪣"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=lviVe6vqR_k",
-        "title": "Full and empty 2 🫗"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
-    "id": "hw-b2-w3-eng-thu",
-    "class_id": "ALL",
-    "assigned_day": "Thursday",
-    "due_day": "Sunday",
-    "subject": "English",
-    "task": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22)\nActivity book /i/ sound",
-    "details": "||LINK_TITLE:Numbers and counting songs 🔢 ||LINKS_JSON:[{\"title\":\"Numbers and counting song 1 🔢\",\"url\":\"https://www.youtube.com/watch?v=HkkYaj0m6cg\"},{\"title\":\"Numbers and counting song 2 🖐️\",\"url\":\"https://www.youtube.com/watch?v=QyK4aqld7Qc\"}]",
-    "pages": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22), Activity book /i/ sound",
-    "completed": false,
-    "priority": "normal",
-    "block": 2,
-    "week": 3,
-    "link_url": "https://www.youtube.com/watch?v=HkkYaj0m6cg",
-    "link_title": "Numbers and counting songs 🔢",
-    "links": [
-      {
-        "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg",
-        "title": "Numbers and counting song 1 🔢"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=QyK4aqld7Qc",
-        "title": "Numbers and counting song 2 🖐️"
-      }
-    ],
-    "created_at": "2026-11-14T12:08:19.724094+00:00"
-  },
-  {
     "id": "hw-b2-w4-eng-sun",
     "class_id": "ALL",
     "assigned_day": "Sunday",
@@ -11106,6 +10338,774 @@
       {
         "url": "https://www.youtube.com/watch?v=DR-cfDsHCGA",
         "title": "Count to ten with fingers 🖐️"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b2-w2-ara-thu",
+    "class_id": "ALL",
+    "assigned_day": "Thursday",
+    "due_day": "Sunday",
+    "subject": "Arabic",
+    "task": "مراجعة آداب الاستئذان ومشاهدة الفيديو 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
+    "details": "||LINK_TITLE:فيديو آداب الاستئذان 🚪 ||LINKS_JSON:[{\"title\":\"فيديو آداب الاستئذان 🚪\",\"url\":\"https://youtu.be/U4bfczOvHNA?feature=shared\"}]",
+    "pages": null,
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 2,
+    "link_url": "https://youtu.be/U4bfczOvHNA?feature=shared",
+    "link_title": "فيديو آداب الاستئذان 🚪",
+    "links": [
+      {
+        "url": "https://youtu.be/U4bfczOvHNA?feature=shared",
+        "title": "فيديو آداب الاستئذان 🚪"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.360819+00:00"
+  },
+  {
+    "id": "hw-b2-w2-eng-sun",
+    "class_id": "ALL",
+    "assigned_day": "Sunday",
+    "due_day": "Monday",
+    "subject": "English",
+    "task": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
+    "details": "||LINK_TITLE:Mummy do you love me 📖 ||LINKS_JSON:[{\"title\":\"Mummy do you love me 📖\",\"url\":\"https://www.youtube.com/watch?v=HkkYaj0m6cg\"},{\"title\":\"Jolly phonics (/i/ sound) 🎵\",\"url\":\"https://www.youtube.com/watch?v=sx0vOpp_mfE\"},{\"title\":\"Count numbers from 1 to 10 🔢\",\"url\":\"https://www.youtube.com/watch?v=xjnlymFLSdM\"},{\"title\":\"Mummy Do You Love Me (Video Search) 🔍\",\"url\":\"https://www.google.com/search?sca_esv=4335b8c42c0b5a58&sxsrf=APpeQnt6n1gayADB_ScSXN6ICwRYVNzDyA:1791976336425&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cxpBkeIeqYwoCbfNVc4vKE7plZzta63Pe5DpJ3XFR9XzxI1gxDxLun-GtPKavu3kE6dTvtimD_9oi6BCfIFjRyQhv7Ie_bdchkQpA7AEMX4enLukMnWkWRSmbUED2_FiJqeWBVQN8GHvqPrnu4_iy2K3rkfbjobMY12RBVltjHQFaYBhh_9zInOYpQ2gB29vczCdpw&q=mummy+do+you+love+me&sa=X&sqi=2&ved=2ahUKEwiswemHsLmXAxW4hP0HHYOrImIQtKgLegQIHxAB&biw=1536&bih=695&dpr=1.25#fpstate=ive&vld=cid:ad99179b,vid:68YeoDe8rAg,st:0\"}]",
+    "pages": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 2,
+    "link_url": "https://www.youtube.com/watch?v=HkkYaj0m6cg",
+    "link_title": "Mummy do you love me 📖",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg",
+        "title": "Mummy do you love me 📖"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=sx0vOpp_mfE",
+        "title": "Jolly phonics (/i/ sound) 🎵"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=xjnlymFLSdM",
+        "title": "Count numbers from 1 to 10 🔢"
+      },
+      {
+        "url": "https://www.google.com/search?sca_esv=4335b8c42c0b5a58&sxsrf=APpeQnt6n1gayADB_ScSXN6ICwRYVNzDyA:1791976336425&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cxpBkeIeqYwoCbfNVc4vKE7plZzta63Pe5DpJ3XFR9XzxI1gxDxLun-GtPKavu3kE6dTvtimD_9oi6BCfIFjRyQhv7Ie_bdchkQpA7AEMX4enLukMnWkWRSmbUED2_FiJqeWBVQN8GHvqPrnu4_iy2K3rkfbjobMY12RBVltjHQFaYBhh_9zInOYpQ2gB29vczCdpw&q=mummy+do+you+love+me&sa=X&sqi=2&ved=2ahUKEwiswemHsLmXAxW4hP0HHYOrImIQtKgLegQIHxAB&biw=1536&bih=695&dpr=1.25#fpstate=ive&vld=cid:ad99179b,vid:68YeoDe8rAg,st:0",
+        "title": "Mummy Do You Love Me (Video Search) 🔍"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.360819+00:00"
+  },
+  {
+    "id": "hw-b2-w2-ara-sun",
+    "class_id": "ALL",
+    "assigned_day": "Sunday",
+    "due_day": "Monday",
+    "subject": "Arabic",
+    "task": "حل أوراق العمل ص 7 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
+    "details": "||LINK_TITLE:فيديو مشاهدة حرف الثاء 🎥 ||LINKS_JSON:[{\"title\":\"فيديو مشاهدة حرف الثاء 🎥\",\"url\":\"https://youtu.be/z5SfBx9EArE?si=GMZCIl8R6zzyBDmu\"}]",
+    "pages": "ورقة العمل ص 7",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 2,
+    "link_url": "https://youtu.be/z5SfBx9EArE?si=GMZCIl8R6zzyBDmu",
+    "link_title": "فيديو مشاهدة حرف الثاء 🎥",
+    "links": [
+      {
+        "url": "https://youtu.be/z5SfBx9EArE?si=GMZCIl8R6zzyBDmu",
+        "title": "فيديو مشاهدة حرف الثاء 🎥"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.360819+00:00"
+  },
+  {
+    "id": "hw-b2-w2-eng-mon",
+    "class_id": "ALL",
+    "assigned_day": "Monday",
+    "due_day": "Tuesday",
+    "subject": "English",
+    "task": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
+    "details": "||LINK_TITLE:Shapes' songs 🔺 ||LINKS_JSON:[{\"title\":\"Shapes' song 1 🔺\",\"url\":\"https://www.youtube.com/watch?v=pfRuLS-Vnjs\"},{\"title\":\"Shapes' song 2 🟡\",\"url\":\"https://www.youtube.com/watch?v=OEbRDtCAFdU\"},{\"title\":\"Shapes' song 3 🟩\",\"url\":\"https://www.youtube.com/watch?v=gzS78Wc0O5U\"},{\"title\":\"Zig Zag line 〰️\",\"url\":\"https://www.youtube.com/watch?v=s-Z_LTaXpW8&list=RDs-Z_LTaXpW8&start_radio=1\"},{\"title\":\"Number 6 6️⃣\",\"url\":\"https://www.youtube.com/watch?v=oi9tq0PTH7k\"}]",
+    "pages": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 2,
+    "link_url": "https://www.youtube.com/watch?v=pfRuLS-Vnjs",
+    "link_title": "Shapes' songs 🔺",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=pfRuLS-Vnjs",
+        "title": "Shapes' song 1 🔺"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=OEbRDtCAFdU",
+        "title": "Shapes' song 2 🟡"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=gzS78Wc0O5U",
+        "title": "Shapes' song 3 🟩"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=s-Z_LTaXpW8&list=RDs-Z_LTaXpW8&start_radio=1",
+        "title": "Zig Zag line 〰️"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=oi9tq0PTH7k",
+        "title": "Number 6 6️⃣"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.360819+00:00"
+  },
+  {
+    "id": "hw-b2-w2-ara-mon",
+    "class_id": "ALL",
+    "assigned_day": "Monday",
+    "due_day": "Tuesday",
+    "subject": "Arabic",
+    "task": "حل أوراق العمل ص 8 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
+    "details": "||LINK_TITLE:فيديو حرف الثاء بالحركات 🎥 ||LINKS_JSON:[{\"title\":\"فيديو حرف الثاء بالحركات 🎥\",\"url\":\"https://youtu.be/N7J4NhaXWPE?si=wNR14wJ5IQfnS2G\"}]",
+    "pages": "ورقة العمل ص 8",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 2,
+    "link_url": "https://youtu.be/N7J4NhaXWPE?si=wNR14wJ5IQfnS2G",
+    "link_title": "فيديو حرف الثاء بالحركات 🎥",
+    "links": [
+      {
+        "url": "https://youtu.be/N7J4NhaXWPE?si=wNR14wJ5IQfnS2G",
+        "title": "فيديو حرف الثاء بالحركات 🎥"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.360819+00:00"
+  },
+  {
+    "id": "hw-b2-w2-ara-tue",
+    "class_id": "ALL",
+    "assigned_day": "Tuesday",
+    "due_day": "Wednesday",
+    "subject": "Arabic",
+    "task": "حل الكتاب المدرسي ص 16, 17 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
+    "details": "||LINK_TITLE:فيديو مراجعة الحروف 📚 ||LINKS_JSON:[{\"title\":\"فيديو مراجعة الحروف 📚\",\"url\":\"https://youtu.be/7iRTXkvDr5s?feature=shared\"}]",
+    "pages": "الكتاب ص 16, 17",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 2,
+    "link_url": "https://youtu.be/7iRTXkvDr5s?feature=shared",
+    "link_title": "فيديو مراجعة الحروف 📚",
+    "links": [
+      {
+        "url": "https://youtu.be/7iRTXkvDr5s?feature=shared",
+        "title": "فيديو مراجعة الحروف 📚"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.360819+00:00"
+  },
+  {
+    "id": "hw-b2-w2-eng-wed",
+    "class_id": "ALL",
+    "assigned_day": "Wednesday",
+    "due_day": "Thursday",
+    "subject": "English",
+    "task": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
+    "details": "||LINK_TITLE:Jolly phonics song 🎵 ||LINKS_JSON:[{\"title\":\"Jolly phonics song 🎵\",\"url\":\"https://www.youtube.com/watch?v=sx0vOpp_mfE\"},{\"title\":\"Home rooms 🏠\",\"url\":\"https://www.youtube.com/watch?v=aOSJZbHoiY8\"}]",
+    "pages": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 2,
+    "link_url": "https://www.youtube.com/watch?v=sx0vOpp_mfE",
+    "link_title": "Jolly phonics song 🎵",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=sx0vOpp_mfE",
+        "title": "Jolly phonics song 🎵"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=aOSJZbHoiY8",
+        "title": "Home rooms 🏠"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.360819+00:00"
+  },
+  {
+    "id": "hw-b2-w2-eng-tue",
+    "class_id": "ALL",
+    "assigned_day": "Tuesday",
+    "due_day": "Wednesday",
+    "subject": "English",
+    "task": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
+    "details": "||LINK_TITLE:Purple color 💜 ||LINKS_JSON:[{\"title\":\"Purple color 💜\",\"url\":\"https://www.youtube.com/watch?v=lxDaZ_2VyG4\"},{\"title\":\"Blending sounds 🔤\",\"url\":\"https://www.youtube.com/watch?v=3ovJIxTQpsU\"},{\"title\":\"Heart shape ❤️\",\"url\":\"https://www.youtube.com/watch?v=gaYoLrvVhvM&list=RDgaYoLrvVhvM&start_radio=1\"}]",
+    "pages": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 2,
+    "link_url": "https://www.youtube.com/watch?v=lxDaZ_2VyG4",
+    "link_title": "Purple color 💜",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=lxDaZ_2VyG4",
+        "title": "Purple color 💜"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=3ovJIxTQpsU",
+        "title": "Blending sounds 🔤"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=gaYoLrvVhvM&list=RDgaYoLrvVhvM&start_radio=1",
+        "title": "Heart shape ❤️"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.360819+00:00"
+  },
+  {
+    "id": "hw-b3-w2-eng-tue",
+    "class_id": "ALL",
+    "assigned_day": "Tuesday",
+    "due_day": "Wednesday",
+    "subject": "English",
+    "task": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
+    "details": "||LINK_TITLE:Count down 🚀 ||LINKS_JSON:[{\"title\":\"Count down 🚀\",\"url\":\"https://www.youtube.com/watch?v=odRtorbC1Qc\"},{\"title\":\"Blend 🔤\",\"url\":\"https://www.youtube.com/watch?v=3ovJIxTQpsU\"}]",
+    "pages": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 2,
+    "link_url": "https://www.youtube.com/watch?v=odRtorbC1Qc",
+    "link_title": "Count down 🚀",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=odRtorbC1Qc",
+        "title": "Count down 🚀"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=3ovJIxTQpsU",
+        "title": "Blend 🔤"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b2-w2-ara-wed",
+    "class_id": "ALL",
+    "assigned_day": "Wednesday",
+    "due_day": "Thursday",
+    "subject": "Arabic",
+    "task": "حل أوراق العمل ص 9, 10 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
+    "details": "||LINK_TITLE:فيديو غرف ومحتويات المنزل 🏠 ||LINKS_JSON:[{\"title\":\"فيديو غرف ومحتويات المنزل 🏠\",\"url\":\"https://youtu.be/-_1wiM1uO74o?si=EN_bkLUnnSgn6jD\"}]",
+    "pages": "ورقة العمل ص 9, 10",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 2,
+    "link_url": "https://youtu.be/-_1wiM1uO74o?si=EN_bkLUnnSgn6jD",
+    "link_title": "فيديو غرف ومحتويات المنزل 🏠",
+    "links": [
+      {
+        "url": "https://youtu.be/-_1wiM1uO74o?si=EN_bkLUnnSgn6jD",
+        "title": "فيديو غرف ومحتويات المنزل 🏠"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.360819+00:00"
+  },
+  {
+    "id": "hw-b2-w2-eng-thu",
+    "class_id": "ALL",
+    "assigned_day": "Thursday",
+    "due_day": "Sunday",
+    "subject": "English",
+    "task": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
+    "details": "||LINK_TITLE:Count using fingers 🖐️ ||LINKS_JSON:[{\"title\":\"Count using fingers 🖐️\",\"url\":\"https://www.youtube.com/watch?v=xNw1SSz18Gg\"},{\"title\":\"Count numbers from 1 to 10 🔢\",\"url\":\"https://www.youtube.com/watch?v=xjnlymFLSdM\"},{\"title\":\"Solve number problems with a story 📚\",\"url\":\"https://www.youtube.com/watch?v=HkkYaj0m6cg\"}]",
+    "pages": "Page :2,3 ,7 ,8\n11\nActivity book /t/ /page",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 2,
+    "link_url": "https://www.youtube.com/watch?v=xNw1SSz18Gg",
+    "link_title": "Count using fingers 🖐️",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=xNw1SSz18Gg",
+        "title": "Count using fingers 🖐️"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=xjnlymFLSdM",
+        "title": "Count numbers from 1 to 10 🔢"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg",
+        "title": "Solve number problems with a story 📚"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.360819+00:00"
+  },
+  {
+    "id": "hw-b2-w3-eng-sun",
+    "class_id": "ALL",
+    "assigned_day": "Sunday",
+    "due_day": "Monday",
+    "subject": "English",
+    "task": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22)\nActivity book /i/ sound",
+    "details": "||LINK_TITLE:Jolly phonics song 🎵 ||LINKS_JSON:[{\"title\":\"Jolly phonics song 🎵\",\"url\":\"https://www.youtube.com/watch?v=Nv28ddzc9Oc\"},{\"title\":\"Count numbers from 1 to 10 🔢\",\"url\":\"https://www.youtube.com/watch?v=xjnlymFLSdM\"},{\"title\":\"Numbers and counting songs 🎶\",\"url\":\"https://www.youtube.com/watch?v=HkkYaj0m6cg\"},{\"title\":\"Pink colour 💗\",\"url\":\"https://www.youtube.com/watch?v=3VClmeOfE2k\"}]",
+    "pages": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22), Activity book /i/ sound",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 3,
+    "link_url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc",
+    "link_title": "Jolly phonics song 🎵",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc",
+        "title": "Jolly phonics song 🎵"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=xjnlymFLSdM",
+        "title": "Count numbers from 1 to 10 🔢"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg",
+        "title": "Numbers and counting songs 🎶"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=3VClmeOfE2k",
+        "title": "Pink colour 💗"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b2-w3-ara-sun",
+    "class_id": "ALL",
+    "assigned_day": "Sunday",
+    "due_day": "Monday",
+    "subject": "Arabic",
+    "task": "حل أوراق العمل ص 11 + مشاهدة الفيديو 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
+    "details": "||LINK_TITLE:فيديو حرف الجيم (ج - جـ) 🎥 ||LINKS_JSON:[{\"title\":\"فيديو حرف الجيم (ج - جـ) 🎥\",\"url\":\"https://youtu.be/yMUsppfRyZs?si=ih7mNn7sH9VLW1aL\"}]",
+    "pages": "ورقة العمل ص 11",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 3,
+    "link_url": "https://youtu.be/yMUsppfRyZs?si=ih7mNn7sH9VLW1aL",
+    "link_title": "فيديو حرف الجيم (ج - جـ) 🎥",
+    "links": [
+      {
+        "url": "https://youtu.be/yMUsppfRyZs?si=ih7mNn7sH9VLW1aL",
+        "title": "فيديو حرف الجيم (ج - جـ) 🎥"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.594143+00:00"
+  },
+  {
+    "id": "hw-b3-w2-ara-sun",
+    "class_id": "ALL",
+    "assigned_day": "Sunday",
+    "due_day": "Monday",
+    "subject": "Arabic",
+    "task": "حل أوراق العمل صـ 7 + الاستماع لفيديوهات حرف الدال 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
+    "details": "||LINK_TITLE:لعبة حرف الدال (تعلم مع نور) 🎮 ||LINKS_JSON:[{\"title\":\"لعبة حرف الدال (تعلم مع نور) 🎮\",\"url\":\"https://youtu.be/8BxYDNt6BG8?si=gkmefLEYKDKN7cvD\"},{\"title\":\"افتح يا سمسم: حرف الدال 🎥\",\"url\":\"https://youtu.be/FrSHjQzfxFM?si=gc98MWu-GgUARZsN\"}]",
+    "pages": "أوراق العمل صـ 7",
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 2,
+    "link_url": "https://youtu.be/8BxYDNt6BG8?si=gkmefLEYKDKN7cvD",
+    "link_title": "لعبة حرف الدال (تعلم مع نور) 🎮",
+    "links": [
+      {
+        "url": "https://youtu.be/8BxYDNt6BG8?si=gkmefLEYKDKN7cvD",
+        "title": "لعبة حرف الدال (تعلم مع نور) 🎮"
+      },
+      {
+        "url": "https://youtu.be/FrSHjQzfxFM?si=gc98MWu-GgUARZsN",
+        "title": "افتح يا سمسم: حرف الدال 🎥"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b2-w3-eng-mon",
+    "class_id": "ALL",
+    "assigned_day": "Monday",
+    "due_day": "Tuesday",
+    "subject": "English",
+    "task": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22)\nActivity book /i/ sound",
+    "details": "||LINK_TITLE:Rectangle shape song 🔲 ||LINKS_JSON:[{\"title\":\"Rectangle shape song 🔲\",\"url\":\"https://www.youtube.com/watch?v=cW5muVaoK4I\"},{\"title\":\"Shapes' song 1 🔺\",\"url\":\"https://www.youtube.com/watch?v=pfRuLS-Vnjs\"},{\"title\":\"Shapes' song 2 🟡\",\"url\":\"https://www.youtube.com/watch?v=OEbRDtCAFdU\"},{\"title\":\"Shapes' song 3 🟩\",\"url\":\"https://www.youtube.com/watch?v=gzS78Wc0O5U\"},{\"title\":\"Zigzag line song 〰️\",\"url\":\"https://www.youtube.com/watch?v=s-Z_LTaXpW8\"}]",
+    "pages": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22), Activity book /i/ sound",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 3,
+    "link_url": "https://www.youtube.com/watch?v=cW5muVaoK4I",
+    "link_title": "Rectangle shape song 🔲",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=cW5muVaoK4I",
+        "title": "Rectangle shape song 🔲"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pfRuLS-Vnjs",
+        "title": "Shapes' song 1 🔺"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=OEbRDtCAFdU",
+        "title": "Shapes' song 2 🟡"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=gzS78Wc0O5U",
+        "title": "Shapes' song 3 🟩"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=s-Z_LTaXpW8",
+        "title": "Zigzag line song 〰️"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b2-w3-ara-tue",
+    "class_id": "ALL",
+    "assigned_day": "Tuesday",
+    "due_day": "Wednesday",
+    "subject": "Arabic",
+    "task": "إنجاز ورق العمل ص 13 + مراجعة رقم 4 ومدلوله 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
+    "details": "||LINK_TITLE:فيديو رقم 4 ومدلوله 🔢 ||LINKS_JSON:[{\"title\":\"فيديو رقم 4 ومدلوله 🔢\",\"url\":\"https://youtu.be/PaZHtfNHj1o?si=R8VYwvCSPDVer5NW\"}]",
+    "pages": "ورقة العمل ص 13",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 3,
+    "link_url": "https://youtu.be/PaZHtfNHj1o?si=R8VYwvCSPDVer5NW",
+    "link_title": "فيديو رقم 4 ومدلوله 🔢",
+    "links": [
+      {
+        "url": "https://youtu.be/PaZHtfNHj1o?si=R8VYwvCSPDVer5NW",
+        "title": "فيديو رقم 4 ومدلوله 🔢"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.594143+00:00"
+  },
+  {
+    "id": "hw-b3-w2-ara-tue",
+    "class_id": "ALL",
+    "assigned_day": "Tuesday",
+    "due_day": "Wednesday",
+    "subject": "Arabic",
+    "task": "حل أوراق العمل صـ 9 + متابعة حرف الذال 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
+    "details": "||LINK_TITLE:لعبة حرف الذال (تعلم مع نور) 🎮 ||LINKS_JSON:[{\"title\":\"لعبة حرف الذال (تعلم مع نور) 🎮\",\"url\":\"https://youtu.be/dpz-r2QBuyk?si=yn2EIk2rvfpWwE8T\"}]",
+    "pages": "أوراق العمل صـ 9",
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 2,
+    "link_url": "https://youtu.be/dpz-r2QBuyk?si=yn2EIk2rvfpWwE8T",
+    "link_title": "لعبة حرف الذال (تعلم مع نور) 🎮",
+    "links": [
+      {
+        "url": "https://youtu.be/dpz-r2QBuyk?si=yn2EIk2rvfpWwE8T",
+        "title": "لعبة حرف الذال (تعلم مع نور) 🎮"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b2-w3-ara-mon",
+    "class_id": "ALL",
+    "assigned_day": "Monday",
+    "due_day": "Tuesday",
+    "subject": "Arabic",
+    "task": "حل أوراق العمل ص 12 + متابعة حركات حرف الجيم 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
+    "details": "||LINK_TITLE:فيديو حركات حرف الجيم 🎥 ||LINKS_JSON:[{\"title\":\"فيديو حركات حرف الجيم (جَ - جِ - جُ) 🎥\",\"url\":\"https://youtu.be/LynI_ZrymKo?si=aEPt7ENIeeqFsL-E\"}]",
+    "pages": "ورقة العمل ص 12",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 3,
+    "link_url": "https://youtu.be/LynI_ZrymKo?si=aEPt7ENIeeqFsL-E",
+    "link_title": "فيديو حركات حرف الجيم 🎥",
+    "links": [
+      {
+        "url": "https://youtu.be/LynI_ZrymKo?si=aEPt7ENIeeqFsL-E",
+        "title": "فيديو حركات حرف الجيم (جَ - جِ - جُ) 🎥"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.594143+00:00"
+  },
+  {
+    "id": "hw-b2-w3-eng-wed",
+    "class_id": "ALL",
+    "assigned_day": "Wednesday",
+    "due_day": "Thursday",
+    "subject": "English",
+    "task": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22)\nActivity book /i/ sound",
+    "details": "||LINK_TITLE:Jolly phonics song 🎵 ||LINKS_JSON:[{\"title\":\"Jolly phonics song 🎵\",\"url\":\"https://www.youtube.com/watch?v=Nv28ddzc9Oc\"},{\"title\":\"Full and empty 1 🪣\",\"url\":\"https://www.youtube.com/watch?v=V7Ds6-rnvi0\"},{\"title\":\"Full and empty 2 🫗\",\"url\":\"https://www.youtube.com/watch?v=lviVe6vqR_k\"}]",
+    "pages": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22), Activity book /i/ sound",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 3,
+    "link_url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc",
+    "link_title": "Jolly phonics song 🎵",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc",
+        "title": "Jolly phonics song 🎵"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=V7Ds6-rnvi0",
+        "title": "Full and empty 1 🪣"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=lviVe6vqR_k",
+        "title": "Full and empty 2 🫗"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b2-w3-eng-thu",
+    "class_id": "ALL",
+    "assigned_day": "Thursday",
+    "due_day": "Sunday",
+    "subject": "English",
+    "task": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22)\nActivity book /i/ sound",
+    "details": "||LINK_TITLE:Numbers and counting songs 🔢 ||LINKS_JSON:[{\"title\":\"Numbers and counting song 1 🔢\",\"url\":\"https://www.youtube.com/watch?v=HkkYaj0m6cg\"},{\"title\":\"Numbers and counting song 2 🖐️\",\"url\":\"https://www.youtube.com/watch?v=QyK4aqld7Qc\"}]",
+    "pages": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22), Activity book /i/ sound",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 3,
+    "link_url": "https://www.youtube.com/watch?v=HkkYaj0m6cg",
+    "link_title": "Numbers and counting songs 🔢",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg",
+        "title": "Numbers and counting song 1 🔢"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=QyK4aqld7Qc",
+        "title": "Numbers and counting song 2 🖐️"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b2-w3-ara-thu",
+    "class_id": "ALL",
+    "assigned_day": "Thursday",
+    "due_day": "Sunday",
+    "subject": "Arabic",
+    "task": "إنجاز ورق العمل ص 14 + مشاهدة الفيديو 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة\n(يرجى حل أوراق العمل المنزلية وإعادة إرسالها يوم الأحد 1/11)",
+    "details": "||LINK_TITLE:فيديو أدوات المدرسة 🎒 ||LINKS_JSON:[{\"title\":\"فيديو أدوات المدرسة 🎒\",\"url\":\"https://youtu.be/LSHI_yHjy2I?si=mU-nRQBewfTHBP_b\"}]",
+    "pages": "ورقة العمل ص 14",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 3,
+    "link_url": "https://youtu.be/LSHI_yHjy2I?si=mU-nRQBewfTHBP_b",
+    "link_title": "فيديو أدوات المدرسة 🎒",
+    "links": [
+      {
+        "url": "https://youtu.be/LSHI_yHjy2I?si=mU-nRQBewfTHBP_b",
+        "title": "فيديو أدوات المدرسة 🎒"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.594143+00:00"
+  },
+  {
+    "id": "hw-b3-w2-eng-sun",
+    "class_id": "ALL",
+    "assigned_day": "Sunday",
+    "due_day": "Monday",
+    "subject": "English",
+    "task": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
+    "details": "||LINK_TITLE:/e/ sound 🎵 ||LINKS_JSON:[{\"title\":\"/e/ sound 🎵\",\"url\":\"https://www.youtube.com/watch?v=V8LG1oiohd4&t=18s\"},{\"title\":\"Counting 🔢\",\"url\":\"https://www.youtube.com/watch?v=S84fcGdEULk&list=RDS84fcGdEULk&start_radio=1\"}]",
+    "pages": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 2,
+    "link_url": "https://www.youtube.com/watch?v=V8LG1oiohd4&t=18s",
+    "link_title": "/e/ sound 🎵",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=V8LG1oiohd4&t=18s",
+        "title": "/e/ sound 🎵"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=S84fcGdEULk&list=RDS84fcGdEULk&start_radio=1",
+        "title": "Counting 🔢"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b3-w2-eng-mon",
+    "class_id": "ALL",
+    "assigned_day": "Monday",
+    "due_day": "Tuesday",
+    "subject": "English",
+    "task": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
+    "details": "||LINK_TITLE:Moon 🌙 ||LINKS_JSON:[{\"title\":\"Moon 🌙\",\"url\":\"https://www.youtube.com/watch?v=vaWbl4-XJ2k\"},{\"title\":\"Number 10 🔟\",\"url\":\"https://www.youtube.com/watch?v=b7hRdKP9HFM\"}]",
+    "pages": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 2,
+    "link_url": "https://www.youtube.com/watch?v=vaWbl4-XJ2k",
+    "link_title": "Moon 🌙",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=vaWbl4-XJ2k",
+        "title": "Moon 🌙"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=b7hRdKP9HFM",
+        "title": "Number 10 🔟"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b2-w3-eng-tue",
+    "class_id": "ALL",
+    "assigned_day": "Tuesday",
+    "due_day": "Wednesday",
+    "subject": "English",
+    "task": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22)\nActivity book /i/ sound",
+    "details": "||LINK_TITLE:Come on, Daisy story 🦆 ||LINKS_JSON:[{\"title\":\"Pink colour 💗\",\"url\":\"https://www.youtube.com/watch?v=3VClmeOfE2k\"},{\"title\":\"Face features 😊\",\"url\":\"https://www.youtube.com/watch?v=ReDdaMOZ5YY\"},{\"title\":\"Come on, Daisy by Jane Simmons 🦆\",\"url\":\"https://www.youtube.com/watch?v=2MJEPBOvBkE\"}]",
+    "pages": "Week 3 homework sheets (pages 12 – 13 - 14 -15 –18 – 19 - 21 – 22), Activity book /i/ sound",
+    "completed": false,
+    "priority": "normal",
+    "block": 2,
+    "week": 3,
+    "link_url": "https://www.youtube.com/watch?v=2MJEPBOvBkE",
+    "link_title": "Come on, Daisy story 🦆",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=3VClmeOfE2k",
+        "title": "Pink colour 💗"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ReDdaMOZ5YY",
+        "title": "Face features 😊"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=2MJEPBOvBkE",
+        "title": "Come on, Daisy by Jane Simmons 🦆"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b3-w2-eng-wed",
+    "class_id": "ALL",
+    "assigned_day": "Wednesday",
+    "due_day": "Thursday",
+    "subject": "English",
+    "task": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
+    "details": "||LINK_TITLE:Days of the week 📅 ||LINKS_JSON:[{\"title\":\"Days of the week 📅\",\"url\":\"https://www.youtube.com/watch?v=mXMofxtDPUQ&list=RDmXMofxtDPUQ&start_radio=1\"},{\"title\":\"Gold colour 🟡\",\"url\":\"https://www.youtube.com/watch?v=fVqPt5Nk7DI&list=RDfVqPt5Nk7DI&start_radio=1\"}]",
+    "pages": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 2,
+    "link_url": "https://www.youtube.com/watch?v=mXMofxtDPUQ&list=RDmXMofxtDPUQ&start_radio=1",
+    "link_title": "Days of the week 📅",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=mXMofxtDPUQ&list=RDmXMofxtDPUQ&start_radio=1",
+        "title": "Days of the week 📅"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=fVqPt5Nk7DI&list=RDfVqPt5Nk7DI&start_radio=1",
+        "title": "Gold colour 🟡"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b3-w2-ara-wed",
+    "class_id": "ALL",
+    "assigned_day": "Wednesday",
+    "due_day": "Thursday",
+    "subject": "Arabic",
+    "task": "حل أوراق العمل صـ 10 + مراجعة حرفي الدال والذال 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة",
+    "details": "||LINK_TITLE:لعبة حرف الدال وحرف الذال (تعلم مع زكريا) 🎮 ||LINKS_JSON:[{\"title\":\"لعبة حرف الدال وحرف الذال (تعلم مع زكريا) 🎮\",\"url\":\"https://youtu.be/_FYQsjoZf2A?_si=pHM-_CQNiq4wL18\"},{\"title\":\"تعلم حروف الهجاء - حرف الذال (أبجد) 🎥\",\"url\":\"https://youtu.be/i_NOoIf5EIk?si=pKN4HPO_-XkptGem\"}]",
+    "pages": "أوراق العمل صـ 10",
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 2,
+    "link_url": "https://youtu.be/_FYQsjoZf2A?_si=pHM-_CQNiq4wL18",
+    "link_title": "لعبة حرف الدال وحرف الذال (تعلم مع زكريا) 🎮",
+    "links": [
+      {
+        "url": "https://youtu.be/_FYQsjoZf2A?_si=pHM-_CQNiq4wL18",
+        "title": "لعبة حرف الدال وحرف الذال (تعلم مع زكريا) 🎮"
+      },
+      {
+        "url": "https://youtu.be/i_NOoIf5EIk?si=pKN4HPO_-XkptGem",
+        "title": "تعلم حروف الهجاء - حرف الذال (أبجد) 🎥"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b3-w2-eng-thu",
+    "class_id": "ALL",
+    "assigned_day": "Thursday",
+    "due_day": "Sunday",
+    "subject": "English",
+    "task": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
+    "details": "||LINK_TITLE:Count numbers on fingers 🖐️ ||LINKS_JSON:[{\"title\":\"Count numbers on fingers 🖐️\",\"url\":\"https://www.youtube.com/watch?v=xNw1SSz18Gg&list=RDxNw1SSz18Gg&start_radio=1\"}]",
+    "pages": "Homework sheets pages (8, 9, 12, 13, 15, 16, 17, 18)\nJolly Phonics Activity Book /e/ sound",
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 2,
+    "link_url": "https://www.youtube.com/watch?v=xNw1SSz18Gg&list=RDxNw1SSz18Gg&start_radio=1",
+    "link_title": "Count numbers on fingers 🖐️",
+    "links": [
+      {
+        "url": "https://www.youtube.com/watch?v=xNw1SSz18Gg&list=RDxNw1SSz18Gg&start_radio=1",
+        "title": "Count numbers on fingers 🖐️"
+      }
+    ],
+    "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b3-w2-ara-thu",
+    "class_id": "ALL",
+    "assigned_day": "Thursday",
+    "due_day": "Sunday",
+    "subject": "Arabic",
+    "task": "حل أوراق العمل صـ 11 + الاستماع لفيديوهات الشمس 📝\n• التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة\n(يرجى طباعة أوراق العمل المنزلية وعملها بالمنزل وإعادة إرسالها للمدرسة في موعد أقصاه الاثنين من الأسبوع التالي)",
+    "details": "||LINK_TITLE:قصة نمولة والشمس ☀️📖 ||LINKS_JSON:[{\"title\":\"قصة نمولة والشمس ☀️📖\",\"url\":\"https://youtu.be/Bjrod6_EtOc?si=qLmRvrRChR-Fjf0m\"},{\"title\":\"فيديو الشمس والقمر للأطفال (آدم ومشمش) ☀️🌙\",\"url\":\"https://youtu.be/LD_STBgFuPk?si=ZZoiltHEF_IVoHqa\"}]",
+    "pages": "أوراق العمل صـ 11",
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 2,
+    "link_url": "https://youtu.be/Bjrod6_EtOc?si=qLmRvrRChR-Fjf0m",
+    "link_title": "قصة نمولة والشمس ☀️📖",
+    "links": [
+      {
+        "url": "https://youtu.be/Bjrod6_EtOc?si=qLmRvrRChR-Fjf0m",
+        "title": "قصة نمولة والشمس ☀️📖"
+      },
+      {
+        "url": "https://youtu.be/LD_STBgFuPk?si=ZZoiltHEF_IVoHqa",
+        "title": "فيديو الشمس والقمر للأطفال (آدم ومشمش) ☀️🌙"
       }
     ],
     "created_at": "2026-11-14T12:08:19.724094+00:00"

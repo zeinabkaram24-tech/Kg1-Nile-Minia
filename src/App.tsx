@@ -61,6 +61,7 @@ import initialData from './data/initialData.json';
 import { Sparkles, RotateCcw, Database, Loader2, CheckCircle2, AlertCircle, Shield, Calendar as CalendarIcon, Wifi, WifiOff } from 'lucide-react';
 import { getAutoDetectedToday } from './utils/academicCalendar';
 import { subscribeToLiveSync, subscribeToLiveSyncStatus, LiveSyncStatus } from './services/liveSyncService';
+import { sanitizeTaskEntry } from './utils/taskSanitizer';
 
 // Real local app storage with fallback for browser environment
 const appStorage = {
@@ -113,7 +114,9 @@ function getProfileClasswork(profile: UserProfile | null): ClassworkEntry[] {
       }
     });
   }
-  const source = Array.from(map.values()).filter((c) => !deletedSet.has(c.id));
+  const source = Array.from(map.values())
+    .filter((c) => !deletedSet.has(c.id))
+    .map((c) => sanitizeTaskEntry(c));
   if (profile?.mode === 'student' && profile.studentName) {
     const progress = getStudentProgress(profile.studentName);
     const set = new Set(progress.completedClassworkIds);
@@ -154,7 +157,9 @@ function getProfileHomework(profile: UserProfile | null): HomeworkEntry[] {
       }
     });
   }
-  const source = Array.from(map.values()).filter((h) => !deletedSet.has(h.id));
+  const source = Array.from(map.values())
+    .filter((h) => !deletedSet.has(h.id))
+    .map((h) => sanitizeTaskEntry(h));
   if (profile?.mode === 'student' && profile.studentName) {
     const progress = getStudentProgress(profile.studentName);
     const set = new Set(progress.completedHomeworkIds);
@@ -453,10 +458,10 @@ export default function App() {
         .channel('planner-realtime-sync')
         .on('postgres_changes', { event: '*', schema: 'public', table: 'classwork' }, (payload) => {
           if (payload.eventType === 'INSERT') {
-            const newCw = rowToClasswork(payload.new as ClassworkRow);
+            const newCw = sanitizeTaskEntry(rowToClasswork(payload.new as ClassworkRow));
             setClassworkList((prev) => [newCw, ...prev.filter((c) => c.id !== newCw.id)]);
           } else if (payload.eventType === 'UPDATE') {
-            const updatedCw = rowToClasswork(payload.new as ClassworkRow);
+            const updatedCw = sanitizeTaskEntry(rowToClasswork(payload.new as ClassworkRow));
             setClassworkList((prev) =>
               prev.map((c) => (c.id === updatedCw.id ? { ...c, ...updatedCw, completed: c.completed } : c))
             );
@@ -467,10 +472,10 @@ export default function App() {
         })
         .on('postgres_changes', { event: '*', schema: 'public', table: 'homework' }, (payload) => {
           if (payload.eventType === 'INSERT') {
-            const newHw = rowToHomework(payload.new as HomeworkRow);
+            const newHw = sanitizeTaskEntry(rowToHomework(payload.new as HomeworkRow));
             setHomeworkList((prev) => [newHw, ...prev.filter((h) => h.id !== newHw.id)]);
           } else if (payload.eventType === 'UPDATE') {
-            const updatedHw = rowToHomework(payload.new as HomeworkRow);
+            const updatedHw = sanitizeTaskEntry(rowToHomework(payload.new as HomeworkRow));
             setHomeworkList((prev) =>
               prev.map((h) => (h.id === updatedHw.id ? { ...h, ...updatedHw, completed: h.completed } : h))
             );

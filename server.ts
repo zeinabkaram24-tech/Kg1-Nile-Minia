@@ -10,6 +10,7 @@ import { createServer as createViteServer } from 'vite';
 import { CLASS_TIMETABLES } from './src/data/timetables.ts';
 import dbRouter from './server_db.ts';
 import { createClient } from '@supabase/supabase-js';
+import { sanitizeTaskEntry } from './src/utils/taskSanitizer.ts';
 
 dotenv.config();
 
@@ -559,6 +560,8 @@ app.get('/api/planner-data', (req, res) => {
       data.classwork = (data.classwork || []).filter((c: any) => !delSet.has(c.id));
       data.homework = (data.homework || []).filter((h: any) => !delSet.has(h.id));
     }
+    data.classwork = (data.classwork || []).map((c: any) => sanitizeTaskEntry(c));
+    data.homework = (data.homework || []).map((h: any) => sanitizeTaskEntry(h));
     res.json(data);
   } catch (err: any) {
     res.status(500).json({ error: err.message || 'Failed to read planner data' });
@@ -567,7 +570,9 @@ app.get('/api/planner-data', (req, res) => {
 
 app.post('/api/planner-data', (req, res) => {
   try {
-    const { classwork, homework, tomorrowNotes, mode = 'merge' } = req.body;
+    const { classwork: rawClasswork, homework: rawHomework, tomorrowNotes, mode = 'merge' } = req.body;
+    const classwork = Array.isArray(rawClasswork) ? rawClasswork.map((c: any) => sanitizeTaskEntry(c)) : rawClasswork;
+    const homework = Array.isArray(rawHomework) ? rawHomework.map((h: any) => sanitizeTaskEntry(h)) : rawHomework;
     let current = getStoredPlannerData();
 
     if (mode === 'replace') {

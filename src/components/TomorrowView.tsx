@@ -12,6 +12,7 @@ import { WEEK2_SPECIAL_NOTES } from '../data/week2Plan';
 import { SubjectIcon } from './SubjectIcon';
 import { getTomorrowNotesForDay, subscribeToTomorrowNotes, getDeletedTomorrowNoteIds, getDeletedTomorrowNoteIdsSync, saveDeletedTomorrowNoteId } from '../utils/tomorrowNotesStorage';
 import { AttachmentPdfCard } from './AttachmentPdfCard';
+import { stripTeacherNamesFromText } from '../utils/taskSanitizer';
 
 interface TomorrowViewProps {
   currentClass: ClassId;
@@ -328,7 +329,7 @@ export const TomorrowView: React.FC<TomorrowViewProps> = ({
     // Always respect user-edited or custom note text directly, cleaning out any appended English text
     let display = (n.arabicNote && n.arabicNote.trim()) ? n.arabicNote.trim() : (n.note && n.note.trim()) ? n.note.trim() : '';
     display = display.replace(/Required Materials:.*$/i, '').replace(/Required:.*$/i, '').replace(/\(Tools:.*$/i, '').trim();
-    return display;
+    return stripTeacherNamesFromText(display) || '';
   };
 
   const getNoteDisplayBagItem = (n: TomorrowSpecialNote) => {

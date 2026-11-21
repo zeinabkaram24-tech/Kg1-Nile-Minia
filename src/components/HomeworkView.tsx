@@ -16,6 +16,7 @@ import { SubjectIcon } from './SubjectIcon';
 import { triggerDoneCelebration } from '../utils/celebrate';
 import { getSubjectTheme } from '../data/subjectThemes';
 import { AttachmentPdfCard } from './AttachmentPdfCard';
+import { stripTeacherNamesFromText } from '../utils/taskSanitizer';
 
 interface HomeworkViewProps {
   currentClass: ClassId;
@@ -317,7 +318,7 @@ export const HomeworkView: React.FC<HomeworkViewProps> = ({
                         hw.completed ? 'line-through text-slate-400' : 'text-slate-950'
                       }`}
                     >
-                      {hw.task}
+                      {stripTeacherNamesFromText(hw.task)}
                     </p>
 
                     {/* Elegant Word Cards Grid for Dictation Lists */}

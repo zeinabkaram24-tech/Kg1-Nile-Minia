@@ -15,6 +15,7 @@ import { CLASS_TIMETABLES, SUBJECT_METADATA, hasClassTimetable } from '../data/t
 import { SubjectIcon } from './SubjectIcon';
 import { triggerDoneCelebration } from '../utils/celebrate';
 import { getSubjectTheme } from '../data/subjectThemes';
+import { stripTeacherNamesFromText } from '../utils/taskSanitizer';
 
 interface ClassworkViewProps {
   currentClass: ClassId;
@@ -401,7 +402,7 @@ export const ClassworkView: React.FC<ClassworkViewProps> = ({
                               cwEntry.completed ? 'text-slate-500 line-through' : 'text-slate-950'
                             }`}
                           >
-                            {cwEntry.title}
+                            {stripTeacherNamesFromText(cwEntry.title)}
                           </h4>
                           {cwEntry.pages && (
                             <span
@@ -415,9 +416,9 @@ export const ClassworkView: React.FC<ClassworkViewProps> = ({
                             </span>
                           )}
                         </div>
-                        {cwEntry.details && (
+                        {stripTeacherNamesFromText(cwEntry.details) && (
                           <p className="text-xs font-semibold text-slate-700 mt-1 leading-relaxed">
-                            {cwEntry.details}
+                            {stripTeacherNamesFromText(cwEntry.details)}
                           </p>
                         )}
                         {(() => {

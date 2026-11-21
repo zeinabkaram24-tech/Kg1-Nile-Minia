@@ -4,6 +4,7 @@ import { WEEK2_CLASSWORK, ALL_LINK_AND_WEEK2_HOMEWORK, WEEK2_SPECIAL_NOTES } fro
 import { WEEK3_CLASSWORK, WEEK3_HOMEWORK, WEEK3_SPECIAL_NOTES } from './week3Plan';
 import { WEEK4_CLASSWORK, WEEK4_HOMEWORK, WEEK4_SPECIAL_NOTES } from './week4Plan';
 import { TOPIC2_WEEK1_CLASSWORK, TOPIC2_WEEK1_HOMEWORK, TOPIC2_WEEK1_SPECIAL_NOTES } from './topic2Week1Plan';
+import { TOPIC3_WEEK3_CLASSWORK, TOPIC3_WEEK3_HOMEWORK, TOPIC3_WEEK3_SPECIAL_NOTES } from './topic3Week3Plan';
 
 export type { TomorrowSpecialNote };
 
@@ -13,6 +14,7 @@ export const SPECIAL_TEACHER_NOTES: TomorrowSpecialNote[] = [
   ...WEEK3_SPECIAL_NOTES,
   ...WEEK4_SPECIAL_NOTES,
   ...TOPIC2_WEEK1_SPECIAL_NOTES,
+  ...TOPIC3_WEEK3_SPECIAL_NOTES,
 ];
 
 export const DEFAULT_CLASSWORK: ClassworkEntry[] = [
@@ -21,6 +23,7 @@ export const DEFAULT_CLASSWORK: ClassworkEntry[] = [
   ...WEEK3_CLASSWORK,
   ...WEEK4_CLASSWORK,
   ...TOPIC2_WEEK1_CLASSWORK,
+  ...TOPIC3_WEEK3_CLASSWORK,
 ];
 export const INITIAL_CLASSWORK: ClassworkEntry[] = [
   ...WEEK1_CLASSWORK,
@@ -28,6 +31,7 @@ export const INITIAL_CLASSWORK: ClassworkEntry[] = [
   ...WEEK3_CLASSWORK,
   ...WEEK4_CLASSWORK,
   ...TOPIC2_WEEK1_CLASSWORK,
+  ...TOPIC3_WEEK3_CLASSWORK,
 ];
 
 export const DEFAULT_HOMEWORK: HomeworkEntry[] = [
@@ -36,6 +40,7 @@ export const DEFAULT_HOMEWORK: HomeworkEntry[] = [
   ...WEEK3_HOMEWORK,
   ...WEEK4_HOMEWORK,
   ...TOPIC2_WEEK1_HOMEWORK,
+  ...TOPIC3_WEEK3_HOMEWORK,
 ];
 export const INITIAL_HOMEWORK: HomeworkEntry[] = [
   ...WEEK1_HOMEWORK,
@@ -43,4 +48,5 @@ export const INITIAL_HOMEWORK: HomeworkEntry[] = [
   ...WEEK3_HOMEWORK,
   ...WEEK4_HOMEWORK,
   ...TOPIC2_WEEK1_HOMEWORK,
+  ...TOPIC3_WEEK3_HOMEWORK,
 ];

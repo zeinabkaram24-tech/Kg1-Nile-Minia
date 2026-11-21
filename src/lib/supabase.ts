@@ -2,6 +2,7 @@ import { createClient, SupabaseClient } from '@supabase/supabase-js';
 import { ClassId, ClassworkEntry, HomeworkEntry, SchoolDay, SubjectName, MaterialItem } from '../types';
 import { INITIAL_CLASSWORK, INITIAL_HOMEWORK } from '../data/defaultWeeklyPlan';
 import initialData from '../data/initialData.json';
+import { sanitizeTaskEntry } from '../utils/taskSanitizer';
 
 export function cleanSupabaseUrl(rawUrl: string): string {
   let cleaned = (rawUrl || '').trim().replace(/^["']|["']$/g, '');
@@ -406,7 +407,14 @@ export function getLocalCustomClasswork(): ClassworkEntry[] {
     const raw = appStorage.getItem(LOCAL_CUSTOM_CW_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
-      if (Array.isArray(parsed)) return parsed;
+      if (Array.isArray(parsed)) {
+        const sanitized = parsed.map((item) => sanitizeTaskEntry(item));
+        const changed = sanitized.some((item, idx) => item !== parsed[idx]);
+        if (changed) {
+          appStorage.setItem(LOCAL_CUSTOM_CW_KEY, JSON.stringify(sanitized));
+        }
+        return sanitized;
+      }
     }
   } catch {}
   return [];
@@ -414,14 +422,15 @@ export function getLocalCustomClasswork(): ClassworkEntry[] {
 
 export function saveLocalCustomClasswork(entries: ClassworkEntry[], mode: 'merge' | 'replace' = 'merge') {
   try {
+    const sanitizedEntries = entries.map((c) => sanitizeTaskEntry(c));
     if (mode === 'replace') {
-      appStorage.setItem(LOCAL_CUSTOM_CW_KEY, JSON.stringify(entries));
+      appStorage.setItem(LOCAL_CUSTOM_CW_KEY, JSON.stringify(sanitizedEntries));
       return;
     }
     const current = getLocalCustomClasswork();
     const map = new Map<string, ClassworkEntry>();
-    current.forEach((c) => { if (c && c.id) map.set(c.id, c); });
-    entries.forEach((c) => { if (c && c.id) map.set(c.id, c); });
+    current.forEach((c) => { if (c && c.id) map.set(c.id, sanitizeTaskEntry(c)); });
+    sanitizedEntries.forEach((c) => { if (c && c.id) map.set(c.id, c); });
     appStorage.setItem(LOCAL_CUSTOM_CW_KEY, JSON.stringify(Array.from(map.values())));
   } catch {}
 }
@@ -431,7 +440,14 @@ export function getLocalCustomHomework(): HomeworkEntry[] {
     const raw = appStorage.getItem(LOCAL_CUSTOM_HW_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
-      if (Array.isArray(parsed)) return parsed;
+      if (Array.isArray(parsed)) {
+        const sanitized = parsed.map((item) => sanitizeTaskEntry(item));
+        const changed = sanitized.some((item, idx) => item !== parsed[idx]);
+        if (changed) {
+          appStorage.setItem(LOCAL_CUSTOM_HW_KEY, JSON.stringify(sanitized));
+        }
+        return sanitized;
+      }
     }
   } catch {}
   return [];
@@ -439,14 +455,15 @@ export function getLocalCustomHomework(): HomeworkEntry[] {
 
 export function saveLocalCustomHomework(entries: HomeworkEntry[], mode: 'merge' | 'replace' = 'merge') {
   try {
+    const sanitizedEntries = entries.map((h) => sanitizeTaskEntry(h));
     if (mode === 'replace') {
-      appStorage.setItem(LOCAL_CUSTOM_HW_KEY, JSON.stringify(entries));
+      appStorage.setItem(LOCAL_CUSTOM_HW_KEY, JSON.stringify(sanitizedEntries));
       return;
     }
     const current = getLocalCustomHomework();
     const map = new Map<string, HomeworkEntry>();
-    current.forEach((h) => { if (h && h.id) map.set(h.id, h); });
-    entries.forEach((h) => { if (h && h.id) map.set(h.id, h); });
+    current.forEach((h) => { if (h && h.id) map.set(h.id, sanitizeTaskEntry(h)); });
+    sanitizedEntries.forEach((h) => { if (h && h.id) map.set(h.id, h); });
     appStorage.setItem(LOCAL_CUSTOM_HW_KEY, JSON.stringify(Array.from(map.values())));
   } catch {}
 }
@@ -508,7 +525,7 @@ export async function fetchAllClasswork(): Promise<ClassworkEntry[]> {
     if (c && c.id && !deletedSet.has(c.id)) map.set(c.id, c);
   });
 
-  const consolidated = Array.from(map.values());
+  const consolidated = Array.from(map.values()).map((c) => sanitizeTaskEntry(c));
 
   // Background replication:
   // 1. If Supabase is active, push any item from server/local that is not in Supabase yet
@@ -539,7 +556,8 @@ export async function fetchAllClasswork(): Promise<ClassworkEntry[]> {
   return consolidated;
 }
 
-export async function upsertClasswork(entry: ClassworkEntry): Promise<ClassworkEntry> {
+export async function upsertClasswork(rawEntry: ClassworkEntry): Promise<ClassworkEntry> {
+  const entry = sanitizeTaskEntry(rawEntry);
   // If item was previously deleted, un-delete it
   await removeDeletedPlannerItemId(entry.id);
   saveLocalCustomClasswork([entry]);
@@ -733,8 +751,9 @@ export async function deleteClasswork(id: string): Promise<void> {
   }
 }
 
-export async function bulkInsertClasswork(entries: ClassworkEntry[], mode: 'merge' | 'replace' = 'merge'): Promise<void> {
-  if (entries.length === 0) return;
+export async function bulkInsertClasswork(rawEntries: ClassworkEntry[], mode: 'merge' | 'replace' = 'merge'): Promise<void> {
+  if (rawEntries.length === 0) return;
+  const entries = rawEntries.map((c) => sanitizeTaskEntry(c));
   saveLocalCustomClasswork(entries, mode);
 
   // Centralized cross-device sync backup
@@ -843,7 +862,7 @@ export async function fetchAllHomework(): Promise<HomeworkEntry[]> {
       return corrected;
     }
 
-    return item;
+    return sanitizeTaskEntry(item);
   });
 
   // Background replication:
@@ -875,7 +894,8 @@ export async function fetchAllHomework(): Promise<HomeworkEntry[]> {
   return consolidated;
 }
 
-export async function upsertHomework(entry: HomeworkEntry): Promise<HomeworkEntry> {
+export async function upsertHomework(rawEntry: HomeworkEntry): Promise<HomeworkEntry> {
+  const entry = sanitizeTaskEntry(rawEntry);
   // If item was previously deleted, un-delete it
   await removeDeletedPlannerItemId(entry.id);
   saveLocalCustomHomework([entry]);
@@ -983,8 +1003,9 @@ export async function deleteHomework(id: string): Promise<void> {
   }
 }
 
-export async function bulkInsertHomework(entries: HomeworkEntry[], mode: 'merge' | 'replace' = 'merge'): Promise<void> {
-  if (entries.length === 0) return;
+export async function bulkInsertHomework(rawEntries: HomeworkEntry[], mode: 'merge' | 'replace' = 'merge'): Promise<void> {
+  if (rawEntries.length === 0) return;
+  const entries = rawEntries.map((h) => sanitizeTaskEntry(h));
   saveLocalCustomHomework(entries, mode);
 
   // Centralized cross-device sync backup

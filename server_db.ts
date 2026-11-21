@@ -4,6 +4,7 @@ import fs from 'fs';
 import { createClient } from '@supabase/supabase-js';
 import dotenv from 'dotenv';
 import { CLASS_TIMETABLES } from './src/data/timetables.ts';
+import { sanitizeTaskEntry } from './src/utils/taskSanitizer.ts';
 
 dotenv.config();
 
@@ -78,7 +79,7 @@ router.get('/api/db/classwork', async (req, res) => {
         writeJsonFile(FILE_PATHS.classwork, data);
       }
     }
-    res.json({ success: true, data: list });
+    res.json({ success: true, data: list.map((x) => sanitizeTaskEntry(x)) });
   } catch (err: any) {
     res.status(500).json({ success: false, error: err.message });
   }
@@ -86,7 +87,7 @@ router.get('/api/db/classwork', async (req, res) => {
 
 router.post('/api/db/classwork/upsert', async (req, res) => {
   try {
-    const entry = req.body;
+    const entry = sanitizeTaskEntry(req.body);
     let list = readJsonFile<any[]>(FILE_PATHS.classwork, []);
     
     // Update or insert locally
@@ -110,10 +111,11 @@ router.post('/api/db/classwork/upsert', async (req, res) => {
 
 router.post('/api/db/classwork/batch', async (req, res) => {
   try {
-    const entries = req.body;
-    if (!Array.isArray(entries)) {
+    const rawEntries = req.body;
+    if (!Array.isArray(rawEntries)) {
       return res.status(400).json({ success: false, error: 'Expected an array of entries' });
     }
+    const entries = rawEntries.map((x) => sanitizeTaskEntry(x));
     
     let list = readJsonFile<any[]>(FILE_PATHS.classwork, []);
     for (const entry of entries) {
@@ -214,7 +216,7 @@ router.get('/api/db/homework', async (req, res) => {
         writeJsonFile(FILE_PATHS.homework, data);
       }
     }
-    res.json({ success: true, data: list });
+    res.json({ success: true, data: list.map((x) => sanitizeTaskEntry(x)) });
   } catch (err: any) {
     res.status(500).json({ success: false, error: err.message });
   }
@@ -222,7 +224,7 @@ router.get('/api/db/homework', async (req, res) => {
 
 router.post('/api/db/homework/upsert', async (req, res) => {
   try {
-    const entry = req.body;
+    const entry = sanitizeTaskEntry(req.body);
     let list = readJsonFile<any[]>(FILE_PATHS.homework, []);
     
     const idx = list.findIndex((x) => x.id === entry.id);
@@ -245,10 +247,11 @@ router.post('/api/db/homework/upsert', async (req, res) => {
 
 router.post('/api/db/homework/batch', async (req, res) => {
   try {
-    const entries = req.body;
-    if (!Array.isArray(entries)) {
+    const rawEntries = req.body;
+    if (!Array.isArray(rawEntries)) {
       return res.status(400).json({ success: false, error: 'Expected an array of entries' });
     }
+    const entries = rawEntries.map((x) => sanitizeTaskEntry(x));
     
     let list = readJsonFile<any[]>(FILE_PATHS.homework, []);
     for (const entry of entries) {

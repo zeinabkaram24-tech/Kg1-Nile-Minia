@@ -188,7 +188,6 @@ const SlotCell: React.FC<SlotCellProps> = ({ slot, isLast }) => {
             {slot.subject}
           </span>
         </div>
-
         <div className="mt-0.5 pt-0.5 border-t border-slate-300/60 w-full text-center">
           <span
             className="text-[8px] sm:text-[9.5px] font-bold text-slate-700 block truncate leading-tight"
