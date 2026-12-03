@@ -234,6 +234,50 @@ const BASE_SCHEDULE_KG1A: Record<SchoolDay, PeriodSlot[]> = {
   ],
 };
 
+const BASE_SCHEDULE_KG1B: Record<SchoolDay, PeriodSlot[]> = {
+  Saturday: [],
+  Sunday: [
+    { period: 1, time: '7:45 - 8:35', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+    { period: 2, time: '8:35 - 9:25', subject: 'Music', teacher: 'Sara Khalifa' },
+    { period: 3, time: '9:55 - 10:45', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+    { period: 4, time: '10:45 - 11:35', subject: 'Arabic', teacher: 'Mai Gamal / Hager M. Khalf' },
+    { period: 5, time: '12:05 - 12:55', subject: 'Arabic', teacher: 'Mai Gamal / Hager M. Khalf' },
+    { period: 6, time: '12:55 - 1:45', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+  ],
+  Monday: [
+    { period: 1, time: '7:45 - 8:35', subject: 'Arabic', teacher: 'Mai Gamal / Hager M. Khalf' },
+    { period: 2, time: '8:35 - 9:25', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+    { period: 3, time: '9:55 - 10:45', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+    { period: 4, time: '10:45 - 11:35', subject: 'Music', teacher: 'Sara Khalifa' },
+    { period: 5, time: '12:05 - 12:55', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+    { period: 6, time: '12:55 - 1:45', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+  ],
+  Tuesday: [
+    { period: 1, time: '7:45 - 8:35', subject: 'Arabic', teacher: 'Mai Gamal / Hager M. Khalf' },
+    { period: 2, time: '8:35 - 9:25', subject: 'Art', teacher: 'Nourhan Mahmoud Sary' },
+    { period: 3, time: '9:55 - 10:45', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+    { period: 4, time: '10:45 - 11:35', subject: 'Arabic', teacher: 'Mai Gamal / Hager M. Khalf' },
+    { period: 5, time: '12:05 - 12:55', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+    { period: 6, time: '12:55 - 1:45', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+  ],
+  Wednesday: [
+    { period: 1, time: '7:45 - 8:35', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+    { period: 2, time: '8:35 - 9:25', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+    { period: 3, time: '9:55 - 10:45', subject: 'PE', teacher: 'Shreen Emad' },
+    { period: 4, time: '10:45 - 11:35', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+    { period: 5, time: '12:05 - 12:55', subject: 'Arabic', teacher: 'Mai Gamal / Hager M. Khalf' },
+    { period: 6, time: '12:55 - 1:45', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+  ],
+  Thursday: [
+    { period: 1, time: '7:45 - 8:35', subject: 'Arabic', teacher: 'Mai Gamal / Hager M. Khalf' },
+    { period: 2, time: '8:35 - 9:25', subject: 'Art', teacher: 'Nourhan Mahmoud Sary' },
+    { period: 3, time: '9:55 - 10:45', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+    { period: 4, time: '10:45 - 11:35', subject: 'Arabic', teacher: 'Mai Gamal / Hager M. Khalf' },
+    { period: 5, time: '12:05 - 12:55', subject: 'PE', teacher: 'Shreen Emad' },
+    { period: 6, time: '12:55 - 1:45', subject: 'English', teacher: 'Naglaa Mohamed / Rawan Wael' },
+  ],
+};
+
 const BASE_SCHEDULE_KG1C: Record<SchoolDay, PeriodSlot[]> = {
   Saturday: [],
   Sunday: [
@@ -379,40 +423,64 @@ export function createEmptyWeekSchedule(): Record<SchoolDay, PeriodSlot[]> {
 
 const EMPTY_SCHEDULE: Record<SchoolDay, PeriodSlot[]> = createEmptyWeekSchedule();
 
+export function normalizeClassId(classId?: string): ClassId {
+  if (!classId) return 'KG1A';
+  const upper = String(classId).trim().toUpperCase();
+  if (upper === 'ALL') return 'ALL';
+  const letterMatch = upper.match(/([A-E])$/);
+  if (letterMatch && (upper.startsWith('KG1') || upper.startsWith('G2') || upper.startsWith('2') || upper.length === 1)) {
+    return `KG1${letterMatch[1]}` as ClassId;
+  }
+  return 'KG1A';
+}
+
 const RAW_CLASS_TIMETABLES: Record<string, Record<SchoolDay, PeriodSlot[]>> = {
   KG1A: BASE_SCHEDULE_KG1A,
-  KG1B: EMPTY_SCHEDULE,
+  KG1B: BASE_SCHEDULE_KG1B,
   KG1C: BASE_SCHEDULE_KG1C,
   KG1D: BASE_SCHEDULE_KG1D,
   KG1E: BASE_SCHEDULE_KG1E,
 
-  // Aliases for compatibility
-  'A': BASE_SCHEDULE_KG1A,
-  'B': EMPTY_SCHEDULE,
-  'C': BASE_SCHEDULE_KG1C,
-  'D': BASE_SCHEDULE_KG1D,
-  'E': BASE_SCHEDULE_KG1E,
+  // Aliases for compatibility (including legacy G2* / 2* / bare letters)
+  A: BASE_SCHEDULE_KG1A,
+  B: BASE_SCHEDULE_KG1B,
+  C: BASE_SCHEDULE_KG1C,
+  D: BASE_SCHEDULE_KG1D,
+  E: BASE_SCHEDULE_KG1E,
+  G2A: BASE_SCHEDULE_KG1A,
+  G2B: BASE_SCHEDULE_KG1B,
+  G2C: BASE_SCHEDULE_KG1C,
+  G2D: BASE_SCHEDULE_KG1D,
+  G2E: BASE_SCHEDULE_KG1E,
 };
+
+function getCustomTimetableIfAny(classId: string): Record<SchoolDay, PeriodSlot[]> | null {
+  try {
+    if (typeof window !== 'undefined' && window.localStorage) {
+      const raw = window.localStorage.getItem('nile_planner_custom_timetables_v1');
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        const norm = normalizeClassId(classId);
+        const candidate = parsed?.[classId] || parsed?.[norm];
+        if (candidate && Object.values(candidate).some((slots) => Array.isArray(slots) && slots.length > 0)) {
+          return candidate;
+        }
+      }
+    }
+  } catch {}
+  return null;
+}
 
 export const CLASS_TIMETABLES: Record<string, Record<SchoolDay, PeriodSlot[]>> = new Proxy(
   RAW_CLASS_TIMETABLES,
   {
     get(target, prop: string) {
-      if (typeof prop === 'string' && target[prop]) {
-        return target[prop];
-      }
-      if (prop === 'KG1A' || prop === 'A') {
-        return BASE_SCHEDULE_KG1A;
-      }
-      if (prop === 'KG1C' || prop === 'C') {
-        return BASE_SCHEDULE_KG1C;
-      }
-      if (prop === 'KG1D' || prop === 'D') {
-        return BASE_SCHEDULE_KG1D;
-      }
-      if (prop === 'KG1E' || prop === 'E') {
-        return BASE_SCHEDULE_KG1E;
-      }
+      if (typeof prop !== 'string') return EMPTY_SCHEDULE;
+      const custom = getCustomTimetableIfAny(prop);
+      if (custom) return custom;
+      if (target[prop]) return target[prop];
+      const norm = normalizeClassId(prop);
+      if (target[norm]) return target[norm];
       return EMPTY_SCHEDULE;
     },
   }
@@ -429,8 +497,10 @@ export const NEXT_SCHOOL_DAY: Record<SchoolDay, SchoolDay> = {
 
 export function hasClassTimetable(classId?: string): boolean {
   if (!classId) return false;
-  const clean = classId.replace(/^KG1/i, '').toUpperCase();
-  const raw = RAW_CLASS_TIMETABLES[classId] || RAW_CLASS_TIMETABLES[clean] || CLASS_TIMETABLES[classId];
+  const custom = getCustomTimetableIfAny(classId);
+  if (custom) return true;
+  const norm = normalizeClassId(classId);
+  const raw = RAW_CLASS_TIMETABLES[classId] || RAW_CLASS_TIMETABLES[norm] || CLASS_TIMETABLES[norm];
   if (!raw) return false;
   return Object.values(raw).some((slots) => Array.isArray(slots) && slots.length > 0);
 }

@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import { ClassId, SchoolDay, ClassworkEntry, HomeworkEntry, UserProfile, TomorrowSpecialNote } from './types';
 import { INITIAL_CLASSWORK, INITIAL_HOMEWORK } from './data/defaultWeeklyPlan';
-import { SCHOOL_DAYS, SCHOOL_NAME, SCHOOL_BRANCH, NEXT_SCHOOL_DAY } from './data/timetables';
+import { SCHOOL_DAYS, SCHOOL_NAME, SCHOOL_BRANCH, NEXT_SCHOOL_DAY, normalizeClassId } from './data/timetables';
 import { Navbar } from './components/Navbar';
 import { ClassworkView } from './components/ClassworkView';
 import { HomeworkView } from './components/HomeworkView';
@@ -189,27 +189,51 @@ export default function App() {
   // Real-world automatic date detection (e.g. today is 21st, opens directly on Monday 21st, Topic 1, Week 2)
   const autoDetected = useMemo(() => getAutoDetectedToday(), []);
 
+  // Resolve initial Topic & Week: prefer auto-detected week if it has plans; otherwise fall back to latest populated week (e.g. Topic 3 Week 3)
+  const initialTopicWeek = useMemo(() => {
+    const hasScopeContent = (b: number, w: number) =>
+      INITIAL_CLASSWORK.some((c) => (c.block || 1) === b && (c.week || 1) === w) ||
+      INITIAL_HOMEWORK.some((h) => (h.block || 1) === b && (h.week || 1) === w);
+
+    try {
+      const manualRaw = appStorage.getItem('nile_planner_manual_scope_v1');
+      if (manualRaw) {
+        const parsed = JSON.parse(manualRaw);
+        const mb = Number(parsed?.block);
+        const mw = Number(parsed?.week);
+        if (mb >= 1 && mb <= 4 && mw >= 1 && mw <= 4 && hasScopeContent(mb, mw)) {
+          return { topic: mb, week: mw };
+        }
+      }
+    } catch {}
+
+    if (hasScopeContent(autoDetected.topic, autoDetected.week)) {
+      return { topic: autoDetected.topic, week: autoDetected.week };
+    }
+
+    for (let b = 4; b >= 1; b--) {
+      for (let w = 4; w >= 1; w--) {
+        if (hasScopeContent(b, w)) {
+          return { topic: b, week: w };
+        }
+      }
+    }
+    return { topic: autoDetected.topic, week: autoDetected.week };
+  }, [autoDetected.topic, autoDetected.week]);
+
   // Class selection (KG1A, KG1B, KG1C, KG1D, KG1E)
   const [currentClass, setCurrentClass] = useState<ClassId>(() => {
     const profile = getActiveUserProfile();
-    if (profile?.classId) return profile.classId;
+    if (profile?.classId) return normalizeClassId(profile.classId);
     const saved = appStorage.getItem(STORAGE_KEYS.CLASS);
-    return saved && (saved.startsWith('KG1') || saved.startsWith('G2') || ['A','B','C','D','E','2A','2B','2C','2D','2E'].includes(saved)) ? saved : 'KG1A';
+    return saved ? normalizeClassId(saved) : 'KG1A';
   });
 
-  // Current Topic (1, 2, 3, 4) - Automatically defaults to today's academic topic
-  const [currentBlock, setCurrentBlock] = useState<number>(() => {
-    const saved = appStorage.getItem('nile_planner_block');
-    if (saved && !isNaN(Number(saved))) return Number(saved);
-    return autoDetected.topic;
-  });
+  // Current Topic (1, 2, 3, 4)
+  const [currentBlock, setCurrentBlock] = useState<number>(() => initialTopicWeek.topic);
 
-  // Current Week (1, 2, 3, 4) - Automatically defaults to today's academic week
-  const [currentWeek, setCurrentWeek] = useState<number>(() => {
-    const saved = appStorage.getItem(STORAGE_KEYS.WEEK);
-    if (saved && !isNaN(Number(saved))) return Number(saved);
-    return autoDetected.week;
-  });
+  // Current Week (1, 2, 3, 4)
+  const [currentWeek, setCurrentWeek] = useState<number>(() => initialTopicWeek.week);
 
   // Selected Day (Sunday, Monday, Tuesday, Wednesday, Thursday) - Automatically defaults to today's real day!
   const [selectedDay, setSelectedDay] = useState<SchoolDay>(() => {
@@ -282,20 +306,13 @@ export default function App() {
     }
   }, [isAdminEditMode]);
 
-  // Persistence & Sync effects for class, week, day
+  // Persistence & Sync effects for class & day
   useEffect(() => {
-    appStorage.setItem(STORAGE_KEYS.CLASS, currentClass);
+    appStorage.setItem(STORAGE_KEYS.CLASS, normalizeClassId(currentClass));
     if (isSupabaseConfigured) {
-      savePlannerSetting('current_class', currentClass).catch(() => {});
+      savePlannerSetting('current_class', normalizeClassId(currentClass)).catch(() => {});
     }
   }, [currentClass]);
-
-  useEffect(() => {
-    appStorage.setItem(STORAGE_KEYS.WEEK, String(currentWeek));
-    if (isSupabaseConfigured) {
-      savePlannerSetting('current_week', String(currentWeek)).catch(() => {});
-    }
-  }, [currentWeek]);
 
   useEffect(() => {
     appStorage.setItem(STORAGE_KEYS.DAY, selectedDay);
@@ -507,11 +524,14 @@ export default function App() {
 
   // Handle switching user profile (Student vs Guest)
   const handleSelectProfile = async (newProfile: UserProfile) => {
-    setUserProfile(newProfile);
-    setActiveUserProfile(newProfile);
+    const normalizedProfile: UserProfile = newProfile.classId
+      ? { ...newProfile, classId: normalizeClassId(newProfile.classId) }
+      : newProfile;
+    setUserProfile(normalizedProfile);
+    setActiveUserProfile(normalizedProfile);
 
-    if (newProfile.classId && newProfile.classId !== currentClass) {
-      setCurrentClass(newProfile.classId);
+    if (normalizedProfile.classId && normalizedProfile.classId !== currentClass) {
+      setCurrentClass(normalizedProfile.classId);
     }
 
     if (newProfile.mode === 'student' && newProfile.studentName) {
@@ -957,16 +977,18 @@ export default function App() {
       <Navbar
         currentClass={currentClass}
         onSelectClass={(c) => {
-          setCurrentClass(c);
-          appStorage.setItem(STORAGE_KEYS.CLASS, c);
+          const norm = normalizeClassId(c);
+          setCurrentClass(norm);
+          appStorage.setItem(STORAGE_KEYS.CLASS, norm);
           if (isSupabaseConfigured) {
-            savePlannerSetting('current_class', c).catch(() => {});
+            savePlannerSetting('current_class', norm).catch(() => {});
           }
         }}
         currentBlock={currentBlock}
         onSelectBlock={(b) => {
           setCurrentBlock(b);
           appStorage.setItem('nile_planner_block', String(b));
+          appStorage.setItem('nile_planner_manual_scope_v1', JSON.stringify({ block: b, week: currentWeek }));
           if (isSupabaseConfigured) {
             savePlannerSetting('current_block', String(b)).catch(() => {});
           }
@@ -976,6 +998,7 @@ export default function App() {
         onSelectWeek={(w) => {
           setCurrentWeek(w);
           appStorage.setItem(STORAGE_KEYS.WEEK, String(w));
+          appStorage.setItem('nile_planner_manual_scope_v1', JSON.stringify({ block: currentBlock, week: w }));
           if (isSupabaseConfigured) {
             savePlannerSetting('current_week', String(w)).catch(() => {});
           }
@@ -1090,6 +1113,8 @@ export default function App() {
           selectedDay={selectedDay}
           classworkList={classworkList}
           homeworkList={homeworkList}
+          currentBlock={currentBlock}
+          currentWeek={currentWeek}
         />
       </main>
 

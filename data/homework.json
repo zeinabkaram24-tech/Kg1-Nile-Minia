@@ -11109,5 +11109,257 @@
       }
     ],
     "created_at": "2026-11-14T12:08:19.724094+00:00"
+  },
+  {
+    "id": "hw-b3-w3-ara-sun",
+    "class_id": "ALL",
+    "assigned_day": "Sunday",
+    "due_day": "Monday",
+    "subject": "Arabic",
+    "task": "حل ورقة عمل صفحة 12 + الاستماع لفيديو حرف الراء 📝",
+    "details": "حل ورقة عمل صفحة 12، وضرورة استماع الطفل لرابط الفيديو المرسل لتنمية مهارة الاستماع لدى الطفل.",
+    "pages": "ورقة عمل ص 12",
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 3,
+    "is_link_task": false,
+    "link_url": "https://youtu.be/gwRYHj_AMzc?si=eIWhvugoTK6uW_jE",
+    "link_title": "فيديو حرف الراء للواجب المنزلي 🎥",
+    "links": [
+      {
+        "title": "فيديو حرف الراء للواجب المنزلي 🎥",
+        "url": "https://youtu.be/gwRYHj_AMzc?si=eIWhvugoTK6uW_jE"
+      }
+    ]
+  },
+  {
+    "id": "hw-b3-w3-ara-mon",
+    "class_id": "ALL",
+    "assigned_day": "Monday",
+    "due_day": "Tuesday",
+    "subject": "Arabic",
+    "task": "حل ورقة عمل صفحة 13 + الاستماع لفيديو كتابة وأصوات حرف الراء 📝",
+    "details": "حل ورقة عمل صفحة 13، ومتابعة الاستماع لرابط الفيديو المرسل لتنمية مهارة الاستماع لدى الطفل.",
+    "pages": "ورقة عمل ص 13",
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 3,
+    "is_link_task": false,
+    "link_url": "https://youtu.be/2yDh0O-YBfA?si=no5gS8amucuzSoxp",
+    "link_title": "فيديو كتابة وأصوات حرف الراء 🎥",
+    "links": [
+      {
+        "title": "فيديو كتابة وأصوات حرف الراء 🎥",
+        "url": "https://youtu.be/2yDh0O-YBfA?si=no5gS8amucuzSoxp"
+      }
+    ]
+  },
+  {
+    "id": "hw-b3-w3-ara-tue",
+    "class_id": "ALL",
+    "assigned_day": "Tuesday",
+    "due_day": "Wednesday",
+    "subject": "Arabic",
+    "task": "مراجعة الحروف من ( أ : ر ) والاستماع لفيديو المراجعة 📝",
+    "details": "ضرورة استماع الطفل لرابط الفيديو المرسل لمراجعة الحروف من ( أ : ر ) وتنمية مهارة الاستماع.",
+    "pages": null,
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 3,
+    "is_link_task": false,
+    "link_url": "https://youtu.be/LyzupN62MGA?si=sU2guPLOEJafQPG-",
+    "link_title": "فيديو مراجعة الحروف من ( أ : ر ) 🎥",
+    "links": [
+      {
+        "title": "فيديو مراجعة الحروف من ( أ : ر ) 🎥",
+        "url": "https://youtu.be/LyzupN62MGA?si=sU2guPLOEJafQPG-"
+      }
+    ]
+  },
+  {
+    "id": "hw-b3-w3-ara-wed",
+    "class_id": "ALL",
+    "assigned_day": "Wednesday",
+    "due_day": "Thursday",
+    "subject": "Arabic",
+    "task": "مراجعة الأرقام ( 1 : 5 ) والاستماع لفيديو الأرقام 📝",
+    "details": "ضرورة استماع الطفل لرابط الفيديو المرسل لمراجعة الأرقام ( 1 : 5 ) وتنمية مهارة الاستماع.",
+    "pages": null,
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 3,
+    "is_link_task": false,
+    "link_url": "https://youtu.be/o43ZteVMQHQ?si=N6NV4RnDP_rLCkWD",
+    "link_title": "فيديو مراجعة الأرقام ( 1 : 5 ) 🔢",
+    "links": [
+      {
+        "title": "فيديو مراجعة الأرقام ( 1 : 5 ) 🔢",
+        "url": "https://youtu.be/o43ZteVMQHQ?si=N6NV4RnDP_rLCkWD"
+      }
+    ]
+  },
+  {
+    "id": "hw-b3-w3-ara-thu",
+    "class_id": "ALL",
+    "assigned_day": "Thursday",
+    "due_day": "Sunday",
+    "subject": "Arabic",
+    "task": "الاستماع لفيديو التحدث عن الشمس والقمر + طباعة أوراق العمل المنزلية وعملها بالمنزل وإعادة إرسالها للمدرسة يوم الأحد من الأسبوع التالي 📝",
+    "details": "ملاحظات لولي الأمر:\n- ضرورة استماع الطفل لروابط الفيديوهات المرسلة لتنمية مهارة الاستماع لدى الطفل.\n- طباعة أوراق العمل المنزلية وعملها بالمنزل وإعادة إرسالها للمدرسة يوم الأحد من الأسبوع التالي.",
+    "pages": null,
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 3,
+    "is_link_task": false,
+    "link_url": "https://youtu.be/0FMQK2rrqQE?si=EzXbioCr3MMGGpWI",
+    "link_title": "فيديو الشمس والقمر للواجب المنزلي ☀️🌙",
+    "links": [
+      {
+        "title": "فيديو الشمس والقمر للواجب المنزلي ☀️🌙",
+        "url": "https://youtu.be/0FMQK2rrqQE?si=EzXbioCr3MMGGpWI"
+      }
+    ]
+  },
+  {
+    "id": "hw-b3-w3-eng-sun",
+    "class_id": "ALL",
+    "assigned_day": "Sunday",
+    "due_day": "Monday",
+    "subject": "English",
+    "task": "Homework sheets pages (11, 14, 19, 20, 21, 22, 24) + Jolly phonics activity book (2) /h/ sound 📝",
+    "details": "Homework sheets pages (11, 14, 19, 20, 21, 22, 24)\nJolly phonics activity book (2) /h/ sound",
+    "pages": "Pages 11, 14, 19, 20, 21, 22, 24",
+    "completed": false,
+    "priority": "normal",
+    "block": 3,
+    "week": 3,
+    "is_link_task": false,
+    "link_url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc",
+    "link_title": "Jolly phonics song 🎵",
+    "links": [
+      {
+        "title": "Jolly phonics song 🎵",
+        "url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc"
+      },
+      {
+        "title": "Story's video 📖",
+        "url": "https://www.youtube.com/watch?v=rpyR6hJPxiw"
+      }
+    ]
+  },
+  {
+    "id": "hw-b3-w4-ara-sun",
+    "classId": "ALL",
+    "assignedDay": "Sunday",
+    "dueDay": "Monday",
+    "subject": "Arabic",
+    "task": "الاستماع لفيديو مراجعة الحروف من ( أ : ر ) 📝",
+    "details": "ضرورة استماع الطفل لرابط الفيديو المرسل لمراجعة الحروف من ( أ : ر ) وتنمية مهارة الاستماع لدى الطفل.",
+    "block": 3,
+    "week": 4,
+    "completed": false,
+    "priority": "normal",
+    "isLinkTask": true,
+    "linkUrl": "https://youtu.be/_ZUxN0DWhkA?si=_p7XJRN3LCIwyT7a",
+    "linkTitle": "فيديو مراجعة الحروف للواجب المنزلي 🎥",
+    "links": [
+      {
+        "title": "فيديو مراجعة الحروف للواجب المنزلي 🎥",
+        "url": "https://youtu.be/_ZUxN0DWhkA?si=_p7XJRN3LCIwyT7a"
+      }
+    ]
+  },
+  {
+    "id": "hw-b3-w4-ara-mon",
+    "classId": "ALL",
+    "assignedDay": "Monday",
+    "dueDay": "Tuesday",
+    "subject": "Arabic",
+    "task": "الاستماع لفيديو مراجعة الأرقام ( 1 : 5 ) 📝",
+    "details": "ضرورة استماع الطفل لرابط الفيديو المرسل لمراجعة الأرقام ( 1 : 5 ) وتنمية مهارة الاستماع لدى الطفل.",
+    "block": 3,
+    "week": 4,
+    "completed": false,
+    "priority": "normal",
+    "isLinkTask": true,
+    "linkUrl": "https://youtu.be/o43ZteVMQHQ?si=qpnuoloyiLixJayt",
+    "linkTitle": "فيديو مراجعة الأرقام ( 1 : 5 ) للواجب المنزلي 🔢",
+    "links": [
+      {
+        "title": "فيديو مراجعة الأرقام ( 1 : 5 ) للواجب المنزلي 🔢",
+        "url": "https://youtu.be/o43ZteVMQHQ?si=qpnuoloyiLixJayt"
+      }
+    ]
+  },
+  {
+    "id": "hw-b3-w4-ara-tue",
+    "classId": "ALL",
+    "assignedDay": "Tuesday",
+    "dueDay": "Wednesday",
+    "subject": "Arabic",
+    "task": "حل ورقة العمل صفحة 16 + الاستماع لفيديو الشمس والقمر والنهار والليل 📝",
+    "details": "حل ورقة العمل صفحة 16، وضرورة استماع الطفل لرابط الفيديو المرسل لتنمية مهارة الاستماع لدى الطفل.",
+    "pages": "ورقة عمل ص 16",
+    "block": 3,
+    "week": 4,
+    "completed": false,
+    "priority": "normal",
+    "linkUrl": "https://youtu.be/twu3srJrzZ4?si=e-D2BN2Uw7aSbhOR",
+    "linkTitle": "فيديو الشمس والقمر والنهار والليل للواجب المنزلي 🎥",
+    "links": [
+      {
+        "title": "فيديو الشمس والقمر والنهار والليل للواجب المنزلي 🎥",
+        "url": "https://youtu.be/twu3srJrzZ4?si=e-D2BN2Uw7aSbhOR"
+      }
+    ]
+  },
+  {
+    "id": "hw-b3-w4-ara-wed",
+    "classId": "ALL",
+    "assignedDay": "Wednesday",
+    "dueDay": "Thursday",
+    "subject": "Arabic",
+    "task": "حل ورقة العمل صفحة 14 + الاستماع لفيديو حرف الزاي 📝",
+    "details": "حل ورقة العمل صفحة 14، وضرورة استماع الطفل لرابط الفيديو المرسل لتنمية مهارة الاستماع لدى الطفل.",
+    "pages": "ورقة عمل ص 14",
+    "block": 3,
+    "week": 4,
+    "completed": false,
+    "priority": "normal",
+    "linkUrl": "https://youtu.be/LaRf2ZEZPRE?si=ZNDAaYB4KInBMZqY",
+    "linkTitle": "فيديو حرف الزاي للواجب المنزلي 🎥",
+    "links": [
+      {
+        "title": "فيديو حرف الزاي للواجب المنزلي 🎥",
+        "url": "https://youtu.be/LaRf2ZEZPRE?si=ZNDAaYB4KInBMZqY"
+      }
+    ]
+  },
+  {
+    "id": "hw-b3-w4-ara-thu",
+    "classId": "ALL",
+    "assignedDay": "Thursday",
+    "dueDay": "Sunday",
+    "subject": "Arabic",
+    "task": "حل ورقة العمل صفحة 15 + الاستماع لفيديو كتابة وأصوات حرف الزاي + إعادة إرسال أوراق العمل يوم الأحد 📝",
+    "details": "حل ورقة العمل صفحة 15.\nملاحظات لولي الأمر:\n- ضرورة استماع الطفل لروابط الفيديوهات المرسلة لتنمية مهارة الاستماع لدى الطفل.\n- طباعة أوراق العمل المنزلية وعملها بالمنزل وإعادة إرسالها للمدرسة يوم الأحد من الأسبوع التالي.",
+    "pages": "ورقة عمل ص 15",
+    "block": 3,
+    "week": 4,
+    "completed": false,
+    "priority": "normal",
+    "linkUrl": "https://youtu.be/2CerDEdpWMo?si=4nG8K9CjTAKaKPdx",
+    "linkTitle": "فيديو حرف الزاي للواجب المنزلي 🎥",
+    "links": [
+      {
+        "title": "فيديو حرف الزاي للواجب المنزلي 🎥",
+        "url": "https://youtu.be/2CerDEdpWMo?si=4nG8K9CjTAKaKPdx"
+      }
+    ]
   }
 ]

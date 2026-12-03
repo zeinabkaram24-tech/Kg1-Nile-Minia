@@ -6,6 +6,7 @@ import {
   NEXT_SCHOOL_DAY,
   SUBJECT_METADATA,
   hasClassTimetable,
+  normalizeClassId,
 } from '../data/timetables';
 import { SPECIAL_TEACHER_NOTES } from '../data/defaultWeeklyPlan';
 import { WEEK2_SPECIAL_NOTES } from '../data/week2Plan';
@@ -48,11 +49,23 @@ export const TomorrowView: React.FC<TomorrowViewProps> = ({
   onEditTomorrowNote,
   onDeleteTomorrowNote,
 }) => {
+  const [, setTimetableVersion] = useState(0);
+
+  useEffect(() => {
+    const onTimetableUpdated = () => setTimetableVersion((v) => v + 1);
+    if (typeof window !== 'undefined') {
+      window.addEventListener('timetableUpdated', onTimetableUpdated);
+      return () => window.removeEventListener('timetableUpdated', onTimetableUpdated);
+    }
+  }, []);
+
+  const normalizedClass = normalizeClassId(currentClass);
+
   // Tomorrow's target day based on the active selected day
   const tomorrowDay: SchoolDay = NEXT_SCHOOL_DAY[selectedDay] || 'Sunday';
 
   // Tomorrow's timetable periods (the 8 periods)
-  const targetPeriods: PeriodSlot[] = CLASS_TIMETABLES?.[currentClass]?.[tomorrowDay] || [];
+  const targetPeriods: PeriodSlot[] = CLASS_TIMETABLES?.[normalizedClass]?.[tomorrowDay] || [];
 
   // Helper to determine whether an item is a Quiz or Test
   const isQuizOrTest = (n: TomorrowSpecialNote) => {
@@ -634,14 +647,14 @@ export const TomorrowView: React.FC<TomorrowViewProps> = ({
     });
   }, [mergedNotes, currentBlock, currentWeek]);
 
-  if (!hasClassTimetable(currentClass) && !isAdminEditMode) {
+  if (!hasClassTimetable(normalizedClass) && !isAdminEditMode) {
     return (
       <div className="bg-white rounded-2xl border border-slate-200 p-8 sm:p-12 text-center shadow-xs space-y-3">
         <div className="w-14 h-14 rounded-2xl bg-amber-50 text-amber-500 flex items-center justify-center mx-auto mb-2 border border-amber-100">
           <Sparkles className="w-7 h-7" />
         </div>
         <h3 className="text-base sm:text-lg font-black text-slate-800">
-          لم يتم إدخال جدول الحصص لفصل {currentClass} بعد
+          لم يتم إدخال جدول الحصص لفصل {normalizedClass} بعد
         </h3>
         <p className="text-xs sm:text-sm text-slate-500 max-w-md mx-auto leading-relaxed">
           هذا الفصل فارغ حالياً ولم يتم رفع أو اعتماد جدول الحصص الخاص به. سيتم تفعيل تحضيرات وتنبيهات الغد تلقائياً بمجرد إدخال الجدول.

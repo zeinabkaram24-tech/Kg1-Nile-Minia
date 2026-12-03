@@ -1,4 +1,5 @@
 import { ClassId, UserMode, UserProfile } from '../types';
+import { normalizeClassId } from '../data/timetables';
 import {
   saveStudentProgressToDb,
   fetchStudentProgressFromDb,
@@ -63,7 +64,11 @@ export function getActiveUserProfile(): UserProfile | null {
   try {
     const raw = getStorageItem(PROFILE_KEY);
     if (raw) {
-      return JSON.parse(raw);
+      const parsed = JSON.parse(raw) as UserProfile;
+      if (parsed && parsed.classId) {
+        parsed.classId = normalizeClassId(parsed.classId);
+      }
+      return parsed;
     }
   } catch (e) {
     console.error('Error reading user profile', e);
@@ -77,9 +82,12 @@ export function setActiveUserProfile(profile: UserProfile | null): void {
     if (!profile) {
       removeStorageItem(PROFILE_KEY);
     } else {
-      setStorageItem(PROFILE_KEY, JSON.stringify(profile));
-      if (profile.mode === 'student' && profile.studentName) {
-        addKnownStudent(profile.studentName, profile.classId);
+      const normalized = profile.classId
+        ? { ...profile, classId: normalizeClassId(profile.classId) }
+        : profile;
+      setStorageItem(PROFILE_KEY, JSON.stringify(normalized));
+      if (normalized.mode === 'student' && normalized.studentName) {
+        addKnownStudent(normalized.studentName, normalized.classId);
       }
     }
   } catch (e) {

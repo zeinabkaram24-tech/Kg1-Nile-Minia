@@ -6,6 +6,7 @@ import {
   SUBJECT_METADATA,
   SCHOOL_NAME,
   SCHOOL_BRANCH,
+  normalizeClassId,
 } from '../data/timetables';
 import { SPECIAL_TEACHER_NOTES } from '../data/defaultWeeklyPlan';
 import { WEEK2_SPECIAL_NOTES } from '../data/week2Plan';
@@ -28,13 +29,17 @@ export const PrintSheet: React.FC<PrintSheetProps> = ({
   currentBlock = 1,
   currentWeek = 2,
 }) => {
+  const normalizedClass = normalizeClassId(currentClass);
   const tomorrowDay = NEXT_SCHOOL_DAY[selectedDay] || 'Sunday';
-  const tomorrowPeriods = CLASS_TIMETABLES?.[currentClass]?.[tomorrowDay] || [];
-  const todayPeriods = CLASS_TIMETABLES?.[currentClass]?.[selectedDay] || [];
+  const tomorrowPeriods = CLASS_TIMETABLES?.[normalizedClass]?.[tomorrowDay] || [];
+  const todayPeriods = CLASS_TIMETABLES?.[normalizedClass]?.[selectedDay] || [];
+
+  const isClassMatch = (itemClass: any) =>
+    !itemClass || itemClass === 'ALL' || itemClass === 'all' || normalizeClassId(String(itemClass)) === normalizedClass;
 
   const dayClasswork = classworkList.filter(
     (c) =>
-      c.classId === currentClass &&
+      isClassMatch(c.classId) &&
       c.day === selectedDay &&
       (c.block || 1) === currentBlock &&
       (c.week || 1) === currentWeek
@@ -42,7 +47,7 @@ export const PrintSheet: React.FC<PrintSheetProps> = ({
 
   const dueTomorrowHomework = homeworkList.filter(
     (h) =>
-      h.classId === currentClass &&
+      isClassMatch(h.classId) &&
       h.dueDay === tomorrowDay &&
       (h.block || 1) === currentBlock &&
       (h.week || 1) === currentWeek

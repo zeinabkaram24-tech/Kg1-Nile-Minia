@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   CheckCircle2,
   Circle,
@@ -11,7 +11,7 @@ import {
   Volume2,
 } from 'lucide-react';
 import { ClassId, SchoolDay, HomeworkEntry, ClassworkEntry } from '../types';
-import { SUBJECT_METADATA, hasClassTimetable } from '../data/timetables';
+import { SUBJECT_METADATA, hasClassTimetable, normalizeClassId } from '../data/timetables';
 import { SubjectIcon } from './SubjectIcon';
 import { triggerDoneCelebration } from '../utils/celebrate';
 import { getSubjectTheme } from '../data/subjectThemes';
@@ -90,15 +90,27 @@ export const HomeworkView: React.FC<HomeworkViewProps> = ({
   onEditHomework,
   onDeleteHomework,
 }) => {
+  const [, setTimetableVersion] = useState(0);
+
+  useEffect(() => {
+    const onTimetableUpdated = () => setTimetableVersion((v) => v + 1);
+    if (typeof window !== 'undefined') {
+      window.addEventListener('timetableUpdated', onTimetableUpdated);
+      return () => window.removeEventListener('timetableUpdated', onTimetableUpdated);
+    }
+  }, []);
+
+  const normalizedClass = normalizeClassId(currentClass);
+
   // If this class has no timetable entered yet, keep homework completely empty
-  if (!hasClassTimetable(currentClass) && !isAdminEditMode) {
+  if (!hasClassTimetable(normalizedClass) && !isAdminEditMode) {
     return (
       <div className="bg-white rounded-2xl border border-slate-200 p-8 sm:p-12 text-center shadow-xs space-y-3">
         <div className="w-14 h-14 rounded-2xl bg-amber-50 text-amber-500 flex items-center justify-center mx-auto mb-2 border border-amber-100">
           <BookOpen className="w-7 h-7" />
         </div>
         <h3 className="text-base sm:text-lg font-black text-slate-800">
-          لم يتم إدخال جدول الحصص لفصل {currentClass} بعد
+          لم يتم إدخال جدول الحصص لفصل {normalizedClass} بعد
         </h3>
         <p className="text-xs sm:text-sm text-slate-500 max-w-md mx-auto leading-relaxed">
           هذا الفصل فارغ حالياً ولم يتم رفع أو اعتماد جدول الحصص الخاص به. سيتم توزيع وعرض الواجبات تلقائياً بمجرد إدخال الجدول.
@@ -110,10 +122,8 @@ export const HomeworkView: React.FC<HomeworkViewProps> = ({
   // Helper to check class match
   const isClassMatch = (itemClass: any) => {
     if (!itemClass || itemClass === 'ALL' || itemClass === 'all') return true;
-    if (itemClass === currentClass) return true;
-    const cleanItem = String(itemClass).replace(/^KG1/i, '').toUpperCase();
-    const cleanCurrent = String(currentClass).replace(/^KG1/i, '').toUpperCase();
-    return cleanItem === cleanCurrent;
+    if (itemClass === normalizedClass || itemClass === currentClass) return true;
+    return normalizeClassId(String(itemClass)) === normalizedClass;
   };
 
   // Check if this Block and Week has ANY homework entered for current class

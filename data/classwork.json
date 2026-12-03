@@ -10098,23 +10098,6 @@
     "created_at": "2026-10-01T22:00:34.681482+00:00"
   },
   {
-    "id": "cw-b3-w3-ara-thu",
-    "class_id": "ALL",
-    "day": "Thursday",
-    "period": 1,
-    "subject": "Arabic",
-    "title": "التحدث عن الشمس والقمر",
-    "details": "التحدث عن الشمس والقمر مع مصادر التعلم المرئية.",
-    "pages": null,
-    "completed": false,
-    "block": 3,
-    "week": 3,
-    "link_url": "https://youtu.be/LD_STBgFuPk?si=Na1lE3BMFdJiNZSP",
-    "link_title": "فيديو التحدث عن الشمس والقمر ☀️🌙",
-    "links": [],
-    "created_at": "2026-11-21T11:24:48.597834+00:00"
-  },
-  {
     "id": "cw-b1-w5-G2B-Wednesday-p8-social",
     "class_id": "G2B",
     "day": "Wednesday",
@@ -10846,23 +10829,6 @@
     "created_at": "2026-09-25T20:28:39.189596+00:00"
   },
   {
-    "id": "cw-b3-w3-ara-sun",
-    "class_id": "ALL",
-    "day": "Sunday",
-    "period": 4,
-    "subject": "Arabic",
-    "title": "أن يميز الطفل حرف الراء - أن يربط بين الحرف والصورة",
-    "details": "1- أن يميز الطفل حرف الراء.\n2- أن يربط بين الحرف والصورة.\n3- حل ورقة عمل صفحة 11.",
-    "pages": "ورقة عمل ص 11",
-    "completed": false,
-    "block": 3,
-    "week": 3,
-    "link_url": "https://youtu.be/apYtS2arnvc?si=KAGpR_qIXdchNy29",
-    "link_title": "فيديو حرف الراء والربط بين الحرف والصورة 🎬",
-    "links": [],
-    "created_at": "2026-11-21T11:24:48.597834+00:00"
-  },
-  {
     "id": "cw-w2-g2a-thu-8-sci",
     "class_id": "G2A",
     "day": "Thursday",
@@ -11456,23 +11422,6 @@
     "link_title": "شيت درس أفراد العائلة - Les membres de la famille 📄",
     "links": [],
     "created_at": "2026-09-26T21:25:00.006127+00:00"
-  },
-  {
-    "id": "cw-b3-w3-ara-tue",
-    "class_id": "ALL",
-    "day": "Tuesday",
-    "period": 1,
-    "subject": "Arabic",
-    "title": "مراجعة على الحروف من ( أ : ر )",
-    "details": "مراجعة على الحروف من ( أ : ر ) مع مصادر التعلم المرئية.",
-    "pages": null,
-    "completed": false,
-    "block": 3,
-    "week": 3,
-    "link_url": "https://youtu.be/LyzupN62MGA?si=sU2guPLOEJafQPG-",
-    "link_title": "فيديو مراجعة الحروف من ( أ : ر ) - الجزء 1 🎬",
-    "links": [],
-    "created_at": "2026-11-21T11:24:48.597834+00:00"
   },
   {
     "id": "cw-g2b-sun-2",
@@ -13972,40 +13921,6 @@
     "link_title": "ألقاب وأفراد العائلة 👨‍👩‍👧‍👦",
     "links": [],
     "created_at": "2026-10-09T05:58:50.880694+00:00"
-  },
-  {
-    "id": "cw-b3-w3-ara-mon",
-    "class_id": "ALL",
-    "day": "Monday",
-    "period": 1,
-    "subject": "Arabic",
-    "title": "أن يكتب الطفل حرف الراء - أن يميز أصوات حرف الراء",
-    "details": "1- أن يكتب الطفل حرف الراء.\n2- أن يميز أصوات حرف الراء.\n3- حل ورقة عمل صفحة 12.",
-    "pages": "ورقة عمل ص 12",
-    "completed": false,
-    "block": 3,
-    "week": 3,
-    "link_url": "https://youtu.be/Lqgo5h0hO8U?si=E0CX6MgtPt6R-zLf",
-    "link_title": "فيديو كتابة وأصوات حرف الراء ✍️",
-    "links": [],
-    "created_at": "2026-11-21T11:24:48.597834+00:00"
-  },
-  {
-    "id": "cw-b3-w3-ara-wed",
-    "class_id": "ALL",
-    "day": "Wednesday",
-    "period": 5,
-    "subject": "Arabic",
-    "title": "مراجعة على الأرقام ( 1 : 5 )",
-    "details": "مراجعة على الأرقام ( 1 : 5 ) مع فيديو تعليمي.",
-    "pages": null,
-    "completed": false,
-    "block": 3,
-    "week": 3,
-    "link_url": "https://youtu.be/o43ZteVMQHQ?si=N6NV4RnDP_rLCkWD",
-    "link_title": "فيديو مراجعة الأرقام ( 1 : 5 ) 🔢",
-    "links": [],
-    "created_at": "2026-11-21T11:24:48.597834+00:00"
   },
   {
     "id": "cw-b1-w3-G2B-Thursday-p4-english",
@@ -16998,5 +16913,366 @@
     "link_title": null,
     "links": [],
     "created_at": "2026-09-26T21:25:00.065399+00:00"
+  },
+  {
+    "id": "cw-b3-w3-ara-sun",
+    "class_id": "ALL",
+    "day": "Sunday",
+    "period": 4,
+    "subject": "Arabic",
+    "title": "أن يميز الطفل حرف الراء - أن يربط بين الحرف والصورة",
+    "details": "1- أن يميز الطفل حرف الراء.\n2- أن يربط بين الحرف والصورة.\n3- حل ورقة عمل صفحة 11.",
+    "pages": "ورقة عمل ص 11",
+    "completed": false,
+    "block": 3,
+    "week": 3,
+    "link_url": "https://youtu.be/apYtS2arnvc?si=KAGpR_qIXdchNy29",
+    "link_title": "فيديو حرف الراء والربط بين الحرف والصورة 🎬",
+    "links": [
+      {
+        "title": "فيديو حرف الراء والربط بين الحرف والصورة 🎬",
+        "url": "https://youtu.be/apYtS2arnvc?si=KAGpR_qIXdchNy29"
+      }
+    ]
+  },
+  {
+    "id": "cw-b3-w3-ara-mon",
+    "class_id": "ALL",
+    "day": "Monday",
+    "period": 1,
+    "subject": "Arabic",
+    "title": "أن يكتب الطفل حرف الراء - أن يميز أصوات حرف الراء",
+    "details": "1- أن يكتب الطفل حرف الراء.\n2- أن يميز أصوات حرف الراء.\n3- حل ورقة عمل صفحة 12.",
+    "pages": "ورقة عمل ص 12",
+    "completed": false,
+    "block": 3,
+    "week": 3,
+    "link_url": "https://youtu.be/Lqgo5h0hO8U?si=E0CX6MgtPt6R-zLf",
+    "link_title": "فيديو كتابة وأصوات حرف الراء ✍️",
+    "links": [
+      {
+        "title": "فيديو كتابة وأصوات حرف الراء ✍️",
+        "url": "https://youtu.be/Lqgo5h0hO8U?si=E0CX6MgtPt6R-zLf"
+      }
+    ]
+  },
+  {
+    "id": "cw-b3-w3-ara-tue",
+    "class_id": "ALL",
+    "day": "Tuesday",
+    "period": 1,
+    "subject": "Arabic",
+    "title": "مراجعة على الحروف من ( أ : ر )",
+    "details": "مراجعة على الحروف من ( أ : ر ) مع مصادر التعلم المرئية.",
+    "pages": null,
+    "completed": false,
+    "block": 3,
+    "week": 3,
+    "link_url": "https://youtu.be/LyzupN62MGA?si=sU2guPLOEJafQPG-",
+    "link_title": "فيديو مراجعة الحروف من ( أ : ر ) - الجزء 1 🎬",
+    "links": [
+      {
+        "title": "فيديو مراجعة الحروف من ( أ : ر ) - الجزء 1 🎬",
+        "url": "https://youtu.be/LyzupN62MGA?si=sU2guPLOEJafQPG-"
+      },
+      {
+        "title": "فيديو مراجعة الحروف من ( أ : ر ) - الجزء 2 🎬",
+        "url": "https://youtu.be/NaYy5X3Wpeg?si=ZuArfl0KacL6KUKg"
+      }
+    ]
+  },
+  {
+    "id": "cw-b3-w3-ara-wed",
+    "class_id": "ALL",
+    "day": "Wednesday",
+    "period": 5,
+    "subject": "Arabic",
+    "title": "مراجعة على الأرقام ( 1 : 5 )",
+    "details": "مراجعة على الأرقام ( 1 : 5 ) مع فيديو تعليمي.",
+    "pages": null,
+    "completed": false,
+    "block": 3,
+    "week": 3,
+    "link_url": "https://youtu.be/o43ZteVMQHQ?si=N6NV4RnDP_rLCkWD",
+    "link_title": "فيديو مراجعة الأرقام ( 1 : 5 ) 🔢",
+    "links": [
+      {
+        "title": "فيديو مراجعة الأرقام ( 1 : 5 ) 🔢",
+        "url": "https://youtu.be/o43ZteVMQHQ?si=N6NV4RnDP_rLCkWD"
+      }
+    ]
+  },
+  {
+    "id": "cw-b3-w3-ara-thu",
+    "class_id": "ALL",
+    "day": "Thursday",
+    "period": 1,
+    "subject": "Arabic",
+    "title": "التحدث عن الشمس والقمر",
+    "details": "التحدث عن الشمس والقمر مع مصادر التعلم المرئية.",
+    "pages": null,
+    "completed": false,
+    "block": 3,
+    "week": 3,
+    "link_url": "https://youtu.be/LD_STBgFuPk?si=Na1lE3BMFdJiNZSP",
+    "link_title": "فيديو التحدث عن الشمس والقمر ☀️🌙",
+    "links": [
+      {
+        "title": "فيديو التحدث عن الشمس والقمر ☀️🌙",
+        "url": "https://youtu.be/LD_STBgFuPk?si=Na1lE3BMFdJiNZSP"
+      }
+    ]
+  },
+  {
+    "id": "cw-b3-w3-eng-sun",
+    "class_id": "ALL",
+    "day": "Sunday",
+    "period": 1,
+    "subject": "English",
+    "title": "Introduce /h/ sound • ‘How to Catch a Star’s story • Count backwards from 10-0",
+    "details": "1- Introduce /h/ sound\n2- ‘How to Catch a Star’s story\n3- Count backwards from 10-0",
+    "pages": null,
+    "completed": false,
+    "block": 3,
+    "week": 3,
+    "link_url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc",
+    "link_title": "Jolly phonics song 🎵",
+    "links": [
+      {
+        "title": "Jolly phonics song 🎵",
+        "url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc"
+      },
+      {
+        "title": "Story's video 📖",
+        "url": "https://www.youtube.com/watch?v=rpyR6hJPxiw"
+      }
+    ]
+  },
+  {
+    "id": "cw-b3-w3-eng-mon",
+    "class_id": "ALL",
+    "day": "Monday",
+    "period": 2,
+    "subject": "English",
+    "title": "Revise pre-taught numbers • Days of the week • Sheet • Introduce cylinder and make a rocket",
+    "details": "1- Revise pre-taught numbers\n2- Days of the week\n3- Sheet\n4- Introduce cylinder and make a rocket",
+    "pages": null,
+    "completed": false,
+    "block": 3,
+    "week": 3,
+    "link_url": "https://www.youtube.com/watch?v=q6FK1ztCjig",
+    "link_title": "Number guessing 🔢",
+    "links": [
+      {
+        "title": "Number guessing 🔢",
+        "url": "https://www.youtube.com/watch?v=q6FK1ztCjig"
+      },
+      {
+        "title": "Shapes' song 1 🔷",
+        "url": "https://www.youtube.com/watch?v=pfRuLS-Vnjs"
+      },
+      {
+        "title": "Shapes' song 2 🔷",
+        "url": "https://www.youtube.com/watch?v=OEbRDtCAFdU"
+      },
+      {
+        "title": "Numbers and counting song 1 🔢",
+        "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg"
+      },
+      {
+        "title": "Numbers and counting song 2 🔢",
+        "url": "https://www.youtube.com/watch?v=QyK4aqld7Qc"
+      },
+      {
+        "title": "Days of the week song 📅",
+        "url": "https://www.youtube.com/watch?v=loINl3Ln6Ck"
+      }
+    ]
+  },
+  {
+    "id": "cw-b3-w3-eng-tue",
+    "class_id": "ALL",
+    "day": "Tuesday",
+    "period": 2,
+    "subject": "English",
+    "title": "Sheet • Write and copy their names • Revise pre-taught sounds",
+    "details": "1- Sheet\n2- Write and copy their names\n3- Revise pre-taught sounds.",
+    "pages": null,
+    "completed": false,
+    "block": 3,
+    "week": 3,
+    "link_url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc",
+    "link_title": "Jolly phonics song 🎵",
+    "links": [
+      {
+        "title": "Jolly phonics song 🎵",
+        "url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc"
+      }
+    ]
+  },
+  {
+    "id": "cw-b3-w3-eng-wed",
+    "class_id": "ALL",
+    "day": "Wednesday",
+    "period": 1,
+    "subject": "English",
+    "title": "Write /d/ and /g/ sound • Sheet • Count backwards from 10 to 0",
+    "details": "1- Write /d/ and /g/ sound\n2- Sheet\n3- Count backwards from 10 to 0",
+    "pages": null,
+    "completed": false,
+    "block": 3,
+    "week": 3,
+    "link_url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc",
+    "link_title": "Jolly phonics song 🎵",
+    "links": [
+      {
+        "title": "Jolly phonics song 🎵",
+        "url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc"
+      },
+      {
+        "title": "Count forwards and backwards 🔢",
+        "url": "https://www.youtube.com/watch?v=mb5n2o-NWSQ"
+      }
+    ]
+  },
+  {
+    "id": "cw-b3-w3-eng-thu",
+    "class_id": "ALL",
+    "day": "Thursday",
+    "period": 2,
+    "subject": "English",
+    "title": "Carpet time • Copy letters and numbers at the writing table • Blending session",
+    "details": "1- Carpet time\n2- Copy letters and numbers at the writing table\n3- Blending session",
+    "pages": null,
+    "completed": false,
+    "block": 3,
+    "week": 3,
+    "link_url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc",
+    "link_title": "Jolly phonics song 🎵",
+    "links": [
+      {
+        "title": "Jolly phonics song 🎵",
+        "url": "https://www.youtube.com/watch?v=Nv28ddzc9Oc"
+      }
+    ]
+  },
+  {
+    "id": "cw-b3-w4-ara-sun",
+    "classId": "ALL",
+    "day": "Sunday",
+    "period": 4,
+    "subject": "Arabic",
+    "title": "مراجعة على الحروف من ( أ : ر )",
+    "details": "مراجعة على الحروف من ( أ : ر ) مع مصادر التعلم المرئية.",
+    "block": 3,
+    "week": 4,
+    "completed": false,
+    "linkUrl": "https://youtu.be/tWXFrqMMHn0?si=HAKBXp0zTlBkzIkh",
+    "linkTitle": "فيديو مراجعة الحروف من ( أ : ر ) - الجزء 1 🎬",
+    "links": [
+      {
+        "title": "فيديو مراجعة الحروف من ( أ : ر ) - الجزء 1 🎬",
+        "url": "https://youtu.be/tWXFrqMMHn0?si=HAKBXp0zTlBkzIkh"
+      },
+      {
+        "title": "فيديو مراجعة الحروف من ( أ : ر ) - الجزء 2 🎬",
+        "url": "https://youtu.be/7iRTXkvDr5s?si=a6BWssr_sb3ttZ88"
+      }
+    ]
+  },
+  {
+    "id": "cw-b3-w4-ara-mon",
+    "classId": "ALL",
+    "day": "Monday",
+    "period": 1,
+    "subject": "Arabic",
+    "title": "مراجعة على الأرقام ( 1 : 5 )",
+    "details": "مراجعة على الأرقام ( 1 : 5 ) مع فيديو تعليمي.",
+    "block": 3,
+    "week": 4,
+    "completed": false,
+    "linkUrl": "https://youtu.be/a86YeJn31Sc?si=lPGpMzz1IHKgM_xP",
+    "linkTitle": "فيديو مراجعة الأرقام ( 1 : 5 ) 🔢",
+    "links": [
+      {
+        "title": "فيديو مراجعة الأرقام ( 1 : 5 ) 🔢",
+        "url": "https://youtu.be/a86YeJn31Sc?si=lPGpMzz1IHKgM_xP"
+      }
+    ]
+  },
+  {
+    "id": "cw-b3-w4-ara-tue",
+    "classId": "ALL",
+    "day": "Tuesday",
+    "period": 1,
+    "subject": "Arabic",
+    "title": "التحدث عن الشمس والقمر والنهار والليل",
+    "details": "1- التحدث عن الشمس والقمر والنهار والليل.\n2- حل ورقة العمل صفحة 15.",
+    "pages": "ورقة عمل ص 15",
+    "block": 3,
+    "week": 4,
+    "completed": false,
+    "linkUrl": "https://youtu.be/SUnWq6gavOo?si=SkpakwdsCcaLGVdq",
+    "linkTitle": "فيديو الشمس والقمر والنهار والليل - الجزء 1 ☀️🌙",
+    "links": [
+      {
+        "title": "فيديو الشمس والقمر والنهار والليل - الجزء 1 ☀️🌙",
+        "url": "https://youtu.be/SUnWq6gavOo?si=SkpakwdsCcaLGVdq"
+      },
+      {
+        "title": "فيديو الشمس والقمر والنهار والليل - الجزء 2 ☀️🌙",
+        "url": "https://youtu.be/WqzwrbzSqyY?si=YRU7YA4MKsJL5Y7M"
+      }
+    ]
+  },
+  {
+    "id": "cw-b3-w4-ara-wed",
+    "classId": "ALL",
+    "day": "Wednesday",
+    "period": 5,
+    "subject": "Arabic",
+    "title": "يميز الطفل حرف الزاي - أن يربط بين الحرف والصورة",
+    "details": "1- يميز الطفل حرف الزاي.\n2- أن يربط بين الحرف والصورة.\n3- حل ورقة العمل صفحة 13.",
+    "pages": "ورقة عمل ص 13",
+    "block": 3,
+    "week": 4,
+    "completed": false,
+    "linkUrl": "https://youtu.be/ijh5BExcxSk?si=-nIs7BCiHjgVjAYQ",
+    "linkTitle": "فيديو حرف الزاي والربط بين الحرف والصورة - الجزء 1 🎬",
+    "links": [
+      {
+        "title": "فيديو حرف الزاي والربط بين الحرف والصورة - الجزء 1 🎬",
+        "url": "https://youtu.be/ijh5BExcxSk?si=-nIs7BCiHjgVjAYQ"
+      },
+      {
+        "title": "فيديو حرف الزاي والربط بين الحرف والصورة - الجزء 2 🎬",
+        "url": "https://youtu.be/lPa2AfknULc?si=Fp988Q1zlUc-6Sv3"
+      }
+    ]
+  },
+  {
+    "id": "cw-b3-w4-ara-thu",
+    "classId": "ALL",
+    "day": "Thursday",
+    "period": 1,
+    "subject": "Arabic",
+    "title": "يكتب الطفل حرف الزاي - يميز أصوات حرف الزاي",
+    "details": "1- يكتب الطفل حرف الزاي.\n2- يميز أصوات حرف الزاي.\n3- حل ورقة العمل صفحة 14.",
+    "pages": "ورقة عمل ص 14",
+    "block": 3,
+    "week": 4,
+    "completed": false,
+    "linkUrl": "https://youtu.be/PDoV0mrK9bo?si=Whxlbzzoaa-qanwn",
+    "linkTitle": "فيديو كتابة وأصوات حرف الزاي - الجزء 1 ✍️",
+    "links": [
+      {
+        "title": "فيديو كتابة وأصوات حرف الزاي - الجزء 1 ✍️",
+        "url": "https://youtu.be/PDoV0mrK9bo?si=Whxlbzzoaa-qanwn"
+      },
+      {
+        "title": "فيديو كتابة وأصوات حرف الزاي - الجزء 2 🔊",
+        "url": "https://youtu.be/SCYVxK7EEko?si=1bFIoJm3QnAdbKUW"
+      }
+    ]
   }
 ]

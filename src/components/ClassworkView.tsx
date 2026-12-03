@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   CheckCircle2,
   Circle,
@@ -11,7 +11,7 @@ import {
   Calendar,
 } from 'lucide-react';
 import { ClassId, SchoolDay, ClassworkEntry, SubjectName } from '../types';
-import { CLASS_TIMETABLES, SUBJECT_METADATA, hasClassTimetable } from '../data/timetables';
+import { CLASS_TIMETABLES, SUBJECT_METADATA, hasClassTimetable, normalizeClassId } from '../data/timetables';
 import { SubjectIcon } from './SubjectIcon';
 import { triggerDoneCelebration } from '../utils/celebrate';
 import { getSubjectTheme } from '../data/subjectThemes';
@@ -43,15 +43,27 @@ export const ClassworkView: React.FC<ClassworkViewProps> = ({
   onDeleteClasswork,
   onAddClasswork,
 }) => {
+  const [, setTimetableVersion] = useState(0);
+
+  useEffect(() => {
+    const onTimetableUpdated = () => setTimetableVersion((v) => v + 1);
+    if (typeof window !== 'undefined') {
+      window.addEventListener('timetableUpdated', onTimetableUpdated);
+      return () => window.removeEventListener('timetableUpdated', onTimetableUpdated);
+    }
+  }, []);
+
+  const normalizedClass = normalizeClassId(currentClass);
+
   // If this class has no timetable entered yet, keep classwork completely empty
-  if (!hasClassTimetable(currentClass) && !isAdminEditMode) {
+  if (!hasClassTimetable(normalizedClass) && !isAdminEditMode) {
     return (
       <div className="bg-white rounded-2xl border border-slate-200 p-8 sm:p-12 text-center shadow-xs space-y-3">
         <div className="w-14 h-14 rounded-2xl bg-amber-50 text-amber-500 flex items-center justify-center mx-auto mb-2 border border-amber-100">
           <Calendar className="w-7 h-7" />
         </div>
         <h3 className="text-base sm:text-lg font-black text-slate-800">
-          لم يتم إدخال جدول الحصص لفصل {currentClass} بعد
+          لم يتم إدخال جدول الحصص لفصل {normalizedClass} بعد
         </h3>
         <p className="text-xs sm:text-sm text-slate-500 max-w-md mx-auto leading-relaxed">
           هذا الفصل فارغ حالياً ولم يتم رفع أو اعتماد جدول الحصص الخاص به. سيتم توزيع وعرض العمل الصفي والمقررات تلقائياً بمجرد إدخال الجدول.
@@ -60,16 +72,23 @@ export const ClassworkView: React.FC<ClassworkViewProps> = ({
     );
   }
 
+  // Helper to check class match
+  const isClassMatch = (itemClass: any) => {
+    if (!itemClass || itemClass === 'ALL' || itemClass === 'all') return true;
+    if (itemClass === normalizedClass || itemClass === currentClass) return true;
+    return normalizeClassId(String(itemClass)) === normalizedClass;
+  };
+
   // Check if current class has ANY weekly plan entered for this Block and Week
   let hasPlanForWeek = classworkList.some(
     (c) =>
-      (c.classId === currentClass || (c.classId as any) === 'ALL') &&
+      isClassMatch(c.classId) &&
       (c.block || 1) === currentBlock &&
       (c.week || 1) === currentWeek
   );
 
   // Filter to subjects with weekly plans (Arabic, English)
-  const rawTimetablePeriods = (CLASS_TIMETABLES?.[currentClass]?.[selectedDay] || []).filter(
+  const rawTimetablePeriods = (CLASS_TIMETABLES?.[normalizedClass]?.[selectedDay] || []).filter(
     (s) =>
       s.subject === 'Arabic' ||
       s.subject === 'English' ||
@@ -112,15 +131,6 @@ export const ClassworkView: React.FC<ClassworkViewProps> = ({
       });
     }
   }
-
-  // Helper to check class match
-  const isClassMatch = (itemClass: any) => {
-    if (!itemClass || itemClass === 'ALL' || itemClass === 'all') return true;
-    if (itemClass === currentClass) return true;
-    const cleanItem = String(itemClass).replace(/^KG1/i, '').toUpperCase();
-    const cleanCurrent = String(currentClass).replace(/^KG1/i, '').toUpperCase();
-    return cleanItem === cleanCurrent;
-  };
 
   // Helper to find valid classwork entry with actual educational content
   const getCwEntryForSlot = (slot: GroupedPeriodSlot): ClassworkEntry | undefined => {
@@ -417,7 +427,7 @@ export const ClassworkView: React.FC<ClassworkViewProps> = ({
                           )}
                         </div>
                         {stripTeacherNamesFromText(cwEntry.details) && (
-                          <p className="text-xs font-semibold text-slate-700 mt-1 leading-relaxed">
+                          <p className="text-xs font-semibold text-slate-700 mt-1 leading-relaxed whitespace-pre-line">
                             {stripTeacherNamesFromText(cwEntry.details)}
                           </p>
                         )}

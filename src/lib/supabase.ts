@@ -48,8 +48,9 @@ export function getActiveSupabaseConfig(): { url: string; key: string } {
     }
   }
   // Fall back to environment variable or central default if not saved locally
-  const url = (import.meta.env.VITE_SUPABASE_URL as string) || DEFAULT_SUPABASE_URL;
-  const key = (import.meta.env.VITE_SUPABASE_ANON_KEY as string) || DEFAULT_SUPABASE_ANON_KEY;
+  const metaEnv = typeof import.meta !== 'undefined' ? (import.meta as any).env : undefined;
+  const url = (metaEnv?.VITE_SUPABASE_URL as string) || DEFAULT_SUPABASE_URL;
+  const key = (metaEnv?.VITE_SUPABASE_ANON_KEY as string) || DEFAULT_SUPABASE_ANON_KEY;
   return {
     url: cleanSupabaseUrl(url),
     key: cleanSupabaseKey(key),
@@ -479,7 +480,7 @@ export async function fetchAllClasswork(): Promise<ClassworkEntry[]> {
   // 1. Fetch in parallel from both Central Server (/api/planner-data) and Supabase
   const serverPromise = (async (): Promise<ClassworkEntry[]> => {
     try {
-      const res = await withTimeout(fetch('/api/planner-data'), 3500, null as any);
+      const res = await withTimeout(fetch('/api/planner-data'), 6000, null as any);
       if (res && res.ok) {
         const srvData = await res.json();
         if (srvData && Array.isArray(srvData.classwork)) {
@@ -493,13 +494,31 @@ export async function fetchAllClasswork(): Promise<ClassworkEntry[]> {
   const supabasePromise = (async (): Promise<ClassworkEntry[]> => {
     if (!isSupabaseConfigured) return [];
     try {
-      const res = await withTimeout<any>(
-        supabase.from('classwork').select('*').order('period', { ascending: true }),
-        3500,
-        { data: null, error: { message: 'Supabase classwork query timeout' } }
-      );
-      if (!res.error && res.data && Array.isArray(res.data)) {
-        return (res.data as ClassworkRow[]).map(rowToClasswork);
+      const allRows: ClassworkRow[] = [];
+      const pageSize = 1000;
+      for (let page = 0; page < 10; page++) {
+        const from = page * pageSize;
+        const to = from + pageSize - 1;
+        const res = await withTimeout<any>(
+          supabase
+            .from('classwork')
+            .select('*')
+            .order('period', { ascending: true })
+            .order('id', { ascending: true })
+            .range(from, to),
+          8000,
+          { data: null, error: { message: 'Supabase classwork query timeout' } }
+        );
+        if (res.error || !Array.isArray(res.data)) {
+          break;
+        }
+        allRows.push(...(res.data as ClassworkRow[]));
+        if (res.data.length < pageSize) {
+          break;
+        }
+      }
+      if (allRows.length > 0) {
+        return allRows.map(rowToClasswork);
       }
     } catch (err) {
       console.warn('Network exception fetching classwork from Supabase:', err);
@@ -645,8 +664,8 @@ export async function getDeletedPlannerItemIds(): Promise<string[]> {
   } catch {}
 
   try {
-    const res = await fetch('/api/planner-data');
-    if (res.ok) {
+    const res = await withTimeout(fetch('/api/planner-data'), 5000, null as any);
+    if (res && res.ok) {
       const srvData = await res.json();
       if (Array.isArray(srvData.deletedPlannerItemIds)) {
         localList = Array.from(new Set([...localList, ...srvData.deletedPlannerItemIds]));
@@ -794,7 +813,7 @@ export async function fetchAllHomework(): Promise<HomeworkEntry[]> {
   // 1. Fetch in parallel from both Central Server (/api/planner-data) and Supabase
   const serverPromise = (async (): Promise<HomeworkEntry[]> => {
     try {
-      const res = await withTimeout(fetch('/api/planner-data'), 3500, null as any);
+      const res = await withTimeout(fetch('/api/planner-data'), 6000, null as any);
       if (res && res.ok) {
         const srvData = await res.json();
         if (srvData && Array.isArray(srvData.homework)) {
@@ -808,13 +827,31 @@ export async function fetchAllHomework(): Promise<HomeworkEntry[]> {
   const supabasePromise = (async (): Promise<HomeworkEntry[]> => {
     if (!isSupabaseConfigured) return [];
     try {
-      const res = await withTimeout<any>(
-        supabase.from('homework').select('*').order('created_at', { ascending: false }),
-        3500,
-        { data: null, error: { message: 'Supabase homework query timeout' } }
-      );
-      if (!res.error && res.data && Array.isArray(res.data)) {
-        return (res.data as HomeworkRow[]).map(rowToHomework);
+      const allRows: HomeworkRow[] = [];
+      const pageSize = 1000;
+      for (let page = 0; page < 10; page++) {
+        const from = page * pageSize;
+        const to = from + pageSize - 1;
+        const res = await withTimeout<any>(
+          supabase
+            .from('homework')
+            .select('*')
+            .order('created_at', { ascending: false })
+            .order('id', { ascending: true })
+            .range(from, to),
+          8000,
+          { data: null, error: { message: 'Supabase homework query timeout' } }
+        );
+        if (res.error || !Array.isArray(res.data)) {
+          break;
+        }
+        allRows.push(...(res.data as HomeworkRow[]));
+        if (res.data.length < pageSize) {
+          break;
+        }
+      }
+      if (allRows.length > 0) {
+        return allRows.map(rowToHomework);
       }
     } catch (err) {
       console.warn('Network exception fetching homework from Supabase:', err);
