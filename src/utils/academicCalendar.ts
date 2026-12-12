@@ -95,22 +95,22 @@ export function getAutoDetectedToday(customDate?: Date): AcademicDateInfo {
       week = 4; // 27/11 - 30/11 (starts Friday 27/11)
     }
   } else if (m === 12) {
-    if (d <= 3) {
+    if (d <= 10) {
       topic = 3;
-      week = 4; // 1/12 - 3/12 (ends Thursday 3/12)
-    } else if (d < 11) {
-      topic = 4;
-      week = 1; // 4/12 - 10/12 (starts Friday 4/12)
+      week = 4; // 6/12 - 10/12 (ends Thursday 10/12)
     } else if (d < 18) {
       topic = 4;
-      week = 2; // 11/12 - 17/12 (starts Friday 11/12)
+      week = 1; // 11/12 - 17/12 (starts Friday 11/12 for 13/12 - 17/12)
     } else if (d < 25) {
       topic = 4;
-      week = 3; // 18/12 - 24/12 (starts Friday 18/12)
+      week = 2; // 18/12 - 24/12 (starts Friday 18/12)
     } else {
       topic = 4;
-      week = 4; // 25/12 - 31/12 (starts Friday 25/12)
+      week = 3; // 25/12 - 31/12 (starts Friday 25/12)
     }
+  } else if (m === 1 && d <= 8) {
+    topic = 4;
+    week = 4; // 1/1 - 7/1
   } else {
     // Default fallback
     topic = 1;

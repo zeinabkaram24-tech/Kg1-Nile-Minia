@@ -17274,5 +17274,109 @@
         "url": "https://youtu.be/SCYVxK7EEko?si=1bFIoJm3QnAdbKUW"
       }
     ]
+  },
+  {
+    "id": "cw-b4-w1-ara-sun",
+    "classId": "ALL",
+    "day": "Sunday",
+    "period": 4,
+    "subject": "Arabic",
+    "title": "يميز حرف السين • يربط بين حرف السين والصور الخاصة به • يكتب حرف السين",
+    "details": "",
+    "pages": "ورقة عمل ص 1",
+    "block": 4,
+    "week": 1,
+    "completed": false,
+    "linkUrl": "https://www.youtube.com/watch?v=ESDHo_9ymMY&list=RDESDHo_9ymMY&start_radio=1",
+    "linkTitle": "فيديو حرف السين (مصادر للصف) 🎬",
+    "links": [
+      {
+        "title": "فيديو حرف السين (مصادر للصف) 🎬",
+        "url": "https://www.youtube.com/watch?v=ESDHo_9ymMY&list=RDESDHo_9ymMY&start_radio=1"
+      }
+    ]
+  },
+  {
+    "id": "cw-b4-w1-ara-mon",
+    "classId": "ALL",
+    "day": "Monday",
+    "period": 1,
+    "subject": "Arabic",
+    "title": "يتعرف على أصوات حرف السين • يربط بين الحرف والصور الخاصة به",
+    "details": "",
+    "pages": "ورقة عمل ص 2",
+    "block": 4,
+    "week": 1,
+    "completed": false,
+    "linkUrl": "https://www.youtube.com/watch?v=WY-T05ipdfw&list=RDWY-T05ipdfw&start_radio=1",
+    "linkTitle": "فيديو أصوات حرف السين (مصادر للصف) 🎬",
+    "links": [
+      {
+        "title": "فيديو أصوات حرف السين (مصادر للصف) 🎬",
+        "url": "https://www.youtube.com/watch?v=WY-T05ipdfw&list=RDWY-T05ipdfw&start_radio=1"
+      }
+    ]
+  },
+  {
+    "id": "cw-b4-w1-ara-tue",
+    "classId": "ALL",
+    "day": "Tuesday",
+    "period": 1,
+    "subject": "Arabic",
+    "title": "مراجعة شكل حرف السين وكتابته والكلمات الدالة عليه",
+    "details": "",
+    "block": 4,
+    "week": 1,
+    "completed": false,
+    "linkUrl": "https://www.youtube.com/watch?v=BXdvGD84-uQ&list=RDBXdvGD84-uQ&start_radio=1",
+    "linkTitle": "أغنية مراجعة حرف السين (مصادر للصف) 🎬",
+    "links": [
+      {
+        "title": "أغنية مراجعة حرف السين (مصادر للصف) 🎬",
+        "url": "https://www.youtube.com/watch?v=BXdvGD84-uQ&list=RDBXdvGD84-uQ&start_radio=1"
+      }
+    ]
+  },
+  {
+    "id": "cw-b4-w1-ara-wed",
+    "classId": "ALL",
+    "day": "Wednesday",
+    "period": 5,
+    "subject": "Arabic",
+    "title": "التعرف على رقم 6 ومدلوله",
+    "details": "",
+    "pages": "ورقة عمل ص 5",
+    "block": 4,
+    "week": 1,
+    "completed": false,
+    "linkUrl": "https://www.youtube.com/watch?v=vnTRhoSaVb0",
+    "linkTitle": "فيديو رقم 6 ومدلوله (مصادر للصف) 🔢",
+    "links": [
+      {
+        "title": "فيديو رقم 6 ومدلوله (مصادر للصف) 🔢",
+        "url": "https://www.youtube.com/watch?v=vnTRhoSaVb0"
+      }
+    ]
+  },
+  {
+    "id": "cw-b4-w1-ara-thu",
+    "classId": "ALL",
+    "day": "Thursday",
+    "period": 1,
+    "subject": "Arabic",
+    "title": "التعرف على فصول السنة الأربعة",
+    "details": "",
+    "pages": "ورق العمل ص 3 و 4",
+    "block": 4,
+    "week": 1,
+    "completed": false,
+    "linkUrl": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1",
+    "linkTitle": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
+    "links": [
+      {
+        "title": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
+        "url": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1"
+      }
+    ]
   }
 ]

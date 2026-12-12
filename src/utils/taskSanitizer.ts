@@ -34,3 +34,37 @@ export function sanitizeTaskEntry<T extends { title?: string; task?: string; det
     ...(typeof entry.task === 'string' ? { task: nextTask } : {}),
   };
 }
+
+function normalizeForDedup(text: string): string {
+  return text
+    .replace(/[0-9]+[-.)]\s*/g, ' ')
+    .replace(/[•·\-–—.,،:;!؟?\n\r\t]/g, ' ')
+    .replace(/ورقة\s*عمل/g, ' ')
+    .replace(/ورق\s*العمل/g, ' ')
+    .replace(/صفحة|ص/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+}
+
+export function isDetailsRedundant(title?: string, details?: string, pages?: string): boolean {
+  if (!details || !details.trim()) return true;
+  const cleanTitle = stripTeacherNamesFromText(title) || '';
+  const cleanDetails = stripTeacherNamesFromText(details) || '';
+  if (!cleanDetails.trim()) return true;
+
+  const normTitle = normalizeForDedup(cleanTitle);
+  const normDetails = normalizeForDedup(cleanDetails);
+  if (!normDetails) return true;
+  if (normTitle === normDetails || normTitle.includes(normDetails)) return true;
+
+  const lines = cleanDetails
+    .split(/\n+/)
+    .map((l) => normalizeForDedup(l))
+    .filter(Boolean);
+  const combinedHeader = `${normTitle} ${normalizeForDedup(pages || '')}`.trim();
+  if (lines.length > 0 && lines.every((line) => combinedHeader.includes(line))) {
+    return true;
+  }
+  return false;
+}

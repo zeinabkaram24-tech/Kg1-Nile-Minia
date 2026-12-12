@@ -11361,5 +11361,107 @@
         "url": "https://youtu.be/2CerDEdpWMo?si=4nG8K9CjTAKaKPdx"
       }
     ]
+  },
+  {
+    "id": "hw-b4-w1-ara-sun",
+    "classId": "ALL",
+    "assignedDay": "Sunday",
+    "dueDay": "Monday",
+    "subject": "Arabic",
+    "task": "حل ورقة عمل صفحة 1 + الاستماع لفيديو حرف السين 📝",
+    "details": "",
+    "pages": "ورقة عمل ص 1",
+    "block": 4,
+    "week": 1,
+    "completed": false,
+    "priority": "normal",
+    "linkUrl": "https://www.youtube.com/watch?v=nt0A_M1kL_U&list=RDnt0A_M1kL_U&start_radio=1",
+    "linkTitle": "نشيد حرف السين (الواجب المنزلي) 🎥",
+    "links": [
+      {
+        "title": "نشيد حرف السين (الواجب المنزلي) 🎥",
+        "url": "https://www.youtube.com/watch?v=nt0A_M1kL_U&list=RDnt0A_M1kL_U&start_radio=1"
+      }
+    ]
+  },
+  {
+    "id": "hw-b4-w1-ara-mon",
+    "classId": "ALL",
+    "assignedDay": "Monday",
+    "dueDay": "Tuesday",
+    "subject": "Arabic",
+    "task": "حل ورقة عمل صفحة 2 + الاستماع لفيديو حرف السين 📝",
+    "details": "",
+    "pages": "ورقة عمل ص 2",
+    "block": 4,
+    "week": 1,
+    "completed": false,
+    "priority": "normal",
+    "linkUrl": "https://www.youtube.com/watch?v=E00kfz9lv2g",
+    "linkTitle": "افتح يا سمسم: حرف السين (الواجب المنزلي) 🎥",
+    "links": [
+      {
+        "title": "افتح يا سمسم: حرف السين (الواجب المنزلي) 🎥",
+        "url": "https://www.youtube.com/watch?v=E00kfz9lv2g"
+      }
+    ]
+  },
+  {
+    "id": "hw-b4-w1-ara-tue",
+    "classId": "ALL",
+    "assignedDay": "Tuesday",
+    "dueDay": "Wednesday",
+    "subject": "Arabic",
+    "task": "الاستماع لفيديو مراجعة الحروف وحرف السين 📝",
+    "details": "",
+    "block": 4,
+    "week": 1,
+    "completed": false,
+    "priority": "normal",
+    "isLinkTask": true,
+    "linkUrl": "https://www.youtube.com/watch?v=ZnnPhPAWxg4&list=RDZnnPhPAWxg4&start_radio=1",
+    "linkTitle": "أنشودة الحروف (الواجب المنزلي) 🎥",
+    "links": [
+      {
+        "title": "أنشودة الحروف (الواجب المنزلي) 🎥",
+        "url": "https://www.youtube.com/watch?v=ZnnPhPAWxg4&list=RDZnnPhPAWxg4&start_radio=1"
+      }
+    ]
+  },
+  {
+    "id": "hw-b4-w1-ara-wed",
+    "classId": "ALL",
+    "assignedDay": "Wednesday",
+    "dueDay": "Thursday",
+    "subject": "Arabic",
+    "task": "حل ورقة عمل صفحة 3 📝",
+    "details": "",
+    "pages": "ورقة عمل ص 3",
+    "block": 4,
+    "week": 1,
+    "completed": false,
+    "priority": "normal"
+  },
+  {
+    "id": "hw-b4-w1-ara-thu",
+    "classId": "ALL",
+    "assignedDay": "Thursday",
+    "dueDay": "Sunday",
+    "subject": "Arabic",
+    "task": "حل ورق العمل صفحة 4 • ضرورة استماع الطفل لروابط الفيديوهات المرسلة لتنمية مهارة الاستماع • طباعة أوراق العمل المنزلية وعملها بالمنزل وإعادة إرسالها للمدرسة يوم الأحد من الأسبوع التالي 📝",
+    "details": "ملاحظات لولي الأمر:\n- ضرورة استماع الطفل لروابط الفيديوهات المرسلة لتنمية مهارة الاستماع لدى الطفل.\n- طباعة أوراق العمل المنزلية وعملها بالمنزل وإعادة إرسالها للمدرسة يوم الأحد من الأسبوع التالي.",
+    "pages": "ورق العمل ص 4",
+    "block": 4,
+    "week": 1,
+    "completed": false,
+    "priority": "normal",
+    "linkUrl": "https://www.youtube.com/watch?v=Th1iwxykmRw&list=RDTh1iwxykmRw&start_radio=1",
+    "linkTitle": "أنشودة فصول السنة للأطفال (الواجب المنزلي) 🎥",
+    "links": [
+      {
+        "title": "أنشودة فصول السنة للأطفال (الواجب المنزلي) 🎥",
+        "url": "https://www.youtube.com/watch?v=Th1iwxykmRw&list=RDTh1iwxykmRw&start_radio=1"
+      }
+    ]
   }
 ]

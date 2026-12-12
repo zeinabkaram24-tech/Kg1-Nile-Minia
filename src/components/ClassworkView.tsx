@@ -15,7 +15,7 @@ import { CLASS_TIMETABLES, SUBJECT_METADATA, hasClassTimetable, normalizeClassId
 import { SubjectIcon } from './SubjectIcon';
 import { triggerDoneCelebration } from '../utils/celebrate';
 import { getSubjectTheme } from '../data/subjectThemes';
-import { stripTeacherNamesFromText } from '../utils/taskSanitizer';
+import { stripTeacherNamesFromText, isDetailsRedundant } from '../utils/taskSanitizer';
 
 interface ClassworkViewProps {
   currentClass: ClassId;
@@ -426,11 +426,12 @@ export const ClassworkView: React.FC<ClassworkViewProps> = ({
                             </span>
                           )}
                         </div>
-                        {stripTeacherNamesFromText(cwEntry.details) && (
-                          <p className="text-xs font-semibold text-slate-700 mt-1 leading-relaxed whitespace-pre-line">
-                            {stripTeacherNamesFromText(cwEntry.details)}
-                          </p>
-                        )}
+                        {!isDetailsRedundant(cwEntry.title, cwEntry.details, cwEntry.pages) &&
+                          stripTeacherNamesFromText(cwEntry.details) && (
+                            <p className="text-xs font-semibold text-slate-700 mt-1 leading-relaxed whitespace-pre-line">
+                              {stripTeacherNamesFromText(cwEntry.details)}
+                            </p>
+                          )}
                         {(() => {
                           const linksToRender: { title: string; url: string }[] = [];
                           if (cwEntry.links && Array.isArray(cwEntry.links) && cwEntry.links.length > 0) {
