@@ -11597,5 +11597,31 @@
         "url": "https://youtu.be/LhhS9FzCpZM?feature=shared"
       }
     ]
+  },
+  {
+    "id": "hw-b4-w1-eng-sun",
+    "classId": "ALL",
+    "assignedDay": "Sunday",
+    "dueDay": "Monday",
+    "subject": "English",
+    "task": "Topic 4 week 1 homework worksheets (1-2-3-4-5-6-7) + Activity book (m) sounds 📝",
+    "details": "Topic 4 week 1 home work worksheets (1-2-3-4-5-6-7)\nActivity book (m) sounds.",
+    "pages": "Worksheets 1-7",
+    "block": 4,
+    "week": 1,
+    "completed": false,
+    "priority": "normal",
+    "linkUrl": "https://youtu.be/Fk4QSwZrB7U?feature=shared",
+    "linkTitle": "Use hot and cold colours to make patterns 🎨",
+    "links": [
+      {
+        "title": "Use hot and cold colours to make patterns 🎨",
+        "url": "https://youtu.be/Fk4QSwZrB7U?feature=shared"
+      },
+      {
+        "title": "Reading: Learn /m/ sound 🎵",
+        "url": "https://www.youtube.com/watch?v=0O0xmga_mXw"
+      }
+    ]
   }
 ]
