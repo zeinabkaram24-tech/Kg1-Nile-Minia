@@ -11623,5 +11623,140 @@
         "url": "https://www.youtube.com/watch?v=0O0xmga_mXw"
       }
     ]
+  },
+  {
+    "id": "hw-b4-w3-eng-sun",
+    "classId": "ALL",
+    "assignedDay": "Sunday",
+    "dueDay": "Monday",
+    "subject": "English",
+    "task": "Topic 4 week 3 homework sheets (from p.17-18-19-20-21-22-23-24-25) + Activity book 2 (g sound) 📝",
+    "details": "Topic 4 week 3 homework sheets (from p.17-18-19-20-21-22-23-24-25)\nActivity book 2 (g sound)",
+    "pages": "Pages 17-25",
+    "block": 4,
+    "week": 3,
+    "completed": false,
+    "priority": "normal",
+    "linkUrl": "https://www.youtube.com/watch?v=ImvaFAKW1NU",
+    "linkTitle": "Learn /g/ sound 🎵",
+    "links": [
+      {
+        "title": "Learn /g/ sound 🎵",
+        "url": "https://www.youtube.com/watch?v=ImvaFAKW1NU"
+      },
+      {
+        "title": "George and the Dragon 📖",
+        "url": "https://www.youtube.com/watch?v=RqBn08RywaE"
+      }
+    ]
+  },
+  {
+    "id": "hw-b4-w3-ara-sun",
+    "classId": "ALL",
+    "assignedDay": "Sunday",
+    "dueDay": "Monday",
+    "subject": "Arabic",
+    "task": "حل أوراق العمل ص ٨ + مشاهدة الفيديو 📝",
+    "details": "حل أوراق العمل ص 8، ومشاهدة الفيديو التعليمي لتنمية مهارة الاستماع.",
+    "pages": "ورقة عمل ص 8",
+    "block": 4,
+    "week": 3,
+    "completed": false,
+    "priority": "normal",
+    "linkUrl": "https://youtu.be/L1Xdg3AhtRE?si=oMp6goJdaLd9CYAc",
+    "linkTitle": "فيديو الواجب المنزلي لحرف الصاد 🎥",
+    "links": [
+      {
+        "title": "فيديو الواجب المنزلي لحرف الصاد 🎥",
+        "url": "https://youtu.be/L1Xdg3AhtRE?si=oMp6goJdaLd9CYAc"
+      }
+    ]
+  },
+  {
+    "id": "hw-b4-w3-ara-mon",
+    "classId": "ALL",
+    "assignedDay": "Monday",
+    "dueDay": "Tuesday",
+    "subject": "Arabic",
+    "task": "حل أوراق العمل ص ٩ + مشاهدة الفيديو 📝",
+    "details": "حل أوراق العمل ص 9، ومشاهدة الفيديو التعليمي لتنمية مهارة الاستماع.",
+    "pages": "ورقة عمل ص 9",
+    "block": 4,
+    "week": 3,
+    "completed": false,
+    "priority": "normal",
+    "linkUrl": "https://youtu.be/-8kxkNwYKBs?si=nefL5D1_RFhb_TsT",
+    "linkTitle": "فيديو الواجب المنزلي لحركات حرف الصاد 🎥",
+    "links": [
+      {
+        "title": "فيديو الواجب المنزلي لحركات حرف الصاد 🎥",
+        "url": "https://youtu.be/-8kxkNwYKBs?si=nefL5D1_RFhb_TsT"
+      }
+    ]
+  },
+  {
+    "id": "hw-b4-w3-ara-tue",
+    "classId": "ALL",
+    "assignedDay": "Tuesday",
+    "dueDay": "Wednesday",
+    "subject": "Arabic",
+    "task": "إنجاز ورق العمل ص ١٢ + مشاهدة فيديو العدد ٧ 📝",
+    "details": "إنجاز ورق العمل ص 12، ومشاهدة الفيديو.",
+    "pages": "ورقة عمل ص 12",
+    "block": 4,
+    "week": 3,
+    "completed": false,
+    "priority": "normal",
+    "linkUrl": "https://youtu.be/Ht27vyW-twc?si=AJ3a-GfRvlI4caws",
+    "linkTitle": "فيديو واجب العدد 7 🎥",
+    "links": [
+      {
+        "title": "فيديو واجب العدد 7 🎥",
+        "url": "https://youtu.be/Ht27vyW-twc?si=AJ3a-GfRvlI4caws"
+      }
+    ]
+  },
+  {
+    "id": "hw-b4-w3-ara-wed",
+    "classId": "ALL",
+    "assignedDay": "Wednesday",
+    "dueDay": "Thursday",
+    "subject": "Arabic",
+    "task": "إنجاز ورق العمل ص ٢٢ + مشاهدة فيديو دورة الماء 📝",
+    "details": "إنجاز ورق العمل ص 22، ومتابعة فيديو دورة الماء في الطبيعة.",
+    "pages": "ورقة عمل ص 22",
+    "block": 4,
+    "week": 3,
+    "completed": false,
+    "priority": "normal",
+    "linkUrl": "https://youtu.be/sbGhGoDrtzg?si=vA-y4p1KR5Z2B_S9",
+    "linkTitle": "فيديو دورة الماء للواجب المنزلي 🎥",
+    "links": [
+      {
+        "title": "فيديو دورة الماء للواجب المنزلي 🎥",
+        "url": "https://youtu.be/sbGhGoDrtzg?si=vA-y4p1KR5Z2B_S9"
+      }
+    ]
+  },
+  {
+    "id": "hw-b4-w3-ara-thu",
+    "classId": "ALL",
+    "assignedDay": "Thursday",
+    "dueDay": "Sunday",
+    "subject": "Arabic",
+    "task": "التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة + يرجى حل أوراق العمل المنزلية وإعادة ارسالها يوم الأحد ٣/١ 📝",
+    "details": "التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة.\nملاحظات لولي الأمر:\n- يرجى حل أوراق العمل المنزلية وإعادة ارسالها يوم الأحد ٣/١.",
+    "block": 4,
+    "week": 3,
+    "completed": false,
+    "priority": "normal",
+    "linkUrl": "https://youtu.be/gZsstDIp24o?si=ne221DWC7B6zd-uU",
+    "linkTitle": "فيديو إرشادات ولي الأمر للواجب المنزلي 🎥",
+    "links": [
+      {
+        "title": "فيديو إرشادات ولي الأمر للواجب المنزلي 🎥",
+        "url": "https://youtu.be/gZsstDIp24o?si=ne221DWC7B6zd-uU"
+      }
+    ]
   }
 ]

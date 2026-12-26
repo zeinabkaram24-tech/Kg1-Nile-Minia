@@ -14148,9 +14148,9 @@
       "subject": "Arabic",
       "title": "مراجعة على الحروف من ( أ : ر )",
       "details": "مراجعة على الحروف من ( أ : ر ) مع مصادر التعلم المرئية.",
+      "completed": false,
       "block": 3,
       "week": 4,
-      "completed": false,
       "linkUrl": "https://youtu.be/tWXFrqMMHn0?si=HAKBXp0zTlBkzIkh",
       "linkTitle": "فيديو مراجعة الحروف من ( أ : ر ) - الجزء 1 🎬",
       "links": [
@@ -14172,9 +14172,9 @@
       "subject": "Arabic",
       "title": "مراجعة على الأرقام ( 1 : 5 )",
       "details": "مراجعة على الأرقام ( 1 : 5 ) مع فيديو تعليمي.",
+      "completed": false,
       "block": 3,
       "week": 4,
-      "completed": false,
       "linkUrl": "https://youtu.be/a86YeJn31Sc?si=lPGpMzz1IHKgM_xP",
       "linkTitle": "فيديو مراجعة الأرقام ( 1 : 5 ) 🔢",
       "links": [
@@ -14193,9 +14193,9 @@
       "title": "التحدث عن الشمس والقمر والنهار والليل",
       "details": "1- التحدث عن الشمس والقمر والنهار والليل.\n2- حل ورقة العمل صفحة 15.",
       "pages": "ورقة عمل ص 15",
+      "completed": false,
       "block": 3,
       "week": 4,
-      "completed": false,
       "linkUrl": "https://youtu.be/SUnWq6gavOo?si=SkpakwdsCcaLGVdq",
       "linkTitle": "فيديو الشمس والقمر والنهار والليل - الجزء 1 ☀️🌙",
       "links": [
@@ -14218,9 +14218,9 @@
       "title": "يميز الطفل حرف الزاي - أن يربط بين الحرف والصورة",
       "details": "1- يميز الطفل حرف الزاي.\n2- أن يربط بين الحرف والصورة.\n3- حل ورقة العمل صفحة 13.",
       "pages": "ورقة عمل ص 13",
+      "completed": false,
       "block": 3,
       "week": 4,
-      "completed": false,
       "linkUrl": "https://youtu.be/ijh5BExcxSk?si=-nIs7BCiHjgVjAYQ",
       "linkTitle": "فيديو حرف الزاي والربط بين الحرف والصورة - الجزء 1 🎬",
       "links": [
@@ -14243,9 +14243,9 @@
       "title": "يكتب الطفل حرف الزاي - يميز أصوات حرف الزاي",
       "details": "1- يكتب الطفل حرف الزاي.\n2- يميز أصوات حرف الزاي.\n3- حل ورقة العمل صفحة 14.",
       "pages": "ورقة عمل ص 14",
+      "completed": false,
       "block": 3,
       "week": 4,
-      "completed": false,
       "linkUrl": "https://youtu.be/PDoV0mrK9bo?si=Whxlbzzoaa-qanwn",
       "linkTitle": "فيديو كتابة وأصوات حرف الزاي - الجزء 1 ✍️",
       "links": [
@@ -15190,7 +15190,7 @@
       "subject": "English",
       "title": "Introduce /r/ sound • Shadow concept • Copy and write numbers",
       "details": "1- Introduce /r/ sound\n2- Shadow concept\n3- Copy and write numbers",
-      "completed": false,
+      "completed": true,
       "block": 3,
       "week": 4,
       "linkUrl": "https://www.youtube.com/watch?v=Nv28ddzc9Oc",
@@ -20145,11 +20145,10 @@
       "period": 4,
       "subject": "Arabic",
       "title": "يميز حرف السين • يربط بين حرف السين والصور الخاصة به • يكتب حرف السين",
-      "details": "",
       "pages": "ورقة عمل ص 1",
+      "completed": false,
       "block": 4,
       "week": 1,
-      "completed": false,
       "linkUrl": "https://www.youtube.com/watch?v=ESDHo_9ymMY&list=RDESDHo_9ymMY&start_radio=1",
       "linkTitle": "فيديو حرف السين (مصادر للصف) 🎬",
       "links": [
@@ -20166,11 +20165,10 @@
       "period": 1,
       "subject": "Arabic",
       "title": "يتعرف على أصوات حرف السين • يربط بين الحرف والصور الخاصة به",
-      "details": "",
       "pages": "ورقة عمل ص 2",
+      "completed": false,
       "block": 4,
       "week": 1,
-      "completed": false,
       "linkUrl": "https://www.youtube.com/watch?v=WY-T05ipdfw&list=RDWY-T05ipdfw&start_radio=1",
       "linkTitle": "فيديو أصوات حرف السين (مصادر للصف) 🎬",
       "links": [
@@ -20187,10 +20185,9 @@
       "period": 1,
       "subject": "Arabic",
       "title": "مراجعة شكل حرف السين وكتابته والكلمات الدالة عليه",
-      "details": "",
+      "completed": false,
       "block": 4,
       "week": 1,
-      "completed": false,
       "linkUrl": "https://www.youtube.com/watch?v=BXdvGD84-uQ&list=RDBXdvGD84-uQ&start_radio=1",
       "linkTitle": "أغنية مراجعة حرف السين (مصادر للصف) 🎬",
       "links": [
@@ -20207,11 +20204,10 @@
       "period": 5,
       "subject": "Arabic",
       "title": "التعرف على رقم 6 ومدلوله",
-      "details": "",
       "pages": "ورقة عمل ص 5",
+      "completed": false,
       "block": 4,
       "week": 1,
-      "completed": false,
       "linkUrl": "https://www.youtube.com/watch?v=vnTRhoSaVb0",
       "linkTitle": "فيديو رقم 6 ومدلوله (مصادر للصف) 🔢",
       "links": [
@@ -20228,11 +20224,10 @@
       "period": 1,
       "subject": "Arabic",
       "title": "التعرف على فصول السنة الأربعة",
-      "details": "",
       "pages": "ورق العمل ص 3 و 4",
+      "completed": false,
       "block": 4,
       "week": 1,
-      "completed": false,
       "linkUrl": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1",
       "linkTitle": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
       "links": [
@@ -20251,7 +20246,27 @@
       "title": "Grade 2 Weekly Plan - Nile Egyptian International School",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://youtu.be/Fk4QSwZrB7U?feature=shared",
+      "linkTitle": "Use hot and cold colours to make patterns 🎨",
+      "links": [
+        {
+          "title": "Use hot and cold colours to make patterns 🎨",
+          "url": "https://youtu.be/Fk4QSwZrB7U?feature=shared"
+        },
+        {
+          "title": "Reading: Learn /m/ sound 🎵",
+          "url": "https://www.youtube.com/watch?v=0O0xmga_mXw"
+        },
+        {
+          "title": "Count to twenty song 1 🔢",
+          "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg"
+        },
+        {
+          "title": "Count to twenty song 2 🔢",
+          "url": "https://www.youtube.com/watch?v=QyK4aqld7Qc"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535809933-1",
@@ -20262,7 +20277,27 @@
       "title": "Sunday:",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://youtu.be/Fk4QSwZrB7U?feature=shared",
+      "linkTitle": "Use hot and cold colours to make patterns 🎨",
+      "links": [
+        {
+          "title": "Use hot and cold colours to make patterns 🎨",
+          "url": "https://youtu.be/Fk4QSwZrB7U?feature=shared"
+        },
+        {
+          "title": "Reading: Learn /m/ sound 🎵",
+          "url": "https://www.youtube.com/watch?v=0O0xmga_mXw"
+        },
+        {
+          "title": "Count to twenty song 1 🔢",
+          "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg"
+        },
+        {
+          "title": "Count to twenty song 2 🔢",
+          "url": "https://www.youtube.com/watch?v=QyK4aqld7Qc"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535809933-10",
@@ -20273,7 +20308,15 @@
       "title": "- Arabic: نشيد وطني الجميل وحفظ 3 أبيات.",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1",
+      "linkTitle": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
+      "links": [
+        {
+          "title": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
+          "url": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535809933-4",
@@ -20284,7 +20327,15 @@
       "title": "Tuesday:",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=BXdvGD84-uQ&list=RDBXdvGD84-uQ&start_radio=1",
+      "linkTitle": "أغنية مراجعة حرف السين (مصادر للصف) 🎬",
+      "links": [
+        {
+          "title": "أغنية مراجعة حرف السين (مصادر للصف) 🎬",
+          "url": "https://www.youtube.com/watch?v=BXdvGD84-uQ&list=RDBXdvGD84-uQ&start_radio=1"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535809933-6",
@@ -20295,7 +20346,19 @@
       "title": "Wednesday:",
       "completed": true,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=vrfCD9wjLUE",
+      "linkTitle": "Five little snowmen song ⛄",
+      "links": [
+        {
+          "title": "Five little snowmen song ⛄",
+          "url": "https://www.youtube.com/watch?v=vrfCD9wjLUE"
+        },
+        {
+          "title": "George Flies South ✈️",
+          "url": "https://www.youtube.com/watch?v=TDU6G_w18Ao"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535809933-7",
@@ -20306,7 +20369,15 @@
       "title": "Thursday:",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1",
+      "linkTitle": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
+      "links": [
+        {
+          "title": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
+          "url": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535838616-0",
@@ -20317,7 +20388,27 @@
       "title": "Grade 2 Weekly Plan - Nile Egyptian International School",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://youtu.be/Fk4QSwZrB7U?feature=shared",
+      "linkTitle": "Use hot and cold colours to make patterns 🎨",
+      "links": [
+        {
+          "title": "Use hot and cold colours to make patterns 🎨",
+          "url": "https://youtu.be/Fk4QSwZrB7U?feature=shared"
+        },
+        {
+          "title": "Reading: Learn /m/ sound 🎵",
+          "url": "https://www.youtube.com/watch?v=0O0xmga_mXw"
+        },
+        {
+          "title": "Count to twenty song 1 🔢",
+          "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg"
+        },
+        {
+          "title": "Count to twenty song 2 🔢",
+          "url": "https://www.youtube.com/watch?v=QyK4aqld7Qc"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535838616-1",
@@ -20328,7 +20419,27 @@
       "title": "Sunday:",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://youtu.be/Fk4QSwZrB7U?feature=shared",
+      "linkTitle": "Use hot and cold colours to make patterns 🎨",
+      "links": [
+        {
+          "title": "Use hot and cold colours to make patterns 🎨",
+          "url": "https://youtu.be/Fk4QSwZrB7U?feature=shared"
+        },
+        {
+          "title": "Reading: Learn /m/ sound 🎵",
+          "url": "https://www.youtube.com/watch?v=0O0xmga_mXw"
+        },
+        {
+          "title": "Count to twenty song 1 🔢",
+          "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg"
+        },
+        {
+          "title": "Count to twenty song 2 🔢",
+          "url": "https://www.youtube.com/watch?v=QyK4aqld7Qc"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535838616-10",
@@ -20339,7 +20450,15 @@
       "title": "- Arabic: نشيد وطني الجميل وحفظ 3 أبيات.",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1",
+      "linkTitle": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
+      "links": [
+        {
+          "title": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
+          "url": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535838616-4",
@@ -20350,7 +20469,15 @@
       "title": "Tuesday:",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=BXdvGD84-uQ&list=RDBXdvGD84-uQ&start_radio=1",
+      "linkTitle": "أغنية مراجعة حرف السين (مصادر للصف) 🎬",
+      "links": [
+        {
+          "title": "أغنية مراجعة حرف السين (مصادر للصف) 🎬",
+          "url": "https://www.youtube.com/watch?v=BXdvGD84-uQ&list=RDBXdvGD84-uQ&start_radio=1"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535838616-6",
@@ -20361,7 +20488,19 @@
       "title": "Wednesday:",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=vrfCD9wjLUE",
+      "linkTitle": "Five little snowmen song ⛄",
+      "links": [
+        {
+          "title": "Five little snowmen song ⛄",
+          "url": "https://www.youtube.com/watch?v=vrfCD9wjLUE"
+        },
+        {
+          "title": "George Flies South ✈️",
+          "url": "https://www.youtube.com/watch?v=TDU6G_w18Ao"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535838616-7",
@@ -20372,7 +20511,15 @@
       "title": "Thursday:",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1",
+      "linkTitle": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
+      "links": [
+        {
+          "title": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
+          "url": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535859498-0",
@@ -20383,7 +20530,27 @@
       "title": "Grade 2 Weekly Plan - Nile Egyptian International School",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://youtu.be/Fk4QSwZrB7U?feature=shared",
+      "linkTitle": "Use hot and cold colours to make patterns 🎨",
+      "links": [
+        {
+          "title": "Use hot and cold colours to make patterns 🎨",
+          "url": "https://youtu.be/Fk4QSwZrB7U?feature=shared"
+        },
+        {
+          "title": "Reading: Learn /m/ sound 🎵",
+          "url": "https://www.youtube.com/watch?v=0O0xmga_mXw"
+        },
+        {
+          "title": "Count to twenty song 1 🔢",
+          "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg"
+        },
+        {
+          "title": "Count to twenty song 2 🔢",
+          "url": "https://www.youtube.com/watch?v=QyK4aqld7Qc"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535859498-1",
@@ -20394,7 +20561,27 @@
       "title": "Sunday:",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://youtu.be/Fk4QSwZrB7U?feature=shared",
+      "linkTitle": "Use hot and cold colours to make patterns 🎨",
+      "links": [
+        {
+          "title": "Use hot and cold colours to make patterns 🎨",
+          "url": "https://youtu.be/Fk4QSwZrB7U?feature=shared"
+        },
+        {
+          "title": "Reading: Learn /m/ sound 🎵",
+          "url": "https://www.youtube.com/watch?v=0O0xmga_mXw"
+        },
+        {
+          "title": "Count to twenty song 1 🔢",
+          "url": "https://www.youtube.com/watch?v=HkkYaj0m6cg"
+        },
+        {
+          "title": "Count to twenty song 2 🔢",
+          "url": "https://www.youtube.com/watch?v=QyK4aqld7Qc"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535859498-10",
@@ -20405,7 +20592,15 @@
       "title": "- Arabic: نشيد وطني الجميل وحفظ 3 أبيات.",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1",
+      "linkTitle": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
+      "links": [
+        {
+          "title": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
+          "url": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535859498-4",
@@ -20416,7 +20611,15 @@
       "title": "Tuesday:",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=BXdvGD84-uQ&list=RDBXdvGD84-uQ&start_radio=1",
+      "linkTitle": "أغنية مراجعة حرف السين (مصادر للصف) 🎬",
+      "links": [
+        {
+          "title": "أغنية مراجعة حرف السين (مصادر للصف) 🎬",
+          "url": "https://www.youtube.com/watch?v=BXdvGD84-uQ&list=RDBXdvGD84-uQ&start_radio=1"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535859498-6",
@@ -20427,7 +20630,19 @@
       "title": "Wednesday:",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=vrfCD9wjLUE",
+      "linkTitle": "Five little snowmen song ⛄",
+      "links": [
+        {
+          "title": "Five little snowmen song ⛄",
+          "url": "https://www.youtube.com/watch?v=vrfCD9wjLUE"
+        },
+        {
+          "title": "George Flies South ✈️",
+          "url": "https://www.youtube.com/watch?v=TDU6G_w18Ao"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535859498-7",
@@ -20438,7 +20653,15 @@
       "title": "Thursday:",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1",
+      "linkTitle": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
+      "links": [
+        {
+          "title": "فيديو فصول السنة الأربعة (مصادر للصف) 🌦️",
+          "url": "https://www.youtube.com/watch?v=N3aj99zj2Ko&list=RDN3aj99zj2Ko&start_radio=1"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535809933-2",
@@ -20449,7 +20672,15 @@
       "title": "Monday:",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=m8OpZfxompg",
+      "linkTitle": "Learn number 12 🔢",
+      "links": [
+        {
+          "title": "Learn number 12 🔢",
+          "url": "https://www.youtube.com/watch?v=m8OpZfxompg"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535838616-2",
@@ -20460,7 +20691,15 @@
       "title": "Monday:",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=m8OpZfxompg",
+      "linkTitle": "Learn number 12 🔢",
+      "links": [
+        {
+          "title": "Learn number 12 🔢",
+          "url": "https://www.youtube.com/watch?v=m8OpZfxompg"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535859498-2",
@@ -20471,7 +20710,15 @@
       "title": "Monday:",
       "completed": false,
       "block": 4,
-      "week": 1
+      "week": 1,
+      "linkUrl": "https://www.youtube.com/watch?v=m8OpZfxompg",
+      "linkTitle": "Learn number 12 🔢",
+      "links": [
+        {
+          "title": "Learn number 12 🔢",
+          "url": "https://www.youtube.com/watch?v=m8OpZfxompg"
+        }
+      ]
     },
     {
       "id": "cw-imported-1797535809933-8",
@@ -20646,9 +20893,9 @@
       "subject": "English",
       "title": "Talk about fire station and fire fighters • Learn /d/ sound • Blending session",
       "details": "1- Language, communication and emergent literacy: Talk about fire station and fire fighters.\n2- Reading: Learn /d/ sound.\n3- Reading: Blending session.",
+      "completed": false,
       "block": 4,
       "week": 2,
-      "completed": false,
       "linkUrl": "https://www.youtube.com/watch?v=kxHGPWFmMSA",
       "linkTitle": "Reading: Learn /d/ sound 🎬",
       "links": [
@@ -20666,9 +20913,9 @@
       "subject": "English",
       "title": "‘Maisy Goes on Holiday’ • Learn number 13 • Talk about weather • What has happened in the freezer?",
       "details": "1- Language, communication and emergent literacy: ‘Maisy Goes on Holiday’.\n2- Number: Learn number 13.\n3- Language, communication and emergent literacy: Talk about weather.\n4- The world around us: What has happened in the freezer?",
+      "completed": false,
       "block": 4,
       "week": 2,
-      "completed": false,
       "linkUrl": "https://www.youtube.com/watch?v=ZlghkJfgzU4",
       "linkTitle": "Maisy Goes on Holiday 🎬",
       "links": [
@@ -20690,9 +20937,9 @@
       "subject": "English",
       "title": "Number sheet • Learn /d/ sound words • Make a house using pre-taught shapes",
       "details": "1- The world around us: Number sheet.\n2- Reading: Learn /d/ sound words.\n3- Shape, size and colour: Make a house using pre-taught shapes.",
+      "completed": false,
       "block": 4,
       "week": 2,
-      "completed": false,
       "linkUrl": "https://www.youtube.com/watch?v=kxHGPWFmMSA",
       "linkTitle": "Learn /d/ sound words 🎬",
       "links": [
@@ -20714,9 +20961,9 @@
       "subject": "English",
       "title": "Test ‘Jolly Phonics’ letter sounds • Phonics workbook • Count back from 20 • Write numbers and letters",
       "details": "1- Reading: Test ‘Jolly Phonics’ letter sounds.\n2- The world around us: Phonics workbook.\n3- Number: Count back from twenty using fingers and toes.\n4- The world around us: Write numbers and letters on the writing table.",
+      "completed": false,
       "block": 4,
       "week": 2,
-      "completed": false,
       "linkUrl": "https://www.youtube.com/watch?v=fS60rraBhz4",
       "linkTitle": "Count back from 20 using fingers and toes 🔢",
       "links": [
@@ -20734,9 +20981,9 @@
       "subject": "English",
       "title": "Carpet time • Order the numerals 1-10 • Days of the week",
       "details": "1- Language, communication and emergent literacy: Carpet time.\n2- Number: Class activity – order the numerals 1-10.\n3- LC&EL: Days of the week.",
+      "completed": false,
       "block": 4,
       "week": 2,
-      "completed": false,
       "linkUrl": "https://www.youtube.com/watch?v=D0Ajq682yrA",
       "linkTitle": "Order the numerals 1-10 🔢",
       "links": [
@@ -20755,9 +21002,9 @@
       "title": "التعرف على شكل حرف الشين منفصل و في أول الكلمة (ش - شـ)",
       "details": "1- التعرف على شكل حرف الشين منفصل و في أول الكلمة (ش - شـ).\n2- انجاز أوراق العمل صفحة ٦.",
       "pages": "ورقة عمل ص 6",
+      "completed": false,
       "block": 4,
       "week": 2,
-      "completed": false,
       "linkUrl": "https://youtu.be/VaAoQKDCuLI?feature=shared",
       "linkTitle": "فيديو حرف الشين (مصادر للصف) 🎬",
       "links": [
@@ -20776,9 +21023,9 @@
       "title": "التعرف على حرف الشين بحركاته الثلاثة (شَ شِ شُ)",
       "details": "1- التعرف على حرف الشين بحركاته الثلاثة (شَ شِ شُ).\n2- انجاز أوراق العمل صفحة ٧.",
       "pages": "ورقة عمل ص 7",
+      "completed": false,
       "block": 4,
       "week": 2,
-      "completed": false,
       "linkUrl": "https://youtu.be/v21vbGMN2g4?feature=shared",
       "linkTitle": "فيديو حركات حرف الشين (مصادر للصف) 🎬",
       "links": [
@@ -20797,9 +21044,9 @@
       "title": "مراجعة حرف السين والشين وأصواتهم",
       "details": "1- مراجعة حرف السين والشين وأصواتهم.\n2- انجاز أوراق العمل صفحة ٨.",
       "pages": "ورقة عمل ص 8",
+      "completed": false,
       "block": 4,
       "week": 2,
-      "completed": false,
       "linkUrl": "https://youtu.be/ItSbSPxYLXE?feature=shared",
       "linkTitle": "فيديو مراجعة السين والشين (مصادر للصف) 🎬",
       "links": [
@@ -20818,9 +21065,9 @@
       "title": "التعرف على أهمية الهواء للكائنات الحية (الحاجات لنمو النبات)",
       "details": "1- التعرف على أهمية الهواء للكائنات الحية (الحاجات لنمو النبات).\n2- انجاز أوراق العمل صفحة ٨.",
       "pages": "ورقة عمل ص 8",
+      "completed": false,
       "block": 4,
       "week": 2,
-      "completed": false,
       "linkUrl": "https://youtube.com/shorts/TAP87pe3o6U?feature=shared",
       "linkTitle": "فيديو أهمية الهواء ونمو النبات (مصادر للصف) 🌿",
       "links": [
@@ -20838,9 +21085,9 @@
       "subject": "Arabic",
       "title": "التعرف على سطح الأرض (ماء ويابس)",
       "details": "1- التعرف على سطح الأرض (ماء ويابس).",
+      "completed": false,
       "block": 4,
       "week": 2,
-      "completed": false,
       "linkUrl": "https://youtu.be/NNCKMxJTqU8?si=bttS_Bg7L3oDUuJc",
       "linkTitle": "فيديو سطح الأرض (ماء ويابس) 🌍",
       "links": [
@@ -20858,9 +21105,9 @@
       "subject": "English",
       "title": "Use ‘hot’ and ‘cold’ colours to make patterns • Learn /m/ sound • Count to twenty",
       "details": "1- Use ‘hot’ and ‘cold’ colours to make patterns.\n2- Reading: Learn /m/ sound.\n3- Number: Count to twenty, using fingers and toes.",
+      "completed": false,
       "block": 4,
       "week": 1,
-      "completed": false,
       "linkUrl": "https://youtu.be/Fk4QSwZrB7U?feature=shared",
       "linkTitle": "Use hot and cold colours to make patterns 🎨",
       "links": [
@@ -20890,9 +21137,9 @@
       "subject": "English",
       "title": "Blending session (tricky word I) • Learn number 12 • Number sheet",
       "details": "1- Reading: Blending session. (tricky word I)\n2- Number: Learn number 12.\n3- World around us: Number sheet.",
+      "completed": false,
       "block": 4,
       "week": 1,
-      "completed": false,
       "linkUrl": "https://www.youtube.com/watch?v=m8OpZfxompg",
       "linkTitle": "Learn number 12 🔢",
       "links": [
@@ -20910,9 +21157,9 @@
       "subject": "English",
       "title": "Phonics activity book • Shape, size and color: hexagon • Pour water and predict freezing",
       "details": "1- The world around us: Phonics activity book.\n2- Shape, size and color: hexagon.\n3- The world around us: Pour water into containers and predict what might happen when it freezes.",
+      "completed": false,
       "block": 4,
       "week": 1,
-      "completed": false,
       "linkUrl": "https://www.youtube.com/watch?v=X3L9P2w8DjI",
       "linkTitle": "Shape, size and color: hexagon 🔷",
       "links": [
@@ -20938,9 +21185,9 @@
       "subject": "English",
       "title": "Group reading: PM Starters • Days of the week • Five little snowmen • George Flies South",
       "details": "1- Reading: Group reading – ‘PM Starters’.\n2- LC&EL: Days of the week.\n3- Number: This Little Puffin’ – ‘There were five little snowmen’.\n4- LC&EL: George Flies South.",
+      "completed": false,
       "block": 4,
       "week": 1,
-      "completed": false,
       "linkUrl": "https://www.youtube.com/watch?v=vrfCD9wjLUE",
       "linkTitle": "Five little snowmen song ⛄",
       "links": [
@@ -20962,15 +21209,235 @@
       "subject": "English",
       "title": "Carpet time • Test Jolly Phonics letter sounds • Count back from twenty",
       "details": "1- Language, communication and emergent literacy - Carpet time.\n2- Reading: Test ‘Jolly Phonics’ letter sounds.\n3- Number: Count back from twenty using fingers and toes.",
+      "completed": false,
       "block": 4,
       "week": 1,
-      "completed": false,
       "linkUrl": "https://www.youtube.com/watch?v=fS60rraB",
       "linkTitle": "Count back from twenty using fingers and toes 🔢",
       "links": [
         {
           "title": "Count back from twenty using fingers and toes 🔢",
           "url": "https://www.youtube.com/watch?v=fS60rraB"
+        }
+      ]
+    },
+    {
+      "id": "cw-b4-w3-eng-sun",
+      "classId": "ALL",
+      "day": "Sunday",
+      "period": 1,
+      "subject": "English",
+      "title": "George and the Dragon • Before and after numbers • Learn /g/ sound",
+      "details": "1- George and the Dragon.\n2- Before and after numbers.\n3- Learn /g/ sound.",
+      "completed": false,
+      "block": 4,
+      "week": 3,
+      "linkUrl": "https://www.youtube.com/watch?v=RqBn08RywaE",
+      "linkTitle": "George and the Dragon 📖",
+      "links": [
+        {
+          "title": "George and the Dragon 📖",
+          "url": "https://www.youtube.com/watch?v=RqBn08RywaE"
+        },
+        {
+          "title": "Before and after numbers 🔢",
+          "url": "https://www.youtube.com/watch?v=M32LZy7-r5M"
+        },
+        {
+          "title": "Learn /g/ sound 🎵",
+          "url": "https://www.youtube.com/watch?v=ImvaFAKW1NU"
+        }
+      ]
+    },
+    {
+      "id": "cw-b4-w3-eng-mon",
+      "classId": "ALL",
+      "day": "Monday",
+      "period": 2,
+      "subject": "English",
+      "title": "Introduce number 14 • Blending session • Number sheet",
+      "details": "1- Introduce number 14.\n2- Blending session.\n3- Number sheet.",
+      "completed": false,
+      "block": 4,
+      "week": 3,
+      "linkUrl": "https://www.youtube.com/watch?v=9V9VSOYLn3U",
+      "linkTitle": "Introduce number 14 🔢",
+      "links": [
+        {
+          "title": "Introduce number 14 🔢",
+          "url": "https://www.youtube.com/watch?v=9V9VSOYLn3U"
+        },
+        {
+          "title": "Blending session 🎵",
+          "url": "https://www.youtube.com/watch?v=zlUS2L6yhFc"
+        },
+        {
+          "title": "Count to 20 song 🔢",
+          "url": "https://www.youtube.com/watch?v=D0Ajq682yrA"
+        }
+      ]
+    },
+    {
+      "id": "cw-b4-w3-eng-tue",
+      "classId": "ALL",
+      "day": "Tuesday",
+      "period": 2,
+      "subject": "English",
+      "title": "Hexagon • Phonics Workbook • Learn /g/ sound words • Count on from individual numbers on 0-20 number line",
+      "details": "1- Hexagon.\n2- Phonics Workbook.\n3- Learn /g/ sound words.\n4- Count on from individual numbers on the 0–20 number line.",
+      "completed": false,
+      "block": 4,
+      "week": 3,
+      "linkUrl": "https://www.youtube.com/watch?v=h8UvyxQP-4Q&list=RDh8UvyxQP-4Q&start_radio=1",
+      "linkTitle": "Hexagon & Shapes 🔷",
+      "links": [
+        {
+          "title": "Hexagon & Shapes 🔷",
+          "url": "https://www.youtube.com/watch?v=h8UvyxQP-4Q&list=RDh8UvyxQP-4Q&start_radio=1"
+        },
+        {
+          "title": "Learn /g/ sound words 🎵",
+          "url": "https://www.youtube.com/watch?v=ImvaFAKW1NU"
+        },
+        {
+          "title": "Count on from individual numbers on 0-20 number line 🔢",
+          "url": "https://www.youtube.com/watch?v=Be4j6lJpFTQ"
+        }
+      ]
+    },
+    {
+      "id": "cw-b4-w3-eng-wed",
+      "classId": "ALL",
+      "day": "Wednesday",
+      "period": 1,
+      "subject": "English",
+      "title": "Talk about different types of weather • Write the letter ‘e’ • Find the odd one out (Jolly Phonics)",
+      "details": "1- Talk about different types of weather.\n2- Write the letter ‘e’.\n3- Find the odd one out (‘Jolly Phonics’).",
+      "completed": false,
+      "block": 4,
+      "week": 3,
+      "linkUrl": "https://www.youtube.com/watch?v=sn6GLgaTY0M",
+      "linkTitle": "Talk about different types of weather 🌤️",
+      "links": [
+        {
+          "title": "Talk about different types of weather 🌤️",
+          "url": "https://www.youtube.com/watch?v=sn6GLgaTY0M"
+        }
+      ]
+    },
+    {
+      "id": "cw-b4-w3-eng-thu",
+      "classId": "ALL",
+      "day": "Thursday",
+      "period": 2,
+      "subject": "English",
+      "title": "Carpet time • Test Jolly Phonics letter sounds • Write numbers and letters on the writing table",
+      "details": "1- Carpet time.\n2- Test ‘Jolly Phonics’ letter sounds.\n3- Write numbers and letters on the writing table.",
+      "completed": false,
+      "block": 4,
+      "week": 3
+    },
+    {
+      "id": "cw-b4-w3-ara-sun",
+      "classId": "ALL",
+      "day": "Sunday",
+      "period": 4,
+      "subject": "Arabic",
+      "title": "التعرف على شكل حرف الصاد منفصل و في أول الكلمة (ص - صـ)",
+      "details": "1- التعرف على شكل حرف الصاد منفصل و في أول الكلمة (ص - صـ).\n2- إنجاز ورق العمل ص ٩.",
+      "pages": "ورقة عمل ص 9",
+      "block": 4,
+      "week": 3,
+      "completed": false,
+      "linkUrl": "https://youtu.be/1DlCPcBSCX0?si=NDKGh_hTY5m9kK-L",
+      "linkTitle": "فيديو حرف الصاد (مصادر للصف) 🎬",
+      "links": [
+        {
+          "title": "فيديو حرف الصاد (مصادر للصف) 🎬",
+          "url": "https://youtu.be/1DlCPcBSCX0?si=NDKGh_hTY5m9kK-L"
+        }
+      ]
+    },
+    {
+      "id": "cw-b4-w3-ara-mon",
+      "classId": "ALL",
+      "day": "Monday",
+      "period": 1,
+      "subject": "Arabic",
+      "title": "التعرف على حرف الصاد بحركاته الثلاثة (صَ صِ صُ)",
+      "details": "1- التعرف على حرف الصاد بحركاته الثلاثة (صَ صِ صُ).\n2- إنجاز ورق العمل ص ١٠.",
+      "pages": "ورقة عمل ص 10",
+      "block": 4,
+      "week": 3,
+      "completed": false,
+      "linkUrl": "https://youtu.be/XYBairJQ6Gc?si=xxDJKgvH2byO5_VS",
+      "linkTitle": "فيديو حركات حرف الصاد (مصادر للصف) 🎬",
+      "links": [
+        {
+          "title": "فيديو حركات حرف الصاد (مصادر للصف) 🎬",
+          "url": "https://youtu.be/XYBairJQ6Gc?si=xxDJKgvH2byO5_VS"
+        }
+      ]
+    },
+    {
+      "id": "cw-b4-w3-ara-tue",
+      "classId": "ALL",
+      "day": "Tuesday",
+      "period": 1,
+      "subject": "Arabic",
+      "title": "التعرف على العدد (٧) وكتابته وربطه بمدلوله",
+      "details": "1- التعرف على العدد (٧) وكتابته وربطه بمدلوله.\n2- إنجاز ورق العمل ص ١٢.",
+      "pages": "ورقة عمل ص 12",
+      "block": 4,
+      "week": 3,
+      "completed": false,
+      "linkUrl": "https://youtu.be/geG4G9ejo7Y?si=Nz3rqvAZ717GBITm",
+      "linkTitle": "فيديو العدد 7 (مصادر للصف) 🔢",
+      "links": [
+        {
+          "title": "فيديو العدد 7 (مصادر للصف) 🔢",
+          "url": "https://youtu.be/geG4G9ejo7Y?si=Nz3rqvAZ717GBITm"
+        }
+      ]
+    },
+    {
+      "id": "cw-b4-w3-ara-wed",
+      "classId": "ALL",
+      "day": "Wednesday",
+      "period": 5,
+      "subject": "Arabic",
+      "title": "التعرف على دورة الماء في الطبيعة",
+      "details": "1- التعرف على دورة الماء في الطبيعة.\n2- إنجاز ورق العمل ص ١١.",
+      "pages": "ورقة عمل ص 11",
+      "block": 4,
+      "week": 3,
+      "completed": false,
+      "linkUrl": "https://youtu.be/ctBO8Leo8WU?si=uDdor6S3aFOvIy2k",
+      "linkTitle": "فيديو دورة الماء في الطبيعة (مصادر للصف) 💧",
+      "links": [
+        {
+          "title": "فيديو دورة الماء في الطبيعة (مصادر للصف) 💧",
+          "url": "https://youtu.be/ctBO8Leo8WU?si=uDdor6S3aFOvIy2k"
+        }
+      ]
+    },
+    {
+      "id": "cw-b4-w3-ara-thu",
+      "classId": "ALL",
+      "day": "Thursday",
+      "period": 1,
+      "subject": "Arabic",
+      "title": "التعرف على أهمية الماء وطرق المحافظة عليه وترشيد استهلاكه",
+      "details": "1- التعرف على أهمية الماء وطرق المحافظة عليه وترشيد استهلاكه (أهمية الماء).",
+      "block": 4,
+      "week": 3,
+      "completed": false,
+      "linkUrl": "https://youtu.be/1xbdvfO7ZnE?si=rsWB83WUxhjUVThf",
+      "linkTitle": "فيديو أهمية الماء وترشيد استهلاكه 🌊",
+      "links": [
+        {
+          "title": "فيديو أهمية الماء وترشيد استهلاكه 🌊",
+          "url": "https://youtu.be/1xbdvfO7ZnE?si=rsWB83WUxhjUVThf"
         }
       ]
     }
@@ -35096,6 +35563,141 @@
         {
           "title": "Reading: Learn /m/ sound 🎵",
           "url": "https://www.youtube.com/watch?v=0O0xmga_mXw"
+        }
+      ]
+    },
+    {
+      "id": "hw-b4-w3-eng-sun",
+      "classId": "ALL",
+      "assignedDay": "Sunday",
+      "dueDay": "Monday",
+      "subject": "English",
+      "task": "Topic 4 week 3 homework sheets (from p.17-18-19-20-21-22-23-24-25) + Activity book 2 (g sound) 📝",
+      "details": "Topic 4 week 3 homework sheets (from p.17-18-19-20-21-22-23-24-25)\nActivity book 2 (g sound)",
+      "pages": "Pages 17-25",
+      "block": 4,
+      "week": 3,
+      "completed": false,
+      "priority": "normal",
+      "linkUrl": "https://www.youtube.com/watch?v=ImvaFAKW1NU",
+      "linkTitle": "Learn /g/ sound 🎵",
+      "links": [
+        {
+          "title": "Learn /g/ sound 🎵",
+          "url": "https://www.youtube.com/watch?v=ImvaFAKW1NU"
+        },
+        {
+          "title": "George and the Dragon 📖",
+          "url": "https://www.youtube.com/watch?v=RqBn08RywaE"
+        }
+      ]
+    },
+    {
+      "id": "hw-b4-w3-ara-sun",
+      "classId": "ALL",
+      "assignedDay": "Sunday",
+      "dueDay": "Monday",
+      "subject": "Arabic",
+      "task": "حل أوراق العمل ص ٨ + مشاهدة الفيديو 📝",
+      "details": "حل أوراق العمل ص 8، ومشاهدة الفيديو التعليمي لتنمية مهارة الاستماع.",
+      "pages": "ورقة عمل ص 8",
+      "block": 4,
+      "week": 3,
+      "completed": false,
+      "priority": "normal",
+      "linkUrl": "https://youtu.be/L1Xdg3AhtRE?si=oMp6goJdaLd9CYAc",
+      "linkTitle": "فيديو الواجب المنزلي لحرف الصاد 🎥",
+      "links": [
+        {
+          "title": "فيديو الواجب المنزلي لحرف الصاد 🎥",
+          "url": "https://youtu.be/L1Xdg3AhtRE?si=oMp6goJdaLd9CYAc"
+        }
+      ]
+    },
+    {
+      "id": "hw-b4-w3-ara-mon",
+      "classId": "ALL",
+      "assignedDay": "Monday",
+      "dueDay": "Tuesday",
+      "subject": "Arabic",
+      "task": "حل أوراق العمل ص ٩ + مشاهدة الفيديو 📝",
+      "details": "حل أوراق العمل ص 9، ومشاهدة الفيديو التعليمي لتنمية مهارة الاستماع.",
+      "pages": "ورقة عمل ص 9",
+      "block": 4,
+      "week": 3,
+      "completed": false,
+      "priority": "normal",
+      "linkUrl": "https://youtu.be/-8kxkNwYKBs?si=nefL5D1_RFhb_TsT",
+      "linkTitle": "فيديو الواجب المنزلي لحركات حرف الصاد 🎥",
+      "links": [
+        {
+          "title": "فيديو الواجب المنزلي لحركات حرف الصاد 🎥",
+          "url": "https://youtu.be/-8kxkNwYKBs?si=nefL5D1_RFhb_TsT"
+        }
+      ]
+    },
+    {
+      "id": "hw-b4-w3-ara-tue",
+      "classId": "ALL",
+      "assignedDay": "Tuesday",
+      "dueDay": "Wednesday",
+      "subject": "Arabic",
+      "task": "إنجاز ورق العمل ص ١٢ + مشاهدة فيديو العدد ٧ 📝",
+      "details": "إنجاز ورق العمل ص 12، ومشاهدة الفيديو.",
+      "pages": "ورقة عمل ص 12",
+      "block": 4,
+      "week": 3,
+      "completed": false,
+      "priority": "normal",
+      "linkUrl": "https://youtu.be/Ht27vyW-twc?si=AJ3a-GfRvlI4caws",
+      "linkTitle": "فيديو واجب العدد 7 🎥",
+      "links": [
+        {
+          "title": "فيديو واجب العدد 7 🎥",
+          "url": "https://youtu.be/Ht27vyW-twc?si=AJ3a-GfRvlI4caws"
+        }
+      ]
+    },
+    {
+      "id": "hw-b4-w3-ara-wed",
+      "classId": "ALL",
+      "assignedDay": "Wednesday",
+      "dueDay": "Thursday",
+      "subject": "Arabic",
+      "task": "إنجاز ورق العمل ص ٢٢ + مشاهدة فيديو دورة الماء 📝",
+      "details": "إنجاز ورق العمل ص 22، ومتابعة فيديو دورة الماء في الطبيعة.",
+      "pages": "ورقة عمل ص 22",
+      "block": 4,
+      "week": 3,
+      "completed": false,
+      "priority": "normal",
+      "linkUrl": "https://youtu.be/sbGhGoDrtzg?si=vA-y4p1KR5Z2B_S9",
+      "linkTitle": "فيديو دورة الماء للواجب المنزلي 🎥",
+      "links": [
+        {
+          "title": "فيديو دورة الماء للواجب المنزلي 🎥",
+          "url": "https://youtu.be/sbGhGoDrtzg?si=vA-y4p1KR5Z2B_S9"
+        }
+      ]
+    },
+    {
+      "id": "hw-b4-w3-ara-thu",
+      "classId": "ALL",
+      "assignedDay": "Thursday",
+      "dueDay": "Sunday",
+      "subject": "Arabic",
+      "task": "التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة + يرجى حل أوراق العمل المنزلية وإعادة ارسالها يوم الأحد ٣/١ 📝",
+      "details": "التحدث مع الطفل بالفصحى داخل المنزل لمدة دقيقة.\nملاحظات لولي الأمر:\n- يرجى حل أوراق العمل المنزلية وإعادة ارسالها يوم الأحد ٣/١.",
+      "block": 4,
+      "week": 3,
+      "completed": false,
+      "priority": "normal",
+      "linkUrl": "https://youtu.be/gZsstDIp24o?si=ne221DWC7B6zd-uU",
+      "linkTitle": "فيديو إرشادات ولي الأمر للواجب المنزلي 🎥",
+      "links": [
+        {
+          "title": "فيديو إرشادات ولي الأمر للواجب المنزلي 🎥",
+          "url": "https://youtu.be/gZsstDIp24o?si=ne221DWC7B6zd-uU"
         }
       ]
     }
